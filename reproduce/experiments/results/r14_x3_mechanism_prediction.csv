@@ -1,0 +1,87 @@
+analysis,table,dataset,quantity,n_items,obs_pts,obs_ci90,pred_pts,pred_ci90,pred_minus_obs_pts,pred_minus_obs_ci90,pred_lodo_range_pts,argmax_agree_with_jev,pred_sign_matches_obs
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),pooled (dataset-equal),a0,1057,95.31,"[93.43, 96.81]",94.52,"[92.58, 96.15]",-0.79,"[-1.82, 0.22]","[93.88, 94.78]",0.9566,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),pooled (dataset-equal),D1,1057,93.51,"[91.19, 95.45]",91.24,"[88.72, 93.44]",-2.27,"[-3.65, -0.99]","[90.88, 92.01]",0.9421,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),pooled (dataset-equal),D2,1057,89.76,"[86.16, 92.72]",86.41,"[82.82, 89.58]",-3.35,"[-4.82, -1.82]","[85.55, 87.9]",0.9162,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),pooled (dataset-equal),D3,1057,75.88,"[71.06, 80.12]",69.89,"[64.73, 74.5]",-5.99,"[-8.43, -3.46]","[66.11, 75.81]",0.836,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),pooled (dataset-equal),R1,1057,91.12,"[88.52, 93.26]",91.02,"[88.4, 93.31]",-0.1,"[-1.6, 1.42]","[90.57, 91.73]",0.9253,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),pooled (dataset-equal),R2,1057,80.32,"[76.78, 83.28]",84.1,"[80.31, 87.43]",3.78,"[1.86, 5.8]","[83.2, 85.98]",0.8347,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),pooled (dataset-equal),R3,1057,48.34,"[43.49, 52.6]",51.49,"[46.64, 55.93]",3.15,"[-1.48, 7.71]","[42.84, 64.55]",0.5462,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),pooled (dataset-equal),S2,1057,74.15,"[70.37, 77.24]",84.27,"[80.67, 87.47]",10.12,"[8.16, 12.37]","[82.2, 86.05]",0.7781,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),pooled (dataset-equal),S3,1057,28.11,"[24.16, 31.5]",37.89,"[33.05, 42.5]",9.78,"[3.72, 15.75]","[26.1, 52.47]",0.48,
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),pooled (dataset-equal),X3a: mean_k (D_k - R_k),1057,13.13,"[11.68, 14.69]",6.98,"[5.97, 8.08]",-6.15,"[-7.97, -4.41]","[4.47, 8.64]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),pooled (dataset-equal),"X3b: mean_k=2,3 (S_k - R_k)",1057,-13.2,"[-14.79, -11.72]",-6.71,"[-7.87, -5.54]",6.48,"[4.7, 8.32]","[-8.87, -4.51]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),pooled (dataset-equal),X3c: (D2 - D3) - (D1 - D2),1057,10.12,"[7.39, 12.71]",11.68,"[9.06, 14.54]",1.56,"[-1.44, 4.79]","[7.33, 14.1]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),pooled (dataset-equal),del-rel k1,1057,2.4,"[1.7, 3.22]",0.23,"[0.05, 0.43]",-2.17,"[-3.01, -1.47]","[0.23, 0.32]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),pooled (dataset-equal),del-rel k2,1057,9.44,"[7.93, 11.07]",2.31,"[1.57, 3.12]",-7.13,"[-8.75, -5.58]","[1.92, 2.34]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),pooled (dataset-equal),del-rel k3,1057,27.55,"[24.26, 31.0]",18.4,"[15.57, 21.63]",-9.14,"[-13.61, -4.69]","[11.26, 23.27]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),pooled (dataset-equal),same-dist k2,1057,-6.17,"[-7.67, -4.88]",0.17,"[-0.34, 0.71]",6.34,"[4.88, 8.09]","[-1.01, 0.23]",,False
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),pooled (dataset-equal),same-dist k3,1057,-20.23,"[-22.94, -17.43]",-13.6,"[-15.73, -11.49]",6.63,"[3.31, 9.95]","[-16.74, -9.09]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),pooled (dataset-equal),dist curvature (R2-R3)-(R1-R2),1057,21.19,"[17.42, 25.0]",25.7,"[21.88, 29.71]",4.51,"[-0.22, 9.52]","[14.98, 33.0]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),pooled (dataset-equal),del 3 - clean,1057,-19.43,"[-22.76, -16.33]",-24.63,"[-28.55, -21.0]",-5.2,"[-7.8, -2.6]","[-28.67, -18.25]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),pooled (dataset-equal),dist 3 - clean,1057,-46.98,"[-51.1, -43.25]",-43.03,"[-47.18, -39.25]",3.94,"[-0.95, 8.71]","[-51.94, -29.51]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),pooled (dataset-equal),same 3 - clean,1057,-67.2,"[-70.82, -63.97]",-56.63,"[-61.06, -52.51]",10.57,"[4.41, 16.72]","[-68.68, -41.59]",,True
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MASSIVE,a0,311,97.43,"[96.12, 98.75]",95.98,"[93.93, 97.84]",-1.45,"[-3.19, 0.0]","[95.02, 96.62]",0.9646,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MASSIVE,D1,311,95.82,"[93.84, 97.77]",92.12,"[88.54, 95.51]",-3.7,"[-6.93, -0.9]","[92.12, 93.09]",0.9293,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MASSIVE,D2,311,93.09,"[89.85, 96.11]",86.98,"[82.48, 91.15]",-6.11,"[-8.75, -3.52]","[86.01, 89.71]",0.9164,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MASSIVE,D3,311,77.49,"[72.24, 82.68]",62.06,"[55.29, 69.0]",-15.43,"[-20.4, -10.76]","[57.23, 70.74]",0.7637,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MASSIVE,R1,311,93.89,"[91.67, 96.09]",92.12,"[88.54, 95.51]",-1.77,"[-5.07, 1.22]","[92.12, 92.77]",0.9084,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MASSIVE,R2,311,83.76,"[79.81, 87.69]",85.37,"[80.77, 89.74]",1.61,"[-1.82, 5.28]","[84.57, 88.42]",0.8344,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MASSIVE,R3,311,45.18,"[38.11, 51.91]",40.35,"[33.1, 47.23]",-4.82,"[-11.15, 1.28]","[31.83, 55.79]",0.463,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MASSIVE,S2,311,73.31,"[68.36, 78.01]",86.17,"[81.72, 90.34]",12.86,"[8.85, 17.27]","[84.41, 89.07]",0.7219,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MASSIVE,S3,311,10.77,"[6.9, 14.75]",29.42,"[22.06, 35.94]",18.65,"[12.78, 24.29]","[21.54, 41.8]",0.4952,
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MASSIVE,X3a: mean_k (D_k - R_k),311,14.52,"[12.21, 17.04]",7.77,"[6.37, 9.48]",-6.75,"[-9.06, -4.46]","[5.36, 8.95]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MASSIVE,"X3b: mean_k=2,3 (S_k - R_k)",311,-22.43,"[-25.17, -19.72]",-5.06,"[-6.88, -3.37]",17.36,"[14.51, 20.24]","[-6.91, -5.06]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MASSIVE,X3c: (D2 - D3) - (D1 - D2),311,12.86,"[8.78, 17.24]",19.77,"[13.9, 26.03]",6.91,"[1.27, 13.29]","[12.54, 22.67]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MASSIVE,del-rel k1,311,1.93,"[0.56, 3.59]",0.0,"[0.0, 0.0]",-1.93,"[-3.59, -0.56]","[0.0, 0.32]",,False
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MASSIVE,del-rel k2,311,9.32,"[6.67, 12.33]",1.61,"[0.62, 2.81]",-7.72,"[-10.69, -5.06]","[1.13, 1.45]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MASSIVE,del-rel k3,311,32.32,"[27.0, 38.11]",21.7,"[17.58, 26.73]",-10.61,"[-16.86, -4.1]","[14.95, 25.4]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MASSIVE,same-dist k2,311,-10.45,"[-13.31, -7.81]",0.8,"[0.0, 1.73]",11.25,"[8.43, 14.37]","[-0.16, 0.64]",,False
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MASSIVE,same-dist k3,311,-34.41,"[-39.87, -28.94]",-10.93,"[-14.26, -7.88]",23.47,"[17.65, 29.04]","[-13.99, -10.29]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MASSIVE,dist curvature (R2-R3)-(R1-R2),311,28.46,"[21.66, 36.25]",38.26,"[31.2, 46.43]",9.81,"[1.25, 18.96]","[25.24, 45.18]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MASSIVE,del 3 - clean,311,-19.94,"[-24.91, -15.01]",-33.92,"[-40.21, -27.34]",-13.99,"[-19.28, -9.04]","[-39.39, -25.08]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MASSIVE,dist 3 - clean,311,-52.25,"[-59.66, -45.6]",-55.63,"[-62.65, -49.02]",-3.38,"[-9.79, 2.94]","[-64.79, -40.03]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MASSIVE,same 3 - clean,311,-86.66,"[-90.69, -82.71]",-66.56,"[-73.78, -60.21]",20.1,"[14.53, 25.54]","[-75.08, -54.02]",,True
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),LEDGAR,a0,380,96.84,"[94.21, 98.62]",96.18,"[92.13, 98.77]",-0.66,"[-2.41, 0.56]","[95.92, 96.32]",0.9776,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),LEDGAR,D1,380,95.79,"[92.34, 98.12]",95.0,"[90.18, 98.11]",-0.79,"[-2.41, 0.47]","[94.74, 95.53]",0.9763,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),LEDGAR,D2,380,93.95,"[89.43, 97.05]",93.55,"[88.57, 96.85]",-0.39,"[-2.0, 1.28]","[92.89, 93.95]",0.9566,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),LEDGAR,D3,380,88.82,"[82.24, 93.55]",87.24,"[80.13, 92.45]",-1.58,"[-3.36, 0.0]","[83.16, 89.47]",0.9368,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),LEDGAR,R1,380,94.21,"[90.13, 97.07]",95.0,"[90.18, 98.11]",0.79,"[-0.87, 2.38]","[94.74, 95.53]",0.9618,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),LEDGAR,R2,380,90.26,"[84.62, 94.31]",93.03,"[87.57, 96.62]",2.76,"[0.22, 5.67]","[92.37, 93.42]",0.9171,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),LEDGAR,R3,380,75.79,"[65.35, 83.74]",70.39,"[62.98, 77.44]",-5.39,"[-16.28, 5.5]","[58.03, 81.45]",0.6566,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),LEDGAR,S2,380,90.0,"[84.03, 94.23]",93.29,"[87.86, 96.84]",3.29,"[1.08, 5.92]","[92.11, 93.68]",0.9197,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),LEDGAR,S3,380,66.18,"[55.45, 75.21]",43.82,"[34.57, 52.82]",-22.37,"[-37.61, -6.21]","[27.11, 63.55]",0.4816,
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),LEDGAR,X3a: mean_k (D_k - R_k),380,6.1,"[3.87, 8.79]",5.79,"[3.65, 8.14]",-0.31,"[-4.69, 3.87]","[2.85, 8.55]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),LEDGAR,"X3b: mean_k=2,3 (S_k - R_k)",380,-4.93,"[-6.59, -3.27]",-13.16,"[-15.59, -10.54]",-8.22,"[-11.59, -4.71]","[-15.59, -7.57]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),LEDGAR,X3c: (D2 - D3) - (D1 - D2),380,3.29,"[0.69, 6.5]",4.87,"[1.89, 8.62]",1.58,"[-0.9, 4.23]","[3.29, 7.89]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),LEDGAR,del-rel k1,380,1.58,"[0.78, 2.59]",0.0,"[0.0, 0.0]",-1.58,"[-2.59, -0.78]","[0.0, 0.0]",,False
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),LEDGAR,del-rel k2,380,3.68,"[1.81, 5.98]",0.53,"[0.0, 1.26]",-3.16,"[-5.59, -1.03]","[0.53, 0.53]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),LEDGAR,del-rel k3,380,13.03,"[8.15, 18.88]",16.84,"[10.41, 24.01]",3.82,"[-7.15, 14.68]","[8.03, 25.13]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),LEDGAR,same-dist k2,380,-0.26,"[-1.5, 0.85]",0.26,"[0.0, 0.81]",0.53,"[-0.77, 2.06]","[-0.26, 0.26]",,False
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),LEDGAR,same-dist k3,380,-9.61,"[-12.7, -6.42]",-26.58,"[-31.35, -21.59]",-16.97,"[-23.36, -10.52]","[-30.92, -15.39]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),LEDGAR,dist curvature (R2-R3)-(R1-R2),380,10.53,"[5.75, 16.22]",20.66,"[13.77, 28.1]",10.13,"[0.9, 19.89]","[10.26, 31.97]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),LEDGAR,del 3 - clean,380,-8.03,"[-12.58, -4.56]",-8.95,"[-13.26, -5.54]",-0.92,"[-3.48, 1.62]","[-13.16, -6.58]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),LEDGAR,dist 3 - clean,380,-21.05,"[-29.59, -14.37]",-25.79,"[-32.57, -19.39]",-4.74,"[-15.88, 6.7]","[-38.29, -14.61]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),LEDGAR,same 3 - clean,380,-30.66,"[-39.91, -22.49]",-52.37,"[-61.82, -42.96]",-21.71,"[-37.41, -5.2]","[-69.21, -32.5]",,True
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MetaTool,a0,366,91.67,"[86.79, 95.56]",91.39,"[87.5, 94.87]",-0.27,"[-2.12, 2.0]","[90.3, 91.39]",0.9276,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MetaTool,D1,366,88.93,"[83.33, 93.77]",86.61,"[81.64, 91.23]",-2.32,"[-4.31, -0.28]","[85.79, 87.43]",0.9208,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MetaTool,D2,366,82.24,"[73.02, 89.68]",78.69,"[70.16, 86.17]",-3.55,"[-6.67, 0.0]","[77.73, 80.33]",0.8757,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MetaTool,D3,366,61.34,"[49.72, 71.54]",60.38,"[48.67, 71.05]",-0.96,"[-5.89, 4.77]","[57.92, 67.21]",0.8074,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MetaTool,R1,366,85.25,"[79.03, 90.49]",85.93,"[80.59, 90.83]",0.68,"[-2.14, 3.55]","[84.84, 86.89]",0.9057,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MetaTool,R2,366,66.94,"[58.95, 73.56]",73.91,"[64.95, 81.85]",6.97,"[3.18, 10.74]","[72.68, 76.23]",0.7527,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MetaTool,R3,366,24.04,"[16.41, 31.4]",43.72,"[33.98, 53.1]",19.67,"[14.41, 25.35]","[38.66, 56.42]",0.5191,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MetaTool,S2,366,59.15,"[51.13, 65.6]",73.36,"[64.95, 80.75]",14.21,"[10.63, 18.51]","[70.08, 76.5]",0.6926,
+"EXPLORATORY (post hoc, round 14)",X3 arm accuracy (feasible items),MetaTool,S3,366,7.38,"[4.4, 10.2]",40.44,"[31.85, 48.42]",33.06,"[26.18, 39.77]","[29.64, 52.05]",0.4631,
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MetaTool,X3a: mean_k (D_k - R_k),366,18.76,"[15.82, 21.56]",7.38,"[5.78, 8.96]",-11.38,"[-13.52, -9.11]","[5.19, 8.42]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MetaTool,"X3b: mean_k=2,3 (S_k - R_k)",366,-12.23,"[-15.58, -9.1]",-1.91,"[-3.61, -0.34]",10.31,"[7.39, 13.42]","[-5.81, -0.89]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MetaTool,X3c: (D2 - D3) - (D1 - D2),366,14.21,"[7.87, 19.81]",10.38,"[6.37, 14.56]",-3.83,"[-10.2, 2.88]","[6.15, 13.25]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MetaTool,del-rel k1,366,3.69,"[2.31, 5.33]",0.68,"[0.14, 1.28]",-3.01,"[-4.68, -1.58]","[0.55, 0.96]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MetaTool,del-rel k2,366,15.3,"[12.04, 18.57]",4.78,"[2.96, 6.81]",-10.52,"[-13.51, -7.44]","[3.96, 5.05]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MetaTool,del-rel k3,366,37.3,"[30.73, 43.29]",16.67,"[12.96, 20.45]",-20.63,"[-24.86, -15.87]","[10.79, 19.26]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MetaTool,same-dist k2,366,-7.79,"[-11.1, -5.15]",-0.55,"[-1.78, 0.67]",7.24,"[4.18, 11.14]","[-2.6, 0.27]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MetaTool,same-dist k3,366,-16.67,"[-22.07, -11.28]",-3.28,"[-6.07, -0.91]",13.39,"[8.31, 18.1]","[-9.02, -1.09]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MetaTool,dist curvature (R2-R3)-(R1-R2),366,24.59,"[17.06, 31.25]",18.17,"[12.7, 23.11]",-6.42,"[-12.85, 0.5]","[9.43, 21.86]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MetaTool,del 3 - clean,366,-30.33,"[-38.07, -23.1]",-31.01,"[-39.7, -22.93]",-0.68,"[-5.33, 4.74]","[-33.47, -23.09]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MetaTool,dist 3 - clean,366,-67.62,"[-73.3, -61.59]",-47.68,"[-54.58, -40.61]",19.95,"[13.69, 26.14]","[-52.73, -33.88]",,True
+"EXPLORATORY (post hoc, round 14)",X3 contrast (pre-registered estimand),MetaTool,same 3 - clean,366,-84.29,"[-87.9, -80.35]",-50.96,"[-56.64, -45.43]",33.33,"[25.72, 40.42]","[-61.75, -38.25]",,True
+"EXPLORATORY (post hoc, round 14)",checks,all,display / rival re-derivation mismatches vs builder meta,1057,0,,,,,,,,
+"EXPLORATORY (post hoc, round 14)",checks,all,"fit used (no refit): M-log (primary), all four Run 1/2 datasets",,a 0.3676; beta 1.9182; tau 13.9107; leps -3.7944,,"bootstrap draws 5000, gold-class clusters within dataset",,,,,,

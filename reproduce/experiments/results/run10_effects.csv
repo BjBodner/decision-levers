@@ -1,0 +1,498 @@
+dataset,side,technique,desc,effect_pts,lo_pts,hi_pts,p_two_wcr,n_items,classes,treat_acc,ctrl_acc,model,pct_cached
+clinc_v,open,D1,Retrieved kNN-20 examples vs bare,1.916667,0.901162,2.95292,0.0008,600,147,98.833333,96.916667,decider,100.0
+clinc_v,open,D2,Cryptic ids vs readable names,-96.333333,-97.718296,-94.955312,0.0002,600,147,0.583333,96.916667,decider,100.0
+clinc_v,open,D3,Three wrong labels vs three correct (display),-6.424581,-8.6244,-4.23862,0.0002,537,145,93.389199,99.81378,decider,100.0
+clinc_v,open,D4,"One rival vs distinct rivals (k = 2, 3)",-6.284916,-7.955089,-4.607785,0.0002,537,145,89.52514,95.810056,decider,100.0
+clinc_v,open,D5,30% confusable pool noise vs clean pool,-3.083333,-4.131759,-2.016049,0.0002,600,147,95.75,98.833333,decider,100.0
+clinc_v,open,N1,Descriptions on readable names vs names,-2.0,-3.743698,-0.27111,0.0468,600,147,94.916667,96.916667,decider,100.0
+clinc_v,open,N2,True class shares stated vs none,0.333333,-0.269023,0.935531,0.3752,600,147,97.25,96.916667,decider,100.0
+clinc_v,open,N3,Persona and politeness wrappers vs bare,0.4,-0.05955,0.863882,0.1864,400,140,96.65,96.25,decider,100.0
+clinc_v,open,BARE,Bare-call accuracy,96.916667,95.596452,98.228288,,600,147,,,decider,100.0
+ledgar,open,D1,Retrieved kNN-20 examples vs bare,-3.125,-5.985388,-0.254255,0.07,400,25,91.375,94.5,decider,100.0
+ledgar,open,D2,Cryptic ids vs readable names,-91.5,-96.289093,-86.701998,0.0002,400,25,3.0,94.5,decider,100.0
+ledgar,open,D3,Three wrong labels vs three correct (display),0.26455,-2.712429,3.256969,0.9032,378,25,93.783069,93.518519,decider,100.0
+ledgar,open,D4,"One rival vs distinct rivals (k = 2, 3)",0.26455,-0.40888,0.964359,0.5134,378,25,94.113757,93.849206,decider,100.0
+ledgar,open,D5,30% confusable pool noise vs clean pool,0.125,-2.24794,2.494764,0.914,400,25,91.5,91.375,decider,100.0
+ledgar,open,N1,Descriptions on readable names vs names,-1.625,-2.746219,-0.499396,0.0072,400,25,92.875,94.5,decider,100.0
+ledgar,open,N2,True class shares stated vs none,0.125,-0.503614,0.754427,0.746,400,25,94.625,94.5,decider,100.0
+ledgar,open,N3,Persona and politeness wrappers vs bare,0.35,-0.072644,0.774824,0.177,400,25,94.85,94.5,decider,100.0
+ledgar,open,BARE,Bare-call accuracy,94.5,90.589043,98.423383,,400,25,,,decider,100.0
+metatool,open,D1,Retrieved kNN-20 examples vs bare,13.157895,7.127788,19.116589,0.0008,399,20,90.100251,76.942356,decider,100.0
+metatool,open,D2,Cryptic ids vs readable names,-70.551378,-78.270405,-62.933128,0.0002,399,20,6.390977,76.942356,decider,100.0
+metatool,open,D3,Three wrong labels vs three correct (display),-41.107872,-53.897703,-28.135573,0.0002,343,20,51.166181,92.274052,decider,100.0
+metatool,open,D4,"One rival vs distinct rivals (k = 2, 3)",-8.163265,-11.141967,-5.140108,0.0004,343,20,53.862974,62.026239,decider,100.0
+metatool,open,D5,30% confusable pool noise vs clean pool,-10.275689,-17.077286,-3.344404,0.0048,399,20,79.824561,90.100251,decider,100.0
+metatool,open,N1,Descriptions on readable names vs names,9.022556,2.3691,15.546681,0.013,399,20,85.964912,76.942356,decider,100.0
+metatool,open,N2,True class shares stated vs none,0.877193,-2.068532,3.807702,0.6256,399,20,77.819549,76.942356,decider,100.0
+metatool,open,N3,Persona and politeness wrappers vs bare,1.102757,-0.018414,2.23569,0.1252,399,20,78.295739,77.192982,decider,100.0
+metatool,open,E1,One-word vs two-word names,-10.651629,-17.581085,-3.909927,0.0088,399,20,66.917293,77.568922,decider,100.0
+metatool,open,E2,Two-word + description vs two-word,7.894737,1.819358,13.920743,0.0066,399,20,85.463659,77.568922,decider,100.0
+metatool,open,E3,Two-word vs original names,0.626566,-0.975863,2.237293,0.5512,399,20,77.568922,76.942356,decider,100.0
+metatool,open,E4,Ids + description vs names + description,-1.12782,-2.857185,0.634336,0.409,399,20,84.837093,85.964912,decider,100.0
+metatool,open,BARE,Bare-call accuracy,76.942356,68.496381,85.450723,,399,20,,,decider,100.0
+kitchen80,closed,D1,Retrieved kNN-20 examples vs bare,4.5,2.824185,6.184815,0.0002,600,80,97.916667,93.416667,decider,100.0
+kitchen80,closed,D2,Cryptic ids vs readable names,-92.666667,-94.628258,-90.689642,0.0002,600,80,0.75,93.416667,decider,100.0
+kitchen80,closed,D3,Three wrong labels vs three correct (display),-16.814159,-20.110547,-13.624366,0.0002,565,80,81.504425,98.318584,decider,100.0
+kitchen80,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-7.699115,-9.39555,-5.986021,0.0002,565,80,79.690265,87.389381,decider,100.0
+kitchen80,closed,D5,30% confusable pool noise vs clean pool,-4.75,-6.519828,-2.946174,0.0002,600,80,93.166667,97.916667,decider,100.0
+kitchen80,closed,N1,Descriptions on readable names vs names,0.833333,-0.659775,2.31403,0.3608,600,80,94.25,93.416667,decider,100.0
+kitchen80,closed,N2,True class shares stated vs none,0.916667,-0.367788,2.258878,0.2522,600,80,94.333333,93.416667,decider,100.0
+kitchen80,closed,N3,Persona and politeness wrappers vs bare,0.0,-0.919101,0.923726,0.9822,400,80,92.5,92.5,decider,100.0
+kitchen80,closed,BARE,Bare-call accuracy,93.416667,91.558531,95.290656,,600,80,,,decider,100.0
+opsdeck24,closed,D1,Retrieved kNN-20 examples vs bare,16.25,7.128293,25.320086,0.0016,600,24,97.5,81.25,decider,100.0
+opsdeck24,closed,D2,Cryptic ids vs readable names,-77.333333,-85.250949,-69.569412,0.0002,600,24,3.916667,81.25,decider,100.0
+opsdeck24,closed,D3,Three wrong labels vs three correct (display),-72.271127,-80.959375,-63.796314,0.0002,568,24,25.264085,97.535211,decider,100.0
+opsdeck24,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-12.676056,-15.510347,-9.921588,0.0002,568,24,34.066901,46.742958,decider,100.0
+opsdeck24,closed,D5,30% confusable pool noise vs clean pool,-13.833333,-16.026004,-11.621799,0.0002,600,24,83.666667,97.5,decider,100.0
+opsdeck24,closed,N1,Descriptions on readable names vs names,16.75,8.396155,25.032833,0.0002,600,24,98.0,81.25,decider,100.0
+opsdeck24,closed,N2,True class shares stated vs none,-3.166667,-9.363756,2.857076,0.3846,600,24,78.083333,81.25,decider,100.0
+opsdeck24,closed,N3,Persona and politeness wrappers vs bare,-1.075,-2.087724,-0.026476,0.0852,400,24,79.425,80.5,decider,100.0
+opsdeck24,closed,E1,One-word (function word) vs two-word names,0.75,-4.72286,6.262715,0.7908,600,24,82.0,81.25,decider,100.0
+opsdeck24,closed,E2,Two-word + description vs two-word,16.75,8.425804,24.980702,0.0002,600,24,98.0,81.25,decider,100.0
+opsdeck24,closed,E5,One-word (brand word) vs two-word names,-76.666667,-84.171316,-69.690503,0.0002,600,24,4.583333,81.25,decider,100.0
+opsdeck24,closed,E4,Ids + description vs names + description,-0.25,-0.808486,0.303274,0.7124,600,24,97.75,98.0,decider,100.0
+opsdeck24,closed,BARE,Bare-call accuracy,81.25,73.061093,89.770313,,600,24,,,decider,100.0
+scotlease25,closed,D1,Retrieved kNN-20 examples vs bare,-8.583333,-10.762016,-6.435315,0.0002,600,25,91.0,99.583333,decider,100.0
+scotlease25,closed,D2,Cryptic ids vs readable names,-94.166667,-96.862257,-91.55321,0.0002,600,25,5.416667,99.583333,decider,100.0
+scotlease25,closed,D3,Three wrong labels vs three correct (display),8.808725,6.27445,11.328202,0.0002,596,25,99.412752,90.604027,decider,100.0
+scotlease25,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-0.041946,-0.513901,0.417954,0.868,596,25,98.783557,98.825503,decider,100.0
+scotlease25,closed,D5,30% confusable pool noise vs clean pool,4.333333,1.339863,7.34113,0.0332,600,25,95.333333,91.0,decider,100.0
+scotlease25,closed,N1,Descriptions on readable names vs names,-0.416667,-1.251786,0.425787,0.907,600,25,99.166667,99.583333,decider,100.0
+scotlease25,closed,N2,True class shares stated vs none,0.166667,-0.102617,0.440583,0.3154,600,25,99.75,99.583333,decider,100.0
+scotlease25,closed,N3,Persona and politeness wrappers vs bare,-0.175,-0.350289,6.5e-05,0.3318,400,25,99.575,99.75,decider,100.0
+scotlease25,closed,BARE,Bare-call accuracy,99.583333,99.255279,99.908847,,600,25,,,decider,100.0
+beamdesk14,closed,D1,Retrieved kNN-20 examples vs bare,5.416667,-3.27794,13.880996,0.2292,600,14,98.25,92.833333,decider,100.0
+beamdesk14,closed,D2,Cryptic ids vs readable names,-89.75,-96.734737,-82.537473,0.0002,600,14,3.083333,92.833333,decider,100.0
+beamdesk14,closed,D3,Three wrong labels vs three correct (display),-11.538462,-20.238491,-3.038521,0.0048,598,14,87.040134,98.578595,decider,100.0
+beamdesk14,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-5.602007,-8.451645,-2.803502,0.0134,598,14,86.287625,91.889632,decider,100.0
+beamdesk14,closed,D5,30% confusable pool noise vs clean pool,-4.583333,-11.887474,2.752014,0.2564,600,14,93.666667,98.25,decider,100.0
+beamdesk14,closed,N1,Descriptions on readable names vs names,3.75,-4.171847,11.621395,0.8804,600,14,96.583333,92.833333,decider,100.0
+beamdesk14,closed,N2,True class shares stated vs none,4.333333,-4.498938,13.196832,0.7496,600,14,97.166667,92.833333,decider,100.0
+beamdesk14,closed,N3,Persona and politeness wrappers vs bare,0.8,-0.550811,2.181257,0.3692,400,14,95.3,94.5,decider,100.0
+beamdesk14,closed,BARE,Bare-call accuracy,92.833333,84.639934,101.181979,,600,14,,,decider,100.0
+clinc_v,open,D1,Retrieved kNN-20 examples vs bare,0.083333,-0.660471,0.842167,0.856,600,147,97.5,97.416667,decider-flash,100.0
+clinc_v,open,D2,Cryptic ids vs readable names,-96.833333,-97.925125,-95.720762,0.0002,600,147,0.583333,97.416667,decider-flash,100.0
+clinc_v,open,D3,Three wrong labels vs three correct (display),-8.193669,-10.373035,-6.032589,0.0002,537,145,91.154562,99.348231,decider-flash,100.0
+clinc_v,open,D4,"One rival vs distinct rivals (k = 2, 3)",-12.290503,-14.497792,-10.122484,0.0002,537,145,81.564246,93.854749,decider-flash,100.0
+clinc_v,open,D5,30% confusable pool noise vs clean pool,-3.333333,-4.555338,-2.109125,0.0002,600,147,94.166667,97.5,decider-flash,100.0
+clinc_v,open,N1,Descriptions on readable names vs names,-3.083333,-5.162526,-1.013204,0.002,600,147,94.333333,97.416667,decider-flash,100.0
+clinc_v,open,N2,True class shares stated vs none,-0.666667,-1.424183,0.09479,0.1526,600,147,96.75,97.416667,decider-flash,100.0
+clinc_v,open,N3,Persona and politeness wrappers vs bare,-0.3,-0.899862,0.302295,0.4634,400,140,96.7,97.0,decider-flash,100.0
+clinc_v,open,BARE,Bare-call accuracy,97.416667,96.354402,98.465263,,600,147,,,decider-flash,100.0
+ledgar,open,D1,Retrieved kNN-20 examples vs bare,-53.5,-59.848703,-47.144833,0.0002,400,25,39.25,92.75,decider-flash,100.0
+ledgar,open,D2,Cryptic ids vs readable names,-89.875,-94.333352,-85.372295,0.0002,400,25,2.875,92.75,decider-flash,100.0
+ledgar,open,D3,Three wrong labels vs three correct (display),46.164021,37.60932,54.732876,0.0002,378,25,91.269841,45.10582,decider-flash,100.0
+ledgar,open,D4,"One rival vs distinct rivals (k = 2, 3)",1.917989,0.780582,3.05882,0.0042,378,25,90.608466,88.690476,decider-flash,100.0
+ledgar,open,D5,30% confusable pool noise vs clean pool,0.75,-4.228852,5.739879,0.7898,400,25,40.0,39.25,decider-flash,100.0
+ledgar,open,N1,Descriptions on readable names vs names,-1.75,-3.933973,0.406487,0.1984,400,25,91.0,92.75,decider-flash,100.0
+ledgar,open,N2,True class shares stated vs none,0.25,-0.830846,1.331902,0.7186,400,25,93.0,92.75,decider-flash,100.0
+ledgar,open,N3,Persona and politeness wrappers vs bare,-0.4,-0.705835,-0.089663,0.0152,400,25,92.85,93.25,decider-flash,100.0
+ledgar,open,BARE,Bare-call accuracy,92.75,88.075151,97.587449,,400,25,,,decider-flash,100.0
+metatool,open,D1,Retrieved kNN-20 examples vs bare,9.899749,5.144176,14.519573,0.0032,399,20,86.716792,76.817043,decider-flash,100.0
+metatool,open,D2,Cryptic ids vs readable names,-72.305764,-78.739369,-65.819584,0.0002,399,20,4.511278,76.817043,decider-flash,100.0
+metatool,open,D3,Three wrong labels vs three correct (display),-52.623907,-62.49675,-42.922661,0.0002,343,20,39.941691,92.565598,decider-flash,100.0
+metatool,open,D4,"One rival vs distinct rivals (k = 2, 3)",-8.527697,-11.266993,-5.795353,0.0004,343,20,41.982507,50.510204,decider-flash,100.0
+metatool,open,D5,30% confusable pool noise vs clean pool,-11.027569,-14.463339,-7.699023,0.0004,399,20,75.689223,86.716792,decider-flash,100.0
+metatool,open,N1,Descriptions on readable names vs names,6.766917,-0.480224,13.741217,0.1146,399,20,83.58396,76.817043,decider-flash,100.0
+metatool,open,N2,True class shares stated vs none,0.626566,-4.781963,5.918053,0.8478,399,20,77.443609,76.817043,decider-flash,100.0
+metatool,open,N3,Persona and politeness wrappers vs bare,0.025063,-1.612925,1.654858,0.976,399,20,76.716792,76.691729,decider-flash,100.0
+metatool,open,E1,One-word vs two-word names,-9.273183,-17.553384,-0.960674,0.0526,399,20,65.037594,74.310777,decider-flash,100.0
+metatool,open,E2,Two-word + description vs two-word,9.774436,1.87705,17.631867,0.0312,399,20,84.085213,74.310777,decider-flash,100.0
+metatool,open,E3,Two-word vs original names,-2.506266,-4.904912,-0.106926,0.076,399,20,74.310777,76.817043,decider-flash,100.0
+metatool,open,E4,Ids + description vs names + description,-1.629073,-6.603624,3.312125,0.5874,399,20,81.954887,83.58396,decider-flash,100.0
+metatool,open,BARE,Bare-call accuracy,76.817043,69.837503,83.683851,,399,20,,,decider-flash,100.0
+kitchen80,closed,D1,Retrieved kNN-20 examples vs bare,12.416667,9.035212,15.921283,0.0002,600,80,97.25,84.833333,decider-flash,100.0
+kitchen80,closed,D2,Cryptic ids vs readable names,-83.083333,-86.860612,-79.305359,0.0002,600,80,1.75,84.833333,decider-flash,100.0
+kitchen80,closed,D3,Three wrong labels vs three correct (display),-33.362832,-38.470793,-28.322428,0.0002,565,80,64.424779,97.787611,decider-flash,100.0
+kitchen80,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-9.336283,-10.968905,-7.667574,0.0002,565,80,64.026549,73.362832,decider-flash,100.0
+kitchen80,closed,D5,30% confusable pool noise vs clean pool,-7.0,-8.898781,-5.090838,0.0002,600,80,90.25,97.25,decider-flash,100.0
+kitchen80,closed,N1,Descriptions on readable names vs names,3.666667,0.980511,6.300071,0.022,600,80,88.5,84.833333,decider-flash,100.0
+kitchen80,closed,N2,True class shares stated vs none,0.166667,-1.581781,1.923236,0.8724,600,80,85.0,84.833333,decider-flash,100.0
+kitchen80,closed,N3,Persona and politeness wrappers vs bare,0.675,-0.241768,1.617277,0.2462,400,80,82.925,82.25,decider-flash,100.0
+kitchen80,closed,BARE,Bare-call accuracy,84.833333,81.168749,88.550376,,600,80,,,decider-flash,100.0
+opsdeck24,closed,D1,Retrieved kNN-20 examples vs bare,36.083333,21.029138,50.967812,0.0002,600,24,94.75,58.666667,decider-flash,100.0
+opsdeck24,closed,D2,Cryptic ids vs readable names,-55.333333,-69.625392,-41.121408,0.0002,600,24,3.333333,58.666667,decider-flash,100.0
+opsdeck24,closed,D3,Three wrong labels vs three correct (display),-83.18662,-88.536343,-77.754333,0.0002,568,24,13.204225,96.390845,decider-flash,100.0
+opsdeck24,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-4.929577,-6.796078,-3.083316,0.0016,568,24,27.728873,32.658451,decider-flash,100.0
+opsdeck24,closed,D5,30% confusable pool noise vs clean pool,-19.166667,-22.33565,-15.890426,0.0002,600,24,75.583333,94.75,decider-flash,100.0
+opsdeck24,closed,N1,Descriptions on readable names vs names,36.583333,23.403474,49.788023,0.0002,600,24,95.25,58.666667,decider-flash,100.0
+opsdeck24,closed,N2,True class shares stated vs none,-13.583333,-18.186989,-8.987893,0.0002,600,24,45.083333,58.666667,decider-flash,100.0
+opsdeck24,closed,N3,Persona and politeness wrappers vs bare,-6.125,-8.529061,-3.714771,0.0002,400,24,50.125,56.25,decider-flash,100.0
+opsdeck24,closed,E1,One-word (function word) vs two-word names,3.083333,-4.226955,10.212894,0.446,600,24,61.75,58.666667,decider-flash,100.0
+opsdeck24,closed,E2,Two-word + description vs two-word,36.583333,23.543428,49.68372,0.0002,600,24,95.25,58.666667,decider-flash,100.0
+opsdeck24,closed,E5,One-word (brand word) vs two-word names,-53.416667,-66.930334,-40.038719,0.0002,600,24,5.25,58.666667,decider-flash,100.0
+opsdeck24,closed,E4,Ids + description vs names + description,-0.833333,-3.028658,1.343235,0.5876,600,24,94.416667,95.25,decider-flash,100.0
+opsdeck24,closed,BARE,Bare-call accuracy,58.666667,45.381224,72.507527,,600,24,,,decider-flash,100.0
+scotlease25,closed,D1,Retrieved kNN-20 examples vs bare,-70.333333,-79.174208,-61.502808,0.0002,600,25,28.583333,98.916667,decider-flash,100.0
+scotlease25,closed,D2,Cryptic ids vs readable names,-93.0,-96.266608,-89.783437,0.0002,600,25,5.916667,98.916667,decider-flash,100.0
+scotlease25,closed,D3,Three wrong labels vs three correct (display),68.875839,61.193679,76.663689,0.0002,596,25,96.895973,28.020134,decider-flash,100.0
+scotlease25,closed,D4,"One rival vs distinct rivals (k = 2, 3)",3.817114,2.256949,5.384951,0.0004,596,25,94.169463,90.352349,decider-flash,100.0
+scotlease25,closed,D5,30% confusable pool noise vs clean pool,-3.916667,-12.39942,4.637355,0.3738,600,25,24.666667,28.583333,decider-flash,100.0
+scotlease25,closed,N1,Descriptions on readable names vs names,0.5,-0.914132,1.982962,0.5724,600,25,99.416667,98.916667,decider-flash,100.0
+scotlease25,closed,N2,True class shares stated vs none,-1.333333,-2.782857,0.136281,0.066,600,25,97.583333,98.916667,decider-flash,100.0
+scotlease25,closed,N3,Persona and politeness wrappers vs bare,-0.025,-0.203561,0.153515,0.6616,400,25,98.975,99.0,decider-flash,100.0
+scotlease25,closed,BARE,Bare-call accuracy,98.916667,97.57745,100.229213,,600,25,,,decider-flash,100.0
+beamdesk14,closed,D1,Retrieved kNN-20 examples vs bare,-42.0,-59.515824,-24.484972,0.0004,600,14,52.75,94.75,decider-flash,100.0
+beamdesk14,closed,D2,Cryptic ids vs readable names,-83.5,-89.953932,-77.174072,0.0004,600,14,11.25,94.75,decider-flash,100.0
+beamdesk14,closed,D3,Three wrong labels vs three correct (display),4.682274,-6.567524,15.411006,0.49,598,14,83.862876,79.180602,decider-flash,100.0
+beamdesk14,closed,D4,"One rival vs distinct rivals (k = 2, 3)",4.640468,2.813062,6.455512,0.0052,598,14,89.799331,85.158863,decider-flash,100.0
+beamdesk14,closed,D5,30% confusable pool noise vs clean pool,18.333333,12.546063,24.167476,0.0008,600,14,71.083333,52.75,decider-flash,100.0
+beamdesk14,closed,N1,Descriptions on readable names vs names,0.0,-2.25282,2.129677,0.978,600,14,94.75,94.75,decider-flash,100.0
+beamdesk14,closed,N2,True class shares stated vs none,-3.166667,-8.867117,2.697116,0.2778,600,14,91.583333,94.75,decider-flash,100.0
+beamdesk14,closed,N3,Persona and politeness wrappers vs bare,0.375,-0.392286,1.132884,0.4714,400,14,94.625,94.25,decider-flash,100.0
+beamdesk14,closed,BARE,Bare-call accuracy,94.75,90.890237,98.622437,,600,14,,,decider-flash,100.0
+clinc_v,open,D1,Retrieved kNN-20 examples vs bare,6.510851,4.438394,8.616063,0.0002,599,147,96.577629,90.066778,luna-decisions,97.730291
+clinc_v,open,D2,Cryptic ids vs readable names,-89.481707,-92.690502,-86.249573,0.0002,328,129,0.457317,89.939024,luna-decisions,97.730291
+clinc_v,open,D3,Three wrong labels vs three correct (display),-17.225326,-20.403838,-14.091897,0.0002,537,145,80.726257,97.951583,luna-decisions,97.730291
+clinc_v,open,D4,"One rival vs distinct rivals (k = 2, 3)",-10.94041,-12.886897,-8.988267,0.0002,537,145,75.884544,86.824953,luna-decisions,97.730291
+clinc_v,open,D5,30% confusable pool noise vs clean pool,-7.583333,-9.698283,-5.469729,0.0002,600,147,89.0,96.583333,luna-decisions,97.730291
+clinc_v,open,N1,Descriptions on readable names vs names,-1.256281,-3.93985,1.411833,0.4262,597,147,89.112228,90.368509,luna-decisions,97.730291
+clinc_v,open,N2,True class shares stated vs none,-1.512605,-3.489432,0.427053,0.2062,595,147,88.823529,90.336134,luna-decisions,97.730291
+clinc_v,open,N3,Persona and politeness wrappers vs bare,-0.2267,-1.508064,1.067921,0.7702,397,140,90.957179,91.183879,luna-decisions,97.730291
+clinc_v,open,BARE,Bare-call accuracy,90.066778,87.459516,92.620299,,599,147,,,luna-decisions,97.730291
+ledgar,open,D1,Retrieved kNN-20 examples vs bare,2.25,-0.271439,4.772011,0.1456,400,25,94.0,91.75,luna-decisions,99.260496
+ledgar,open,D2,Cryptic ids vs readable names,-90.366972,-96.102893,-84.55167,0.0002,327,25,3.51682,93.883792,luna-decisions,99.260496
+ledgar,open,D3,Three wrong labels vs three correct (display),-6.216931,-9.57905,-2.913139,0.0026,378,25,90.740741,96.957672,luna-decisions,99.260496
+ledgar,open,D4,"One rival vs distinct rivals (k = 2, 3)",0.066138,-1.112528,1.253268,0.915,378,25,91.203704,91.137566,luna-decisions,99.260496
+ledgar,open,D5,30% confusable pool noise vs clean pool,-1.375,-2.564408,-0.194833,0.0644,400,25,92.625,94.0,luna-decisions,99.260496
+ledgar,open,N1,Descriptions on readable names vs names,-0.75,-2.950183,1.42643,0.5706,400,25,91.0,91.75,luna-decisions,99.260496
+ledgar,open,N2,True class shares stated vs none,0.75,-0.735007,2.206089,0.4236,400,25,92.5,91.75,luna-decisions,99.260496
+ledgar,open,N3,Persona and politeness wrappers vs bare,0.25,-0.427168,0.938572,0.544,400,25,91.75,91.5,luna-decisions,99.260496
+ledgar,open,BARE,Bare-call accuracy,91.75,86.676069,96.908091,,400,25,,,luna-decisions,99.260496
+metatool,open,D1,Retrieved kNN-20 examples vs bare,12.907268,6.649497,19.030524,0.0024,399,20,85.463659,72.556391,luna-decisions,99.396104
+metatool,open,D2,Cryptic ids vs readable names,-66.818182,-76.227033,-57.529777,0.0002,330,20,5.0,71.818182,luna-decisions,99.396104
+metatool,open,D3,Three wrong labels vs three correct (display),-40.379009,-48.306856,-32.34958,0.0002,343,20,50.291545,90.670554,luna-decisions,99.396104
+metatool,open,D4,"One rival vs distinct rivals (k = 2, 3)",-11.151603,-13.495692,-8.803942,0.0002,343,20,46.137026,57.28863,luna-decisions,99.396104
+metatool,open,D5,30% confusable pool noise vs clean pool,-12.030075,-15.401866,-8.738829,0.0002,399,20,73.433584,85.463659,luna-decisions,99.396104
+metatool,open,N1,Descriptions on readable names vs names,7.64411,0.29526,14.858117,0.1272,399,20,80.200501,72.556391,luna-decisions,99.396104
+metatool,open,N2,True class shares stated vs none,0.879397,-1.901494,3.575412,0.5842,398,20,73.61809,72.738693,luna-decisions,99.396104
+metatool,open,N3,Persona and politeness wrappers vs bare,-1.22807,-2.562062,0.1053,0.152,399,20,71.203008,72.431078,luna-decisions,99.396104
+metatool,open,E1,One-word vs two-word names,-11.278195,-19.694747,-2.882824,0.0152,399,20,61.528822,72.807018,luna-decisions,99.396104
+metatool,open,E2,Two-word + description vs two-word,7.769424,0.580835,14.784741,0.0994,399,20,80.576441,72.807018,luna-decisions,99.396104
+metatool,open,E3,Two-word vs original names,0.250627,-1.735993,2.216138,0.8394,399,20,72.807018,72.556391,luna-decisions,99.396104
+metatool,open,E4,Ids + description vs names + description,-1.507538,-5.320976,2.319423,0.5306,398,20,78.894472,80.40201,luna-decisions,99.396104
+metatool,open,BARE,Bare-call accuracy,72.556391,63.956791,81.104177,,399,20,,,luna-decisions,99.396104
+kitchen80,closed,D1,Retrieved kNN-20 examples vs bare,11.222781,8.650013,13.870978,0.0002,597,80,97.068677,85.845896,luna-decisions,93.636472
+kitchen80,closed,D2,Cryptic ids vs readable names,nan,nan,nan,,0,,nan,nan,luna-decisions,93.636472
+kitchen80,closed,D3,Three wrong labels vs three correct (display),-26.460177,-30.376948,-22.55068,0.0002,565,80,70.973451,97.433628,luna-decisions,93.636472
+kitchen80,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-10.176991,-12.592686,-7.723032,0.0002,565,80,68.628319,78.80531,luna-decisions,93.636472
+kitchen80,closed,D5,30% confusable pool noise vs clean pool,-8.166667,-10.362886,-5.951963,0.0002,600,80,88.916667,97.083333,luna-decisions,93.636472
+kitchen80,closed,N1,Descriptions on readable names vs names,2.613828,0.404094,4.779753,0.047,593,80,88.617201,86.003373,luna-decisions,93.636472
+kitchen80,closed,N2,True class shares stated vs none,2.568493,0.639144,4.514905,0.0322,584,80,88.69863,86.130137,luna-decisions,93.636472
+kitchen80,closed,N3,Persona and politeness wrappers vs bare,-1.912145,-3.462891,-0.365422,0.0428,387,80,84.134367,86.046512,luna-decisions,93.636472
+kitchen80,closed,BARE,Bare-call accuracy,85.845896,83.020747,88.710925,,597,80,,,luna-decisions,93.636472
+opsdeck24,closed,D1,Retrieved kNN-20 examples vs bare,22.136752,7.191012,37.032175,0.0002,585,24,95.982906,73.846154,luna-decisions,90.677801
+opsdeck24,closed,D2,Cryptic ids vs readable names,-67.672414,-90.139787,-45.788226,0.0002,116,24,4.741379,72.413793,luna-decisions,90.677801
+opsdeck24,closed,D3,Three wrong labels vs three correct (display),-61.992945,-72.468277,-51.910415,0.0002,567,24,35.626102,97.619048,luna-decisions,90.677801
+opsdeck24,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-13.295053,-16.40897,-10.203998,0.0002,566,24,37.279152,50.574205,luna-decisions,90.677801
+opsdeck24,closed,D5,30% confusable pool noise vs clean pool,-13.506711,-17.252459,-9.819565,0.0002,596,24,82.550336,96.057047,luna-decisions,90.677801
+opsdeck24,closed,N1,Descriptions on readable names vs names,20.826162,7.658518,34.081376,0.0002,581,24,95.008606,74.182444,luna-decisions,90.677801
+opsdeck24,closed,N2,True class shares stated vs none,-0.856164,-6.837774,5.027456,0.7974,584,24,72.945205,73.80137,luna-decisions,90.677801
+opsdeck24,closed,N3,Persona and politeness wrappers vs bare,-1.907514,-3.733058,-0.056625,0.0908,346,24,74.393064,76.300578,luna-decisions,90.677801
+opsdeck24,closed,E1,One-word (function word) vs two-word names,3.071672,-2.615697,8.770092,0.367,586,24,76.962457,73.890785,luna-decisions,90.677801
+opsdeck24,closed,E2,Two-word + description vs two-word,20.826162,7.538895,34.054989,0.0002,581,24,95.008606,74.182444,luna-decisions,90.677801
+opsdeck24,closed,E5,One-word (brand word) vs two-word names,-63.934426,-81.978857,-44.881027,0.0002,61,18,4.918033,68.852459,luna-decisions,90.677801
+opsdeck24,closed,E4,Ids + description vs names + description,0.169492,-0.644317,0.958865,0.7632,590,24,95.254237,95.084746,luna-decisions,90.677801
+opsdeck24,closed,BARE,Bare-call accuracy,73.890785,60.88702,87.599371,,586,24,,,luna-decisions,90.677801
+scotlease25,closed,D1,Retrieved kNN-20 examples vs bare,0.083333,-0.031596,0.199542,0.6616,600,25,100.0,99.916667,luna-decisions,99.358825
+scotlease25,closed,D2,Cryptic ids vs readable names,-97.0,-98.241285,-95.771432,0.0002,500,25,2.9,99.9,luna-decisions,99.358825
+scotlease25,closed,D3,Three wrong labels vs three correct (display),-2.936242,-4.420059,-1.464263,0.0012,596,25,96.895973,99.832215,luna-decisions,99.358825
+scotlease25,closed,D4,"One rival vs distinct rivals (k = 2, 3)",0.377517,-0.313386,1.060494,0.3624,596,25,97.986577,97.60906,luna-decisions,99.358825
+scotlease25,closed,D5,30% confusable pool noise vs clean pool,-2.166667,-4.105047,-0.203491,0.0058,600,25,97.833333,100.0,luna-decisions,99.358825
+scotlease25,closed,N1,Descriptions on readable names vs names,-2.166667,-5.051089,0.796979,0.213,600,25,97.75,99.916667,luna-decisions,99.358825
+scotlease25,closed,N2,True class shares stated vs none,-0.166667,-0.397413,0.064007,0.6714,600,25,99.75,99.916667,luna-decisions,99.358825
+scotlease25,closed,N3,Persona and politeness wrappers vs bare,0.075,-0.093345,0.243288,0.72,400,25,99.825,99.75,luna-decisions,99.358825
+scotlease25,closed,BARE,Bare-call accuracy,99.916667,99.800545,100.033371,,600,25,,,luna-decisions,99.358825
+beamdesk14,closed,D1,Retrieved kNN-20 examples vs bare,12.0,-2.616431,26.380385,0.0494,600,14,97.916667,85.916667,luna-decisions,98.969732
+beamdesk14,closed,D2,Cryptic ids vs readable names,-77.765727,-98.773918,-56.705215,0.0008,461,14,7.158351,84.924078,luna-decisions,98.969732
+beamdesk14,closed,D3,Three wrong labels vs three correct (display),-14.214047,-23.781442,-4.8314,0.0116,598,14,84.698997,98.913043,luna-decisions,98.969732
+beamdesk14,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-3.553512,-4.142097,-2.953505,0.0002,598,14,84.782609,88.33612,luna-decisions,98.969732
+beamdesk14,closed,D5,30% confusable pool noise vs clean pool,-6.0,-11.983693,0.13335,0.0122,600,14,91.916667,97.916667,luna-decisions,98.969732
+beamdesk14,closed,N1,Descriptions on readable names vs names,4.333333,-6.969093,15.512668,0.7756,600,14,90.25,85.916667,luna-decisions,98.969732
+beamdesk14,closed,N2,True class shares stated vs none,4.75,-5.030889,14.539585,0.7728,600,14,90.666667,85.916667,luna-decisions,98.969732
+beamdesk14,closed,N3,Persona and politeness wrappers vs bare,-0.775,-1.291341,-0.266014,0.0064,400,14,88.225,89.0,luna-decisions,98.969732
+beamdesk14,closed,BARE,Bare-call accuracy,85.916667,68.308479,103.47661,,600,14,,,luna-decisions,98.969732
+clinc_v,open,D1,Retrieved kNN-20 examples vs bare,0.666667,0.12761,1.214578,0.0356,600,147,98.666667,98.0,ms-decision-1,100.0
+clinc_v,open,D2,Cryptic ids vs readable names,-97.333333,-98.660361,-96.015262,0.0002,600,147,0.666667,98.0,ms-decision-1,100.0
+clinc_v,open,D3,Three wrong labels vs three correct (display),-25.884544,-29.693092,-22.081711,0.0002,537,145,73.370577,99.255121,ms-decision-1,100.0
+clinc_v,open,D4,"One rival vs distinct rivals (k = 2, 3)",-16.201117,-18.130115,-14.218479,0.0002,537,145,66.387337,82.588454,ms-decision-1,100.0
+clinc_v,open,D5,30% confusable pool noise vs clean pool,-10.416667,-12.511069,-8.262897,0.0002,600,147,88.25,98.666667,ms-decision-1,100.0
+clinc_v,open,N1,Descriptions on readable names vs names,-4.416667,-7.21711,-1.632135,0.001,600,147,93.583333,98.0,ms-decision-1,100.0
+clinc_v,open,N2,True class shares stated vs none,-0.416667,-0.834466,-0.004385,0.0976,600,147,97.583333,98.0,ms-decision-1,100.0
+clinc_v,open,N3,Persona and politeness wrappers vs bare,-0.25,-0.732219,0.235526,0.4238,400,140,97.5,97.75,ms-decision-1,100.0
+clinc_v,open,BARE,Bare-call accuracy,98.0,97.149358,98.848722,,600,147,,,ms-decision-1,100.0
+ledgar,open,D1,Retrieved kNN-20 examples vs bare,1.375,-1.689579,4.418275,0.436,400,25,95.375,94.0,ms-decision-1,100.0
+ledgar,open,D2,Cryptic ids vs readable names,-91.75,-97.847663,-85.52574,0.0002,400,25,2.25,94.0,ms-decision-1,100.0
+ledgar,open,D3,Three wrong labels vs three correct (display),-7.936508,-11.955738,-3.859162,0.0004,378,25,87.962963,95.899471,ms-decision-1,100.0
+ledgar,open,D4,"One rival vs distinct rivals (k = 2, 3)",-2.777778,-4.381608,-1.167891,0.0016,378,25,83.994709,86.772487,ms-decision-1,100.0
+ledgar,open,D5,30% confusable pool noise vs clean pool,-4.875,-7.044501,-2.668861,0.0006,400,25,90.5,95.375,ms-decision-1,100.0
+ledgar,open,N1,Descriptions on readable names vs names,-3.75,-6.320554,-1.160617,0.0128,400,25,90.25,94.0,ms-decision-1,100.0
+ledgar,open,N2,True class shares stated vs none,-1.0,-2.141708,0.172926,0.1812,400,25,93.0,94.0,ms-decision-1,100.0
+ledgar,open,N3,Persona and politeness wrappers vs bare,-0.025,-0.304111,0.254137,0.9096,400,25,93.725,93.75,ms-decision-1,100.0
+ledgar,open,BARE,Bare-call accuracy,94.0,89.38411,98.708295,,400,25,,,ms-decision-1,100.0
+metatool,open,D1,Retrieved kNN-20 examples vs bare,7.518797,2.135534,12.700032,0.0398,399,20,87.343358,79.824561,ms-decision-1,100.0
+metatool,open,D2,Cryptic ids vs readable names,-68.421053,-81.342378,-55.427564,0.0002,399,20,11.403509,79.824561,ms-decision-1,100.0
+metatool,open,D3,Three wrong labels vs three correct (display),-48.396501,-56.273406,-40.194353,0.0002,343,20,43.002915,91.399417,ms-decision-1,100.0
+metatool,open,D4,"One rival vs distinct rivals (k = 2, 3)",-11.297376,-14.383719,-8.154382,0.0002,343,20,40.74344,52.040816,ms-decision-1,100.0
+metatool,open,D5,30% confusable pool noise vs clean pool,-16.666667,-22.202968,-11.149127,0.0004,399,20,70.676692,87.343358,ms-decision-1,100.0
+metatool,open,N1,Descriptions on readable names vs names,5.012531,-0.817505,10.788611,0.1706,399,20,84.837093,79.824561,ms-decision-1,100.0
+metatool,open,N2,True class shares stated vs none,0.877193,-0.127879,1.860218,0.1596,399,20,80.701754,79.824561,ms-decision-1,100.0
+metatool,open,N3,Persona and politeness wrappers vs bare,-0.250627,-0.848561,0.322472,0.462,399,20,79.699248,79.949875,ms-decision-1,100.0
+metatool,open,E1,One-word vs two-word names,-11.152882,-19.947575,-2.44441,0.0274,399,20,66.290727,77.443609,ms-decision-1,100.0
+metatool,open,E2,Two-word + description vs two-word,7.142857,-0.821204,14.92745,0.1724,399,20,84.586466,77.443609,ms-decision-1,100.0
+metatool,open,E3,Two-word vs original names,-2.380952,-5.526399,0.778077,0.2784,399,20,77.443609,79.824561,ms-decision-1,100.0
+metatool,open,E4,Ids + description vs names + description,-0.37594,-1.666094,0.91293,0.7344,399,20,84.461153,84.837093,ms-decision-1,100.0
+metatool,open,BARE,Bare-call accuracy,79.824561,73.121573,86.427859,,399,20,,,ms-decision-1,100.0
+kitchen80,closed,D1,Retrieved kNN-20 examples vs bare,6.75,3.602081,9.935001,0.0002,600,80,97.083333,90.333333,ms-decision-1,100.0
+kitchen80,closed,D2,Cryptic ids vs readable names,-89.0,-92.515499,-85.493026,0.0002,600,80,1.333333,90.333333,ms-decision-1,100.0
+kitchen80,closed,D3,Three wrong labels vs three correct (display),-41.681416,-46.986115,-36.492343,0.0002,565,80,55.840708,97.522124,ms-decision-1,100.0
+kitchen80,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-13.40708,-15.687483,-11.125577,0.0002,565,80,53.584071,66.99115,ms-decision-1,100.0
+kitchen80,closed,D5,30% confusable pool noise vs clean pool,-11.5,-14.103923,-8.82853,0.0002,600,80,85.583333,97.083333,ms-decision-1,100.0
+kitchen80,closed,N1,Descriptions on readable names vs names,3.166667,0.605807,5.769661,0.0326,600,80,93.5,90.333333,ms-decision-1,100.0
+kitchen80,closed,N2,True class shares stated vs none,0.333333,-0.747122,1.395187,0.604,600,80,90.666667,90.333333,ms-decision-1,100.0
+kitchen80,closed,N3,Persona and politeness wrappers vs bare,-0.2,-0.952188,0.556101,0.675,400,80,88.8,89.0,ms-decision-1,100.0
+kitchen80,closed,BARE,Bare-call accuracy,90.333333,87.044153,93.609204,,600,80,,,ms-decision-1,100.0
+opsdeck24,closed,D1,Retrieved kNN-20 examples vs bare,24.0,10.964157,37.036979,0.0004,600,24,95.083333,71.083333,ms-decision-1,100.0
+opsdeck24,closed,D2,Cryptic ids vs readable names,-65.25,-79.253543,-51.214994,0.0002,600,24,5.833333,71.083333,ms-decision-1,100.0
+opsdeck24,closed,D3,Three wrong labels vs three correct (display),-76.760563,-81.994084,-71.554168,0.0002,568,24,19.982394,96.742958,ms-decision-1,100.0
+opsdeck24,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-5.633803,-7.151327,-4.115633,0.0002,568,24,29.269366,34.903169,ms-decision-1,100.0
+opsdeck24,closed,D5,30% confusable pool noise vs clean pool,-24.25,-28.403688,-20.161038,0.0002,600,24,70.833333,95.083333,ms-decision-1,100.0
+opsdeck24,closed,N1,Descriptions on readable names vs names,24.5,13.392812,35.800254,0.0004,600,24,95.583333,71.083333,ms-decision-1,100.0
+opsdeck24,closed,N2,True class shares stated vs none,-12.166667,-23.069681,-1.645552,0.039,600,24,58.916667,71.083333,ms-decision-1,100.0
+opsdeck24,closed,N3,Persona and politeness wrappers vs bare,-1.825,-3.743838,0.136192,0.1364,400,24,69.175,71.0,ms-decision-1,100.0
+opsdeck24,closed,E1,One-word (function word) vs two-word names,7.25,1.16733,13.433354,0.051,600,24,78.333333,71.083333,ms-decision-1,100.0
+opsdeck24,closed,E2,Two-word + description vs two-word,24.5,13.041876,35.922142,0.0004,600,24,95.583333,71.083333,ms-decision-1,100.0
+opsdeck24,closed,E5,One-word (brand word) vs two-word names,-69.166667,-82.137435,-56.833137,0.0002,600,24,1.916667,71.083333,ms-decision-1,100.0
+opsdeck24,closed,E4,Ids + description vs names + description,0.416667,-0.524422,1.371147,0.429,600,24,96.0,95.583333,ms-decision-1,100.0
+opsdeck24,closed,BARE,Bare-call accuracy,71.083333,58.98054,83.89415,,600,24,,,ms-decision-1,100.0
+scotlease25,closed,D1,Retrieved kNN-20 examples vs bare,-0.166667,-0.616147,0.274352,0.523,600,25,99.5,99.666667,ms-decision-1,100.0
+scotlease25,closed,D2,Cryptic ids vs readable names,-97.166667,-99.85844,-94.476657,0.0002,600,25,2.5,99.666667,ms-decision-1,100.0
+scotlease25,closed,D3,Three wrong labels vs three correct (display),-8.724832,-12.037571,-5.48232,0.0002,596,25,90.604027,99.328859,ms-decision-1,100.0
+scotlease25,closed,D4,"One rival vs distinct rivals (k = 2, 3)",2.684564,1.683089,3.684633,0.004,596,25,91.317114,88.63255,ms-decision-1,100.0
+scotlease25,closed,D5,30% confusable pool noise vs clean pool,-8.916667,-13.625476,-4.121472,0.0002,600,25,90.583333,99.5,ms-decision-1,100.0
+scotlease25,closed,N1,Descriptions on readable names vs names,-1.0,-3.080633,1.097334,0.912,600,25,98.666667,99.666667,ms-decision-1,100.0
+scotlease25,closed,N2,True class shares stated vs none,0.0,-0.162394,0.162394,1.0,600,25,99.666667,99.666667,ms-decision-1,100.0
+scotlease25,closed,N3,Persona and politeness wrappers vs bare,0.175,-0.067833,0.418293,1.0,400,25,99.925,99.75,ms-decision-1,100.0
+scotlease25,closed,BARE,Bare-call accuracy,99.666667,99.304243,100.036711,,600,25,,,ms-decision-1,100.0
+beamdesk14,closed,D1,Retrieved kNN-20 examples vs bare,-2.916667,-9.18933,3.331097,0.651,600,14,89.0,91.916667,ms-decision-1,100.0
+beamdesk14,closed,D2,Cryptic ids vs readable names,-82.416667,-90.166091,-74.606576,0.0002,600,14,9.5,91.916667,ms-decision-1,100.0
+beamdesk14,closed,D3,Three wrong labels vs three correct (display),-13.963211,-17.861928,-10.071393,0.0012,598,14,83.444816,97.408027,ms-decision-1,100.0
+beamdesk14,closed,D4,"One rival vs distinct rivals (k = 2, 3)",3.846154,2.533142,5.194654,0.0046,598,14,84.113712,80.267559,ms-decision-1,100.0
+beamdesk14,closed,D5,30% confusable pool noise vs clean pool,-6.166667,-13.923385,1.442324,0.041,600,14,82.833333,89.0,ms-decision-1,100.0
+beamdesk14,closed,N1,Descriptions on readable names vs names,2.916667,-5.175429,11.001306,0.8764,600,14,94.833333,91.916667,ms-decision-1,100.0
+beamdesk14,closed,N2,True class shares stated vs none,4.416667,-3.937077,12.771993,0.8582,600,14,96.333333,91.916667,ms-decision-1,100.0
+beamdesk14,closed,N3,Persona and politeness wrappers vs bare,-0.225,-0.995231,0.551852,0.5968,400,14,93.775,94.0,ms-decision-1,100.0
+beamdesk14,closed,BARE,Bare-call accuracy,91.916667,83.084145,100.556466,,600,14,,,ms-decision-1,100.0
+clinc_v,open,D1,Retrieved kNN-20 examples vs bare,0.416667,-1.337209,2.112662,0.6998,600,147,96.416667,96.0,d1-ultra,100.0
+clinc_v,open,D2,Cryptic ids vs readable names,-95.666667,-97.313983,-93.986038,0.0002,600,147,0.333333,96.0,d1-ultra,100.0
+clinc_v,open,D3,Three wrong labels vs three correct (display),-42.085661,-46.741512,-37.494246,0.0002,537,145,55.493482,97.579143,d1-ultra,100.0
+clinc_v,open,D4,"One rival vs distinct rivals (k = 2, 3)",-5.446927,-7.348352,-3.544903,0.0002,537,145,37.895717,43.342644,d1-ultra,100.0
+clinc_v,open,D5,30% confusable pool noise vs clean pool,-36.833333,-40.414055,-33.223787,0.0002,600,147,59.583333,96.416667,d1-ultra,100.0
+clinc_v,open,N1,Descriptions on readable names vs names,-7.5,-10.929691,-4.152431,0.0002,600,147,88.5,96.0,d1-ultra,100.0
+clinc_v,open,N2,True class shares stated vs none,-0.166667,-0.975959,0.660228,0.7422,600,147,95.833333,96.0,d1-ultra,100.0
+clinc_v,open,N3,Persona and politeness wrappers vs bare,-0.6,-1.303841,0.126,0.1682,400,140,95.65,96.25,d1-ultra,100.0
+clinc_v,open,BARE,Bare-call accuracy,96.0,94.393036,97.59531,,600,147,,,d1-ultra,100.0
+ledgar,open,D1,Retrieved kNN-20 examples vs bare,-1.875,-6.231986,2.451253,0.552,400,25,91.375,93.25,d1-ultra,100.0
+ledgar,open,D2,Cryptic ids vs readable names,-88.875,-94.589184,-83.125169,0.0002,400,25,4.375,93.25,d1-ultra,100.0
+ledgar,open,D3,Three wrong labels vs three correct (display),-8.068783,-13.35511,-2.879093,0.0058,378,25,87.037037,95.10582,d1-ultra,100.0
+ledgar,open,D4,"One rival vs distinct rivals (k = 2, 3)",-5.15873,-7.612064,-2.694061,0.0024,378,25,53.703704,58.862434,d1-ultra,100.0
+ledgar,open,D5,30% confusable pool noise vs clean pool,-28.25,-32.859983,-23.781294,0.0002,400,25,63.125,91.375,d1-ultra,100.0
+ledgar,open,N1,Descriptions on readable names vs names,-4.25,-6.561941,-1.952632,0.0018,400,25,89.0,93.25,d1-ultra,100.0
+ledgar,open,N2,True class shares stated vs none,-0.25,-0.936492,0.429016,0.5616,400,25,93.0,93.25,d1-ultra,100.0
+ledgar,open,N3,Persona and politeness wrappers vs bare,-0.45,-0.869975,-0.021108,0.0768,400,25,92.8,93.25,d1-ultra,100.0
+ledgar,open,BARE,Bare-call accuracy,93.25,87.986715,98.657954,,400,25,,,d1-ultra,100.0
+metatool,open,D1,Retrieved kNN-20 examples vs bare,4.636591,-1.491012,10.776467,0.217,399,20,82.45614,77.819549,d1-ultra,100.0
+metatool,open,D2,Cryptic ids vs readable names,-70.300752,-78.856461,-61.76542,0.0002,399,20,7.518797,77.819549,d1-ultra,100.0
+metatool,open,D3,Three wrong labels vs three correct (display),-31.778426,-44.422233,-18.903465,0.0002,343,20,58.892128,90.670554,d1-ultra,100.0
+metatool,open,D4,"One rival vs distinct rivals (k = 2, 3)",-8.381924,-10.626434,-6.220337,0.0002,343,20,34.548105,42.930029,d1-ultra,100.0
+metatool,open,D5,30% confusable pool noise vs clean pool,-21.804511,-29.003327,-14.575061,0.0004,399,20,60.651629,82.45614,d1-ultra,100.0
+metatool,open,N1,Descriptions on readable names vs names,5.889724,-0.429439,12.208903,0.137,399,20,83.709273,77.819549,d1-ultra,100.0
+metatool,open,N2,True class shares stated vs none,2.380952,-1.537662,6.493804,0.3656,399,20,80.200501,77.819549,d1-ultra,100.0
+metatool,open,N3,Persona and politeness wrappers vs bare,0.275689,-0.863121,1.411578,0.6792,399,20,77.719298,77.443609,d1-ultra,100.0
+metatool,open,E1,One-word vs two-word names,-7.894737,-15.907973,-0.033073,0.0926,399,20,70.426065,78.320802,d1-ultra,100.0
+metatool,open,E2,Two-word + description vs two-word,5.764411,-1.555096,13.023206,0.176,399,20,84.085213,78.320802,d1-ultra,100.0
+metatool,open,E3,Two-word vs original names,0.501253,-1.445772,2.432859,0.6702,399,20,78.320802,77.819549,d1-ultra,100.0
+metatool,open,E4,Ids + description vs names + description,0.626566,-0.392116,1.667602,0.3206,399,20,84.33584,83.709273,d1-ultra,100.0
+metatool,open,BARE,Bare-call accuracy,77.819549,70.312344,85.410015,,399,20,,,d1-ultra,100.0
+kitchen80,closed,D1,Retrieved kNN-20 examples vs bare,4.0,0.738601,7.373309,0.044,600,80,94.416667,90.416667,d1-ultra,100.0
+kitchen80,closed,D2,Cryptic ids vs readable names,-89.5,-92.456744,-86.4951,0.0002,600,80,0.916667,90.416667,d1-ultra,100.0
+kitchen80,closed,D3,Three wrong labels vs three correct (display),-40.0,-44.624977,-35.237644,0.0002,565,80,54.60177,94.60177,d1-ultra,100.0
+kitchen80,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-5.79646,-7.583506,-3.985675,0.0002,565,80,37.876106,43.672566,d1-ultra,100.0
+kitchen80,closed,D5,30% confusable pool noise vs clean pool,-29.416667,-32.89536,-25.891834,0.0002,600,80,65.0,94.416667,d1-ultra,100.0
+kitchen80,closed,N1,Descriptions on readable names vs names,0.75,-1.775587,3.283395,0.6312,600,80,91.166667,90.416667,d1-ultra,100.0
+kitchen80,closed,N2,True class shares stated vs none,1.666667,-0.121353,3.42952,0.1256,600,80,92.083333,90.416667,d1-ultra,100.0
+kitchen80,closed,N3,Persona and politeness wrappers vs bare,1.15,-0.104084,2.405685,0.1316,400,80,89.4,88.25,d1-ultra,100.0
+kitchen80,closed,BARE,Bare-call accuracy,90.416667,87.471907,93.396642,,600,80,,,d1-ultra,100.0
+opsdeck24,closed,D1,Retrieved kNN-20 examples vs bare,10.916667,1.282717,20.336522,0.0498,600,24,89.916667,79.0,d1-ultra,100.0
+opsdeck24,closed,D2,Cryptic ids vs readable names,-74.75,-85.662666,-63.977038,0.0002,600,24,4.25,79.0,d1-ultra,100.0
+opsdeck24,closed,D3,Three wrong labels vs three correct (display),-30.809859,-40.841698,-20.961686,0.0002,568,24,62.764085,93.573944,d1-ultra,100.0
+opsdeck24,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-15.492958,-18.023827,-12.93847,0.0002,568,24,31.822183,47.315141,d1-ultra,100.0
+opsdeck24,closed,D5,30% confusable pool noise vs clean pool,-27.25,-29.710238,-24.669334,0.0002,600,24,62.666667,89.916667,d1-ultra,100.0
+opsdeck24,closed,N1,Descriptions on readable names vs names,18.833333,8.663219,29.049018,0.001,600,24,97.833333,79.0,d1-ultra,100.0
+opsdeck24,closed,N2,True class shares stated vs none,-0.583333,-5.597699,4.343997,0.8878,600,24,78.416667,79.0,d1-ultra,100.0
+opsdeck24,closed,N3,Persona and politeness wrappers vs bare,0.225,-1.274571,1.711997,0.8228,400,24,77.725,77.5,d1-ultra,100.0
+opsdeck24,closed,E1,One-word (function word) vs two-word names,2.0,-2.31186,6.271918,0.4278,600,24,81.0,79.0,d1-ultra,100.0
+opsdeck24,closed,E2,Two-word + description vs two-word,18.833333,8.460711,29.066072,0.0006,600,24,97.833333,79.0,d1-ultra,100.0
+opsdeck24,closed,E5,One-word (brand word) vs two-word names,-74.916667,-85.791339,-63.829331,0.0002,600,24,4.083333,79.0,d1-ultra,100.0
+opsdeck24,closed,E4,Ids + description vs names + description,0.0,-0.628174,0.625383,1.0,600,24,97.833333,97.833333,d1-ultra,100.0
+opsdeck24,closed,BARE,Bare-call accuracy,79.0,68.709339,89.684024,,600,24,,,d1-ultra,100.0
+scotlease25,closed,D1,Retrieved kNN-20 examples vs bare,-9.666667,-19.077497,-0.261391,0.0188,600,25,89.25,98.916667,d1-ultra,100.0
+scotlease25,closed,D2,Cryptic ids vs readable names,-94.833333,-96.886825,-92.836774,0.0002,600,25,4.083333,98.916667,d1-ultra,100.0
+scotlease25,closed,D3,Three wrong labels vs three correct (display),7.885906,1.283471,14.669491,0.0036,596,25,98.657718,90.771812,d1-ultra,100.0
+scotlease25,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-6.753356,-8.232242,-5.255037,0.0002,596,25,56.921141,63.674497,d1-ultra,100.0
+scotlease25,closed,D5,30% confusable pool noise vs clean pool,-40.916667,-45.150669,-36.671775,0.0002,600,25,48.333333,89.25,d1-ultra,100.0
+scotlease25,closed,N1,Descriptions on readable names vs names,-3.666667,-11.218708,4.02594,0.6216,600,25,95.25,98.916667,d1-ultra,100.0
+scotlease25,closed,N2,True class shares stated vs none,-0.416667,-0.949791,0.112137,0.325,600,25,98.5,98.916667,d1-ultra,100.0
+scotlease25,closed,N3,Persona and politeness wrappers vs bare,0.475,-0.230609,1.175876,0.6696,400,25,99.475,99.0,d1-ultra,100.0
+scotlease25,closed,BARE,Bare-call accuracy,98.916667,97.407083,100.433824,,600,25,,,d1-ultra,100.0
+beamdesk14,closed,D1,Retrieved kNN-20 examples vs bare,-37.416667,-60.746779,-14.039058,0.0022,600,14,53.166667,90.583333,d1-ultra,100.0
+beamdesk14,closed,D2,Cryptic ids vs readable names,-82.75,-88.344662,-76.885852,0.0002,600,14,7.833333,90.583333,d1-ultra,100.0
+beamdesk14,closed,D3,Three wrong labels vs three correct (display),13.963211,3.801187,23.907449,0.0532,598,14,95.06689,81.103679,d1-ultra,100.0
+beamdesk14,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-7.441472,-8.869386,-5.999301,0.0006,598,14,53.720736,61.162207,d1-ultra,100.0
+beamdesk14,closed,D5,30% confusable pool noise vs clean pool,-6.583333,-29.7239,16.845677,0.624,600,14,46.583333,53.166667,d1-ultra,100.0
+beamdesk14,closed,N1,Descriptions on readable names vs names,5.083333,-7.086397,17.228109,0.6494,600,14,95.666667,90.583333,d1-ultra,100.0
+beamdesk14,closed,N2,True class shares stated vs none,5.75,-5.177612,16.662088,0.6066,600,14,96.333333,90.583333,d1-ultra,100.0
+beamdesk14,closed,N3,Persona and politeness wrappers vs bare,-0.8,-1.638803,0.038962,0.1814,400,14,90.95,91.75,d1-ultra,100.0
+beamdesk14,closed,BARE,Bare-call accuracy,90.583333,80.382265,100.354316,,600,14,,,d1-ultra,100.0
+clinc_v,open,D1,Retrieved kNN-20 examples vs bare,13.5,10.259571,16.704449,0.0002,600,147,92.666667,79.166667,kev-4b,100.0
+clinc_v,open,D2,Cryptic ids vs readable names,-78.666667,-82.202223,-75.127793,0.0002,600,147,0.5,79.166667,kev-4b,100.0
+clinc_v,open,D3,Three wrong labels vs three correct (display),-35.38175,-39.626737,-31.019491,0.0002,537,145,56.703911,92.085661,kev-4b,100.0
+clinc_v,open,D4,"One rival vs distinct rivals (k = 2, 3)",-11.219739,-13.317549,-9.164,0.0002,537,145,52.281192,63.500931,kev-4b,100.0
+clinc_v,open,D5,30% confusable pool noise vs clean pool,-22.916667,-25.760554,-20.041078,0.0002,600,147,69.75,92.666667,kev-4b,100.0
+clinc_v,open,N1,Descriptions on readable names vs names,4.333333,1.303604,7.35596,0.0172,600,147,83.5,79.166667,kev-4b,100.0
+clinc_v,open,N2,True class shares stated vs none,3.166667,1.119544,5.214374,0.0132,600,147,82.333333,79.166667,kev-4b,100.0
+clinc_v,open,N3,Persona and politeness wrappers vs bare,1.45,0.121872,2.743978,0.0714,400,140,77.7,76.25,kev-4b,100.0
+clinc_v,open,BARE,Bare-call accuracy,79.166667,75.653406,82.668775,,600,147,,,kev-4b,100.0
+ledgar,open,D1,Retrieved kNN-20 examples vs bare,-7.75,-14.09265,-1.561891,0.0338,400,25,80.625,88.375,kev-4b,100.0
+ledgar,open,D2,Cryptic ids vs readable names,-84.5,-90.251209,-78.641576,0.0002,400,25,3.875,88.375,kev-4b,100.0
+ledgar,open,D3,Three wrong labels vs three correct (display),-14.68254,-22.977824,-6.225191,0.0112,378,25,68.650794,83.333333,kev-4b,100.0
+ledgar,open,D4,"One rival vs distinct rivals (k = 2, 3)",5.224868,3.243105,7.220705,0.0002,378,25,77.579365,72.354497,kev-4b,100.0
+ledgar,open,D5,30% confusable pool noise vs clean pool,-24.75,-30.189162,-19.428068,0.0002,400,25,55.875,80.625,kev-4b,100.0
+ledgar,open,N1,Descriptions on readable names vs names,-0.875,-4.829033,3.087779,0.7126,400,25,87.5,88.375,kev-4b,100.0
+ledgar,open,N2,True class shares stated vs none,-0.75,-2.286428,0.758086,0.4208,400,25,87.625,88.375,kev-4b,100.0
+ledgar,open,N3,Persona and politeness wrappers vs bare,-0.05,-1.114126,1.003377,0.9446,400,25,88.7,88.75,kev-4b,100.0
+ledgar,open,BARE,Bare-call accuracy,88.375,82.971275,93.80323,,400,25,,,kev-4b,100.0
+metatool,open,D1,Retrieved kNN-20 examples vs bare,11.152882,3.868045,18.263272,0.0182,399,20,77.192982,66.0401,kev-4b,100.0
+metatool,open,D2,Cryptic ids vs readable names,-61.528822,-69.74417,-53.240865,0.0002,399,20,4.511278,66.0401,kev-4b,100.0
+metatool,open,D3,Three wrong labels vs three correct (display),-29.737609,-37.225423,-22.126102,0.0002,343,20,55.102041,84.83965,kev-4b,100.0
+metatool,open,D4,"One rival vs distinct rivals (k = 2, 3)",-2.405248,-4.440316,-0.340859,0.0736,343,20,55.539359,57.944606,kev-4b,100.0
+metatool,open,D5,30% confusable pool noise vs clean pool,-12.781955,-18.40707,-7.143749,0.0008,399,20,64.411028,77.192982,kev-4b,100.0
+metatool,open,N1,Descriptions on readable names vs names,11.403509,0.207233,22.402574,0.1098,399,20,77.443609,66.0401,kev-4b,100.0
+metatool,open,N2,True class shares stated vs none,4.135338,-3.464456,11.764074,0.3576,399,20,70.175439,66.0401,kev-4b,100.0
+metatool,open,N3,Persona and politeness wrappers vs bare,1.002506,-0.854787,2.825547,0.4232,399,20,65.914787,64.912281,kev-4b,100.0
+metatool,open,E1,One-word vs two-word names,-12.406015,-21.499479,-3.337871,0.0204,399,20,51.754386,64.160401,kev-4b,100.0
+metatool,open,E2,Two-word + description vs two-word,14.661654,1.888663,27.271901,0.0674,399,20,78.822055,64.160401,kev-4b,100.0
+metatool,open,E3,Two-word vs original names,-1.879699,-5.189537,1.412129,0.5636,399,20,64.160401,66.0401,kev-4b,100.0
+metatool,open,E4,Ids + description vs names + description,-1.879699,-6.882904,3.214036,0.6632,399,20,75.56391,77.443609,kev-4b,100.0
+metatool,open,BARE,Bare-call accuracy,66.0401,57.824495,74.197866,,399,20,,,kev-4b,100.0
+kitchen80,closed,D1,Retrieved kNN-20 examples vs bare,17.25,13.171555,21.293724,0.0002,600,80,94.583333,77.333333,kev-4b,100.0
+kitchen80,closed,D2,Cryptic ids vs readable names,-75.833333,-80.259817,-71.50204,0.0002,600,80,1.5,77.333333,kev-4b,100.0
+kitchen80,closed,D3,Three wrong labels vs three correct (display),-53.185841,-58.332453,-48.107401,0.0002,565,80,40.088496,93.274336,kev-4b,100.0
+kitchen80,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-6.106195,-8.193081,-4.025992,0.0002,565,80,44.778761,50.884956,kev-4b,100.0
+kitchen80,closed,D5,30% confusable pool noise vs clean pool,-28.583333,-32.009313,-25.133491,0.0002,600,80,66.0,94.583333,kev-4b,100.0
+kitchen80,closed,N1,Descriptions on readable names vs names,2.333333,-0.989695,5.607521,0.252,600,80,79.666667,77.333333,kev-4b,100.0
+kitchen80,closed,N2,True class shares stated vs none,2.75,0.508356,4.998905,0.0426,600,80,80.083333,77.333333,kev-4b,100.0
+kitchen80,closed,N3,Persona and politeness wrappers vs bare,-0.15,-1.741286,1.446727,0.8856,400,80,74.85,75.0,kev-4b,100.0
+kitchen80,closed,BARE,Bare-call accuracy,77.333333,73.106158,81.604463,,600,80,,,kev-4b,100.0
+opsdeck24,closed,D1,Retrieved kNN-20 examples vs bare,36.833333,26.795848,46.655026,0.0002,600,24,81.166667,44.333333,kev-4b,100.0
+opsdeck24,closed,D2,Cryptic ids vs readable names,-39.083333,-51.062094,-26.939563,0.0002,600,24,5.25,44.333333,kev-4b,100.0
+opsdeck24,closed,D3,Three wrong labels vs three correct (display),-69.278169,-75.572828,-63.126959,0.0002,568,24,16.373239,85.651408,kev-4b,100.0
+opsdeck24,closed,D4,"One rival vs distinct rivals (k = 2, 3)",4.181338,1.915688,6.444195,0.0082,568,24,38.864437,34.683099,kev-4b,100.0
+opsdeck24,closed,D5,30% confusable pool noise vs clean pool,-28.5,-33.542036,-23.391266,0.0002,600,24,52.666667,81.166667,kev-4b,100.0
+opsdeck24,closed,N1,Descriptions on readable names vs names,39.833333,29.427361,50.39046,0.0002,600,24,84.166667,44.333333,kev-4b,100.0
+opsdeck24,closed,N2,True class shares stated vs none,1.75,-9.618321,12.971777,0.7658,600,24,46.083333,44.333333,kev-4b,100.0
+opsdeck24,closed,N3,Persona and politeness wrappers vs bare,-1.825,-4.026442,0.417863,0.1938,400,24,40.425,42.25,kev-4b,100.0
+opsdeck24,closed,E1,One-word (function word) vs two-word names,8.25,2.906264,13.926458,0.0134,600,24,52.583333,44.333333,kev-4b,100.0
+opsdeck24,closed,E2,Two-word + description vs two-word,39.833333,29.386999,50.357776,0.0002,600,24,84.166667,44.333333,kev-4b,100.0
+opsdeck24,closed,E5,One-word (brand word) vs two-word names,-40.583333,-51.655981,-29.397866,0.0002,600,24,3.75,44.333333,kev-4b,100.0
+opsdeck24,closed,E4,Ids + description vs names + description,-0.166667,-2.283429,2.016692,0.9096,600,24,84.0,84.166667,kev-4b,100.0
+opsdeck24,closed,BARE,Bare-call accuracy,44.333333,32.965791,55.899522,,600,24,,,kev-4b,100.0
+scotlease25,closed,D1,Retrieved kNN-20 examples vs bare,-5.666667,-12.634738,1.285576,0.1626,600,25,92.833333,98.5,kev-4b,100.0
+scotlease25,closed,D2,Cryptic ids vs readable names,-96.0,-98.553104,-93.502842,0.0002,600,25,2.5,98.5,kev-4b,100.0
+scotlease25,closed,D3,Three wrong labels vs three correct (display),-21.728188,-37.41249,-5.910322,0.0048,596,25,71.895973,93.624161,kev-4b,100.0
+scotlease25,closed,D4,"One rival vs distinct rivals (k = 2, 3)",12.793624,9.082245,16.456368,0.0002,596,25,81.459732,68.666107,kev-4b,100.0
+scotlease25,closed,D5,30% confusable pool noise vs clean pool,-51.583333,-57.028849,-46.182945,0.0002,600,25,41.25,92.833333,kev-4b,100.0
+scotlease25,closed,N1,Descriptions on readable names vs names,-3.416667,-7.9669,1.191312,0.4336,600,25,95.083333,98.5,kev-4b,100.0
+scotlease25,closed,N2,True class shares stated vs none,0.666667,-0.031783,1.348901,0.0814,600,25,99.166667,98.5,kev-4b,100.0
+scotlease25,closed,N3,Persona and politeness wrappers vs bare,0.025,-0.010391,0.060194,0.997,400,25,99.025,99.0,kev-4b,100.0
+scotlease25,closed,BARE,Bare-call accuracy,98.5,96.790177,100.179841,,600,25,,,kev-4b,100.0
+beamdesk14,closed,D1,Retrieved kNN-20 examples vs bare,-35.0,-56.120504,-13.948262,0.0018,600,14,51.5,86.5,kev-4b,100.0
+beamdesk14,closed,D2,Cryptic ids vs readable names,-79.166667,-84.275028,-74.153065,0.0002,600,14,7.333333,86.5,kev-4b,100.0
+beamdesk14,closed,D3,Three wrong labels vs three correct (display),7.35786,-7.024851,21.749376,0.419,598,14,71.822742,64.464883,kev-4b,100.0
+beamdesk14,closed,D4,"One rival vs distinct rivals (k = 2, 3)",15.9699,14.534883,17.400596,0.0002,598,14,80.225753,64.255853,kev-4b,100.0
+beamdesk14,closed,D5,30% confusable pool noise vs clean pool,-15.416667,-31.016389,0.022829,0.0388,600,14,36.083333,51.5,kev-4b,100.0
+beamdesk14,closed,N1,Descriptions on readable names vs names,5.916667,2.411083,9.32551,0.0544,600,14,92.416667,86.5,kev-4b,100.0
+beamdesk14,closed,N2,True class shares stated vs none,3.083333,-0.713,6.879461,0.2306,600,14,89.583333,86.5,kev-4b,100.0
+beamdesk14,closed,N3,Persona and politeness wrappers vs bare,0.675,-0.103274,1.455252,0.232,400,14,88.925,88.25,kev-4b,100.0
+beamdesk14,closed,BARE,Bare-call accuracy,86.5,80.140054,93.14951,,600,14,,,kev-4b,100.0
+clinc_v,open,D1,Retrieved kNN-20 examples vs bare,5.333333,2.977369,7.750151,0.0002,600,147,98.666667,93.333333,jev-1.14-or,100.0
+clinc_v,open,D2,Cryptic ids vs readable names,-92.666667,-95.333407,-89.98248,0.0002,600,147,0.666667,93.333333,jev-1.14-or,100.0
+clinc_v,open,D3,Three wrong labels vs three correct (display),-59.217877,-63.567165,-54.921757,0.0002,537,145,40.409683,99.627561,jev-1.14-or,100.0
+clinc_v,open,D4,"One rival vs distinct rivals (k = 2, 3)",-24.674115,-26.613901,-22.653825,0.0002,537,145,40.363128,65.037244,jev-1.14-or,100.0
+clinc_v,open,D5,30% confusable pool noise vs clean pool,-7.083333,-9.020889,-5.161894,0.0002,600,147,91.583333,98.666667,jev-1.14-or,100.0
+clinc_v,open,N1,Descriptions on readable names vs names,-2.166667,-4.693609,0.280556,0.1526,600,147,91.166667,93.333333,jev-1.14-or,100.0
+clinc_v,open,N2,True class shares stated vs none,-1.083333,-2.127733,-0.009681,0.1012,600,147,92.25,93.333333,jev-1.14-or,100.0
+clinc_v,open,N3,Persona and politeness wrappers vs bare,0.425,-0.432326,1.293808,0.4216,400,140,93.425,93.0,jev-1.14-or,100.0
+clinc_v,open,BARE,Bare-call accuracy,93.333333,90.920653,95.789257,,600,147,,,jev-1.14-or,100.0
+ledgar,open,D1,Retrieved kNN-20 examples vs bare,2.75,-0.502484,6.002226,0.1706,400,25,95.25,92.5,jev-1.14-or,100.0
+ledgar,open,D2,Cryptic ids vs readable names,-89.125,-98.567393,-79.499752,0.0002,400,25,3.375,92.5,jev-1.14-or,100.0
+ledgar,open,D3,Three wrong labels vs three correct (display),-22.089947,-29.370839,-14.778351,0.0002,378,25,74.603175,96.693122,jev-1.14-or,100.0
+ledgar,open,D4,"One rival vs distinct rivals (k = 2, 3)",-8.267196,-11.288155,-5.313754,0.0002,378,25,72.883598,81.150794,jev-1.14-or,100.0
+ledgar,open,D5,30% confusable pool noise vs clean pool,-4.5,-6.735707,-2.248852,0.0008,400,25,90.75,95.25,jev-1.14-or,100.0
+ledgar,open,N1,Descriptions on readable names vs names,-0.875,-2.420877,0.663747,0.3692,400,25,91.625,92.5,jev-1.14-or,100.0
+ledgar,open,N2,True class shares stated vs none,-1.0,-2.250372,0.269808,0.2214,400,25,91.5,92.5,jev-1.14-or,100.0
+ledgar,open,N3,Persona and politeness wrappers vs bare,0.125,-0.708862,0.935427,0.8268,400,25,92.125,92.0,jev-1.14-or,100.0
+ledgar,open,BARE,Bare-call accuracy,92.5,86.896348,98.124346,,400,25,,,jev-1.14-or,100.0
+metatool,open,D1,Retrieved kNN-20 examples vs bare,12.656642,5.67621,19.548591,0.0096,399,20,88.972431,76.315789,jev-1.14-or,100.0
+metatool,open,D2,Cryptic ids vs readable names,-68.546366,-81.677846,-55.480245,0.0002,399,20,7.769424,76.315789,jev-1.14-or,100.0
+metatool,open,D3,Three wrong labels vs three correct (display),-73.469388,-81.300505,-65.671766,0.0002,343,20,19.6793,93.148688,jev-1.14-or,100.0
+metatool,open,D4,"One rival vs distinct rivals (k = 2, 3)",-13.338192,-17.328917,-9.361614,0.0002,343,20,29.51895,42.857143,jev-1.14-or,100.0
+metatool,open,D5,30% confusable pool noise vs clean pool,-9.649123,-12.364494,-6.983193,0.0004,399,20,79.323308,88.972431,jev-1.14-or,100.0
+metatool,open,N1,Descriptions on readable names vs names,7.64411,0.496223,14.819399,0.0944,399,20,83.9599,76.315789,jev-1.14-or,100.0
+metatool,open,N2,True class shares stated vs none,2.882206,0.644068,5.121697,0.0616,399,20,79.197995,76.315789,jev-1.14-or,100.0
+metatool,open,N3,Persona and politeness wrappers vs bare,-0.300752,-1.896023,1.307736,0.8368,399,20,75.889724,76.190476,jev-1.14-or,100.0
+metatool,open,E1,One-word vs two-word names,-11.528822,-19.392397,-3.810895,0.0144,399,20,62.406015,73.934837,jev-1.14-or,100.0
+metatool,open,E2,Two-word + description vs two-word,10.776942,3.605216,17.836287,0.0076,399,20,84.711779,73.934837,jev-1.14-or,100.0
+metatool,open,E3,Two-word vs original names,-2.380952,-5.602003,0.848261,0.2956,399,20,73.934837,76.315789,jev-1.14-or,100.0
+metatool,open,E4,Ids + description vs names + description,-0.626566,-2.211515,0.932736,0.5212,399,20,83.333333,83.9599,jev-1.14-or,100.0
+metatool,open,BARE,Bare-call accuracy,76.315789,69.411683,83.215554,,399,20,,,jev-1.14-or,100.0
+kitchen80,closed,D1,Retrieved kNN-20 examples vs bare,8.637874,5.676311,11.633355,0.0002,301,80,96.843854,88.20598,jev-1.14-or,53.716016
+kitchen80,closed,D2,Cryptic ids vs readable names,-86.30363,-91.079989,-81.51859,0.0002,303,80,1.650165,87.953795,jev-1.14-or,53.716016
+kitchen80,closed,D3,Three wrong labels vs three correct (display),-68.596491,-73.884354,-63.344348,0.0002,285,80,29.473684,98.070175,jev-1.14-or,53.716016
+kitchen80,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-19.375,-22.224766,-16.543249,0.0002,280,80,36.25,55.625,jev-1.14-or,53.716016
+kitchen80,closed,D5,30% confusable pool noise vs clean pool,-7.833333,-10.869374,-4.731658,0.0002,300,80,89.0,96.833333,jev-1.14-or,53.716016
+kitchen80,closed,N1,Descriptions on readable names vs names,3.807947,1.575793,6.007791,0.0056,302,80,92.05298,88.245033,jev-1.14-or,53.716016
+kitchen80,closed,N2,True class shares stated vs none,1.821192,0.414724,3.232751,0.0306,302,80,89.735099,87.913907,jev-1.14-or,53.716016
+kitchen80,closed,N3,Persona and politeness wrappers vs bare,0.612245,-0.220035,1.447937,0.2356,196,72,85.306122,84.693878,jev-1.14-or,53.716016
+kitchen80,closed,BARE,Bare-call accuracy,88.149351,84.441287,91.871214,,308,80,,,jev-1.14-or,53.716016
+opsdeck24,closed,D1,Retrieved kNN-20 examples vs bare,24.75,12.876628,36.422183,0.0002,600,24,96.583333,71.833333,jev-1.14-or,100.0
+opsdeck24,closed,D2,Cryptic ids vs readable names,-68.666667,-80.009598,-57.247694,0.0002,600,24,3.166667,71.833333,jev-1.14-or,100.0
+opsdeck24,closed,D3,Three wrong labels vs three correct (display),-97.09507,-98.306578,-95.86518,0.0002,568,24,0.352113,97.447183,jev-1.14-or,100.0
+opsdeck24,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-7.834507,-9.629226,-6.004136,0.0002,568,24,17.78169,25.616197,jev-1.14-or,100.0
+opsdeck24,closed,D5,30% confusable pool noise vs clean pool,-20.333333,-22.834952,-17.850712,0.0002,600,24,76.25,96.583333,jev-1.14-or,100.0
+opsdeck24,closed,N1,Descriptions on readable names vs names,24.25,14.656916,33.995794,0.0002,600,24,96.083333,71.833333,jev-1.14-or,100.0
+opsdeck24,closed,N2,True class shares stated vs none,0.083333,-5.764484,5.955534,0.9892,600,24,71.916667,71.833333,jev-1.14-or,100.0
+opsdeck24,closed,N3,Persona and politeness wrappers vs bare,-5.7,-8.847355,-2.613496,0.0002,400,24,66.8,72.5,jev-1.14-or,100.0
+opsdeck24,closed,E1,One-word (function word) vs two-word names,-0.916667,-4.345161,2.44185,0.6186,600,24,70.916667,71.833333,jev-1.14-or,100.0
+opsdeck24,closed,E2,Two-word + description vs two-word,24.25,14.487653,33.868923,0.0002,600,24,96.083333,71.833333,jev-1.14-or,100.0
+opsdeck24,closed,E5,One-word (brand word) vs two-word names,-65.75,-75.416416,-56.130801,0.0002,600,24,6.083333,71.833333,jev-1.14-or,100.0
+opsdeck24,closed,E4,Ids + description vs names + description,0.333333,-0.461655,1.106238,0.4324,600,24,96.416667,96.083333,jev-1.14-or,100.0
+opsdeck24,closed,BARE,Bare-call accuracy,71.833333,61.620943,82.464934,,600,24,,,jev-1.14-or,100.0
+scotlease25,closed,D1,Retrieved kNN-20 examples vs bare,0.0,0.0,0.0,1.0,600,25,100.0,100.0,jev-1.14-or,100.0
+scotlease25,closed,D2,Cryptic ids vs readable names,-98.083333,-100.73449,-95.428173,0.0002,600,25,1.916667,100.0,jev-1.14-or,100.0
+scotlease25,closed,D3,Three wrong labels vs three correct (display),-19.798658,-26.222156,-13.254511,0.0002,596,25,80.201342,100.0,jev-1.14-or,100.0
+scotlease25,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-12.16443,-14.573599,-9.729144,0.0002,596,25,75.377517,87.541946,jev-1.14-or,100.0
+scotlease25,closed,D5,30% confusable pool noise vs clean pool,-1.833333,-3.24884,-0.395821,0.003,600,25,98.166667,100.0,jev-1.14-or,100.0
+scotlease25,closed,N1,Descriptions on readable names vs names,-0.5,-1.099149,0.115275,0.3466,600,25,99.5,100.0,jev-1.14-or,100.0
+scotlease25,closed,N2,True class shares stated vs none,0.0,0.0,0.0,1.0,600,25,100.0,100.0,jev-1.14-or,100.0
+scotlease25,closed,N3,Persona and politeness wrappers vs bare,0.0,0.0,0.0,1.0,400,25,100.0,100.0,jev-1.14-or,100.0
+scotlease25,closed,BARE,Bare-call accuracy,100.0,100.0,100.0,,600,25,,,jev-1.14-or,100.0
+beamdesk14,closed,D1,Retrieved kNN-20 examples vs bare,5.5,2.974337,8.09732,0.0054,600,14,99.666667,94.166667,jev-1.14-or,100.0
+beamdesk14,closed,D2,Cryptic ids vs readable names,-90.5,-96.085492,-84.987439,0.0002,600,14,3.666667,94.166667,jev-1.14-or,100.0
+beamdesk14,closed,D3,Three wrong labels vs three correct (display),-31.939799,-39.602887,-24.278983,0.0002,598,14,67.64214,99.58194,jev-1.14-or,100.0
+beamdesk14,closed,D4,"One rival vs distinct rivals (k = 2, 3)",-18.854515,-20.805514,-16.925601,0.0002,598,14,60.117057,78.971572,jev-1.14-or,100.0
+beamdesk14,closed,D5,30% confusable pool noise vs clean pool,-3.833333,-5.513107,-2.173205,0.0026,600,14,95.833333,99.666667,jev-1.14-or,100.0
+beamdesk14,closed,N1,Descriptions on readable names vs names,1.75,-1.74433,5.175605,0.384,600,14,95.916667,94.166667,jev-1.14-or,100.0
+beamdesk14,closed,N2,True class shares stated vs none,2.166667,-0.959263,5.222705,0.2868,600,14,96.333333,94.166667,jev-1.14-or,100.0
+beamdesk14,closed,N3,Persona and politeness wrappers vs bare,-0.25,-1.229668,0.728406,0.6092,400,14,96.0,96.25,jev-1.14-or,100.0
+beamdesk14,closed,BARE,Bare-call accuracy,94.166667,91.684831,96.669725,,600,14,,,jev-1.14-or,100.0

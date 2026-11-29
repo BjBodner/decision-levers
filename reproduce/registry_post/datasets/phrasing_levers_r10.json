@@ -1,0 +1,21 @@
+{
+ "_meta": {
+  "purpose": "Round 10 batch 4, b6 (reviewer R1-5, reduced): phrasing levers as a RANDOM factor. Five persona prefixes and five politeness prefixes, each prepended to the task instruction with one space (prefix + ' ' + instruction), on the Gate tweets and CFPB test items. The Gate's single persona and politeness strings (stages/round7.PHRASING) are analysed as an extra, cached sixth level, reported separately.",
+  "procedure": "Written by the stage-writing agent (Claude) on 2026-11-08 in one sitting, before any b6 request was sent and without looking at any item or result. Each string was written independently of the others and of the Gate wording: different roles / registers, lengths 5-17 words, domain-neutral so the same stimulus is used on both datasets (crossed design: stimulus x dataset). No string names an option or a domain-specific cue.",
+  "location_note": "Kept OUTSIDE registry/: adding a file under registry/ makes scripts/freeze_manifest.py --verify fail."
+ },
+ "persona": {
+  "P1": "You are a meticulous classification specialist who has labelled thousands of documents for a large archive.",
+  "P2": "Act as an experienced analyst at a research firm who sorts incoming reports into categories every day.",
+  "P3": "You are a careful reviewer known for reading every text closely before deciding where it belongs.",
+  "P4": "Imagine you are a veteran editor who files each piece of writing under exactly the right heading.",
+  "P5": "You are a domain expert with deep practical knowledge of the field this text comes from."
+ },
+ "polite": {
+  "Q1": "Please answer the following question.",
+  "Q2": "I would really appreciate your help with this one, thank you so much.",
+  "Q3": "Kindly take a look at this and let me know your answer, if you don't mind.",
+  "Q4": "Thanks in advance for your help!",
+  "Q5": "Could you please help me with the question below? I'd be grateful."
+ }
+}

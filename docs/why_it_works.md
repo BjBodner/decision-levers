@@ -11,7 +11,7 @@ A decision model answers from what it already knows about the options (its *prio
 tells it (the *evidence*). A wrapper such as a persona or a politeness line changes neither, so it stays within ±2
 points. A retrieved example under its label is evidence for that label. A one-line description tells the model
 what an option means; it matters when the name is vague or invented, which is why it added 10.7 points on
-MetaTool's two-word tool names and 23.8 on an invented catalogue, but about 0 on clear names (CLINC150, LEDGAR). A
+MetaTool's two-word tool names and 25.0 on an invented catalogue, but about 0 on clear names (CLINC150, LEDGAR). A
 wrong label does two things at once: it removes correct evidence and adds evidence for a rival. That is why
 deleting examples (lost evidence alone) cost 13.1 points less than relabelling them, and why wrong labels that all
 point at one rival cost 13.2 more than spread ones (Run 4). That second effect, the one-rival penalty, is a form of

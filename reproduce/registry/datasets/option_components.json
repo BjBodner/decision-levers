@@ -1,0 +1,296 @@
+{
+  "tweetfin": {
+    "Analyst Update": {
+      "what": "Tweets reporting a formal analyst action on a stock, such as a rating change, price target change or coverage initiation.",
+      "when": "Assign when the news is a named analyst or firm upgrading, downgrading or setting a target; unlike Stock Commentary, it reports a formal action rather than a personal view.",
+      "cues": "upgrades, downgrades, price target raised, initiates coverage, overweight, buy rating, brokerage names",
+      "not_for": "Informal trader opinions or chart talk (Stock Commentary) and plain reports of price moves (Stock Movement)."
+    },
+    "Fed | Central Banks": {
+      "what": "News about the Federal Reserve and other central banks, including their policy decisions, officials and statements.",
+      "when": "Assign when central bank action or communication is the main subject; if the focus is economic data rather than the bank itself, use Macro.",
+      "cues": "Fed, FOMC, Powell, ECB, rate hike, rate cut, quantitative easing, balance sheet",
+      "not_for": "Economic data releases such as GDP or inflation without a central bank focus (Macro) and bond yield stories (Treasuries | Corporate Debt)."
+    },
+    "Company | Product News": {
+      "what": "Announcements about a specific company's operations, products, partnerships, launches or other business developments.",
+      "when": "Assign when a named company announces something operational that is not results, a deal, a dividend or a personnel change; unlike General News | Opinion, a company is central.",
+      "cues": "launches, unveils, partnership, new product, contract win, expansion, recall",
+      "not_for": "Mergers and acquisitions (M&A | Investments), executive changes (Personnel Change) and quarterly results (Earnings)."
+    },
+    "Treasuries | Corporate Debt": {
+      "what": "News about government bonds, bond yields and corporate debt, such as bond issuance, credit ratings and borrowing.",
+      "when": "Assign when bonds, yields or debt financing are the focus; if a central bank decision drives the story, use Fed | Central Banks instead.",
+      "cues": "Treasury yields, 10-year, bond sale, notes offering, credit rating, junk bonds, debt issuance",
+      "not_for": "Central bank policy decisions (Fed | Central Banks) and equity price moves (Stock Movement)."
+    },
+    "Dividend": {
+      "what": "News about dividend declarations, increases, cuts, yields and payment dates.",
+      "when": "Assign when the dividend itself is the main point of the tweet, even if earnings are mentioned alongside; it is narrower than Earnings.",
+      "cues": "declares dividend, quarterly dividend, payout, raises dividend, ex-dividend date, yield per share",
+      "not_for": "General earnings results (Earnings) and other shareholder-return news framed as company announcements (Company | Product News)."
+    },
+    "Earnings": {
+      "what": "News about company quarterly or annual financial results, including earnings per share, revenue and guidance.",
+      "when": "Assign when reported results, estimates, beats or misses, or earnings calls are the focus; an analyst reacting to results with a rating change goes to Analyst Update.",
+      "cues": "EPS, revenue, beats estimates, misses, guidance, quarterly results, earnings call, Q3",
+      "not_for": "Dividend announcements (Dividend) and analyst ratings issued after results (Analyst Update)."
+    },
+    "Energy | Oil": {
+      "what": "News about oil, natural gas, power and the energy sector, including prices, supply and energy companies.",
+      "when": "Assign when crude, gas, OPEC or energy-sector developments are the focus; mining and precious metals go to Gold | Metals | Materials.",
+      "cues": "crude, Brent, WTI, OPEC, natural gas, refinery, drillers, barrels",
+      "not_for": "Gold, copper or mining stories (Gold | Metals | Materials) and broad market wraps that mention oil in passing (Markets)."
+    },
+    "Financials": {
+      "what": "News about banks, insurers, asset managers and other financial-sector companies and their businesses.",
+      "when": "Assign when the subject is the financial industry or a financial firm's sector-level story; a bank's quarterly results alone go to Earnings.",
+      "cues": "banks, lenders, insurers, JPMorgan, Goldman, credit losses, fintech, brokerages",
+      "not_for": "Central banks (Fed | Central Banks), bank earnings reports (Earnings) and bond market stories (Treasuries | Corporate Debt)."
+    },
+    "Currencies": {
+      "what": "News about foreign exchange rates, the strength of major currencies and, loosely, crypto currency price moves.",
+      "when": "Assign when exchange rates or currency strength are the focus; if the central bank action is the main story, use Fed | Central Banks.",
+      "cues": "dollar, euro, yen, sterling, forex, USD/JPY, devaluation, bitcoin",
+      "not_for": "Central bank decisions that move currencies (Fed | Central Banks) and stock index moves (Markets)."
+    },
+    "General News | Opinion": {
+      "what": "Broad news, commentary, opinion pieces and miscellaneous items that fit no specific financial topic.",
+      "when": "Assign as the fallback when the tweet is general commentary, a headline or an explainer with no clear topical focus on one of the other options.",
+      "cues": "opinion, how to, what to know, interview, listicles, podcast, general headlines",
+      "not_for": "Tweets with a clear specific topic such as earnings, politics or one stock's price move (the matching specific option)."
+    },
+    "Gold | Metals | Materials": {
+      "what": "News about gold, silver, copper, steel, mining and other raw materials, excluding oil and gas.",
+      "when": "Assign when precious or industrial metals, miners or materials prices are the focus; oil and gas stories go to Energy | Oil.",
+      "cues": "gold, silver, copper, iron ore, lithium, miners, steel, commodity prices",
+      "not_for": "Oil, gas and power (Energy | Oil) and general stock market wraps (Markets)."
+    },
+    "IPO": {
+      "what": "News about initial public offerings, new stock listings, SPAC mergers and the pricing of new share issues.",
+      "when": "Assign when a company is going public or a new listing is the main event; acquisitions of already listed firms go to M&A | Investments.",
+      "cues": "IPO, files to go public, priced at, debut, direct listing, S-1, SPAC",
+      "not_for": "Debt offerings (Treasuries | Corporate Debt) and takeovers of listed companies (M&A | Investments)."
+    },
+    "Legal | Regulation": {
+      "what": "News about lawsuits, court rulings, regulators, fines, investigations and new rules affecting companies or markets.",
+      "when": "Assign when legal action or regulatory oversight is the main subject; political fights over legislation lean to Politics.",
+      "cues": "SEC, lawsuit, settlement, fine, antitrust, probe, ruling, compliance",
+      "not_for": "Elections and government figures (Politics) and central bank policy (Fed | Central Banks)."
+    },
+    "M&A | Investments": {
+      "what": "News about mergers, acquisitions, takeovers, stake purchases, buyouts, funding rounds and venture investments.",
+      "when": "Assign when a deal or investment in a company is the focus; unlike IPO, the deal involves a buyer, investor or divestiture.",
+      "cues": "acquires, to buy, merger, takeover bid, stake, buyout, raises funding, divests",
+      "not_for": "Initial public offerings (IPO) and ordinary product partnerships (Company | Product News)."
+    },
+    "Macro": {
+      "what": "News about economic data and the broad economy, such as GDP, inflation, jobs, trade and growth outlooks.",
+      "when": "Assign when economy-wide indicators or outlooks are the focus; if a central bank is the actor, use Fed | Central Banks.",
+      "cues": "GDP, CPI, inflation, jobs report, unemployment, recession, PMI, trade deficit",
+      "not_for": "Central bank actions (Fed | Central Banks) and market index moves (Markets)."
+    },
+    "Markets": {
+      "what": "Broad market wrap-ups on indexes, futures and overall trading sessions across equities or other assets.",
+      "when": "Assign when the tweet describes the market as a whole rather than one stock; single-stock moves go to Stock Movement.",
+      "cues": "S&P 500, Dow, Nasdaq, futures, stocks close, sell-off, rally, market open",
+      "not_for": "Individual stock price moves (Stock Movement) and economic data releases (Macro)."
+    },
+    "Politics": {
+      "what": "News about politicians, elections, government policy and geopolitical events that bear on finance.",
+      "when": "Assign when political actors or events are central; legal or regulatory rulings without political framing go to Legal | Regulation.",
+      "cues": "Trump, Biden, Congress, election, tariffs, sanctions, White House, Brexit",
+      "not_for": "Court cases and agency rules (Legal | Regulation) and central bank officials (Fed | Central Banks)."
+    },
+    "Personnel Change": {
+      "what": "News about executive appointments, resignations, retirements, firings and leadership changes at companies.",
+      "when": "Assign when a named person joining, leaving or being replaced in a role is the main news.",
+      "cues": "CEO, steps down, appointed, resigns, hires, named chairman, successor",
+      "not_for": "Other company announcements (Company | Product News) and changes among politicians or officials (Politics)."
+    },
+    "Stock Commentary": {
+      "what": "Opinions, analysis and discussion about a stock or stocks, such as trading ideas, technical views and investor takes.",
+      "when": "Assign when the tweet gives a view or analysis about a stock rather than reporting a price move or a formal analyst action.",
+      "cues": "why I like, bullish, bearish, chart, buy the dip, watchlist, valuation",
+      "not_for": "Formal ratings and targets (Analyst Update) and neutral reports of price changes (Stock Movement)."
+    },
+    "Stock Movement": {
+      "what": "Reports of individual stocks rising, falling, hitting highs or lows, or showing unusual trading activity.",
+      "when": "Assign when a specific stock's price move is the main content; index-level moves go to Markets and opinions go to Stock Commentary.",
+      "cues": "shares jump, falls, 52-week high, gainers, losers, premarket movers, percent change",
+      "not_for": "Index wrap-ups (Markets) and opinions about whether to buy (Stock Commentary)."
+    }
+  },
+  "cfpb": {
+    "Checking or savings account": {
+      "what": "Complaints about bank deposit accounts, including checking, savings, debit cards, overdrafts and account management.",
+      "when": "Assign when the problem concerns a bank deposit account or its debit card; credit card problems go to Credit card.",
+      "cues": "overdraft fees, frozen account, debit card, deposit hold, account closed, unauthorized withdrawal",
+      "not_for": "Credit card disputes (Credit card) and wire or app-based money transfers (Money transfer, virtual currency, or money service)."
+    },
+    "Credit card": {
+      "what": "Complaints about credit card accounts, including billing, fees, interest, disputes and card issuer service.",
+      "when": "Assign when the complaint is about a credit card account or issuer; debit cards tied to a bank account go to Checking or savings account.",
+      "cues": "charge dispute, APR, annual fee, statement, credit limit, rewards, chargeback",
+      "not_for": "Debit card problems on bank accounts (Checking or savings account) and bureau reporting errors (Credit reporting or other personal consumer reports)."
+    },
+    "Credit reporting or other personal consumer reports": {
+      "what": "Complaints about credit reports and scores, inaccurate information, identity theft on files and the reporting agencies.",
+      "when": "Assign when the credit bureau or the report content is the issue; if a collector is pursuing a debt, use Debt collection.",
+      "cues": "Equifax, Experian, TransUnion, inaccurate information, dispute, hard inquiry, credit score, identity theft",
+      "not_for": "Collectors demanding payment (Debt collection) and card billing problems (Credit card)."
+    },
+    "Debt collection": {
+      "what": "Complaints about collectors or debt buyers pursuing payment, including calls, letters and disputed debts.",
+      "when": "Assign when the main issue is how a third party collects or whether a debt is owed; errors on a credit report alone go to Credit reporting.",
+      "cues": "collection agency, phone calls, validation letter, not my debt, harassment, lawsuit threat, debt buyer",
+      "not_for": "Credit report errors by the bureau (Credit reporting or other personal consumer reports) and servicing problems with the original loan."
+    },
+    "Money transfer, virtual currency, or money service": {
+      "what": "Complaints about money transfers, wire services, payment apps, virtual currency and prepaid or money service providers.",
+      "when": "Assign when the problem is with a transfer or payment service rather than the customer's own bank account or card.",
+      "cues": "wire, Western Union, Zelle, PayPal, Venmo, Coinbase, bitcoin, scam payment",
+      "not_for": "Problems with a bank account itself (Checking or savings account) and credit cards (Credit card)."
+    },
+    "Mortgage": {
+      "what": "Complaints about home loans, including origination, servicing, escrow, modification, foreclosure and refinancing.",
+      "when": "Assign when the loan is secured by a home; car loans and unsecured personal loans belong to other options.",
+      "cues": "escrow, foreclosure, loan modification, servicer, home, refinance, closing, PMI",
+      "not_for": "Auto loans (Vehicle loan or lease) and short-term personal loans (Payday loan, title loan, personal loan, or advance loan)."
+    },
+    "Payday loan, title loan, personal loan, or advance loan": {
+      "what": "Complaints about payday, title, personal installment and cash advance loans, including app-based advances.",
+      "when": "Assign when the product is a short-term or unsecured personal loan; home loans and car purchase loans go elsewhere.",
+      "cues": "payday lender, title loan, high interest, cash advance, installment loan, rollover, online lender",
+      "not_for": "Home loans (Mortgage), car purchase loans (Vehicle loan or lease) and credit card cash advances (Credit card)."
+    },
+    "Vehicle loan or lease": {
+      "what": "Complaints about auto loans and leases, including financing, payments, repossession and servicing.",
+      "when": "Assign when the loan or lease finances a car or other vehicle; a loan secured by a car title for cash goes to the payday and title loan option.",
+      "cues": "car, dealership, repossession, lease end, auto finance, GAP insurance, vehicle title",
+      "not_for": "Title loans for cash (Payday loan, title loan, personal loan, or advance loan) and collection of defaulted car debt (Debt collection)."
+    }
+  },
+  "b77_20": {
+    "balance_not_updated_after_bank_transfer": {
+      "what": "The customer sent money into the app by bank transfer but the account balance has not changed.",
+      "when": "Assign when the complaint is that an incoming bank transfer was made yet the balance does not show it; unlike transfer_into_account, the transfer already happened.",
+      "cues": "balance not updated, transferred from my bank, money not showing, still not in account, sent funds",
+      "not_for": "Asking how to add money in general (transfer_into_account) and transfers sent out that the recipient has not received (transfer_not_received_by_recipient)."
+    },
+    "beneficiary_not_allowed": {
+      "what": "The customer cannot add or use a beneficiary, or a payee is rejected when setting up a transfer.",
+      "when": "Assign when the problem is the recipient being refused or not permitted; if the transfer itself is declined after setup, use declined_transfer.",
+      "cues": "beneficiary, cannot add recipient, payee not allowed, not accepted, adding a new contact",
+      "not_for": "Transfers that fail after the recipient is set up (failed_transfer or declined_transfer) and identity checks (verify_my_identity)."
+    },
+    "card_acceptance": {
+      "what": "Questions about where the card can be used and whether merchants or countries accept it.",
+      "when": "Assign when the customer asks about acceptance in general; if one specific payment was refused, use declined_card_payment.",
+      "cues": "where can I use my card, accepted at, merchants, ATMs, abroad, Visa or Mastercard acceptance",
+      "not_for": "A specific refused payment (declined_card_payment) and which cards or currencies the app supports (supported_cards_and_currencies)."
+    },
+    "card_payment_not_recognised": {
+      "what": "The customer sees a card payment on their account that they do not recognise or did not make.",
+      "when": "Assign when the worry is an unknown or possibly fraudulent charge; unlike card_payment_wrong_exchange_rate, the charge itself is unfamiliar.",
+      "cues": "did not make this payment, unknown charge, fraud, unrecognised transaction, unauthorised, dispute",
+      "not_for": "A charge with the wrong exchange rate (card_payment_wrong_exchange_rate) and a refused payment (declined_card_payment)."
+    },
+    "card_payment_wrong_exchange_rate": {
+      "what": "The customer believes a card payment used an incorrect or unfair exchange rate.",
+      "when": "Assign when a completed card payment in a foreign currency looks wrongly converted; general rate questions go to exchange_rate.",
+      "cues": "wrong rate, charged more than expected, foreign payment, currency conversion, difference in amount",
+      "not_for": "Asking what the rate is in general (exchange_rate) and unrecognised charges (card_payment_not_recognised)."
+    },
+    "declined_card_payment": {
+      "what": "A card payment at a shop or online was refused or declined.",
+      "when": "Assign when a specific card purchase did not go through; unlike card_acceptance, it is about an actual refused attempt.",
+      "cues": "card declined, payment rejected, would not go through, purchase refused, card not working",
+      "not_for": "General questions on acceptance (card_acceptance) and bank transfers that were declined (declined_transfer)."
+    },
+    "declined_transfer": {
+      "what": "A bank transfer the customer tried to make was declined or rejected by the app.",
+      "when": "Assign when the transfer was refused outright at the time of sending; failed_transfer covers transfers that started but did not complete.",
+      "cues": "transfer declined, rejected transfer, not allowed to send, refused, cannot make a transfer",
+      "not_for": "Declined card payments (declined_card_payment) and transfers that fail after processing begins (failed_transfer)."
+    },
+    "exchange_rate": {
+      "what": "General questions about the exchange rates used by the app and how they are set.",
+      "when": "Assign when the customer asks what rate applies or how it is calculated; a payment that used a wrong rate goes to card_payment_wrong_exchange_rate.",
+      "cues": "what exchange rate, rate used, currency conversion, fees on exchange, live rate, how calculated",
+      "not_for": "A specific card payment charged at a wrong rate (card_payment_wrong_exchange_rate) and which currencies are supported (supported_cards_and_currencies)."
+    },
+    "failed_transfer": {
+      "what": "A bank transfer started by the customer did not complete and failed.",
+      "when": "Assign when a transfer was initiated and then reported as failed or returned; an outright refusal at the outset is declined_transfer.",
+      "cues": "transfer failed, did not complete, returned, error message, money came back, unsuccessful",
+      "not_for": "Transfers refused at sending (declined_transfer) and transfers still waiting (pending_transfer)."
+    },
+    "get_physical_card": {
+      "what": "Questions about how to obtain, activate or use a physical card, or where it is.",
+      "when": "Assign when the customer asks about getting or receiving a card they are entitled to; placing a new order is order_physical_card.",
+      "cues": "get a physical card, card has not arrived, activate card, delivery, link card, how to receive",
+      "not_for": "Placing an order for a card (order_physical_card) and card payments that fail (declined_card_payment)."
+    },
+    "order_physical_card": {
+      "what": "The customer wants to order, request or replace a physical card.",
+      "when": "Assign when the intent is to place an order for a card; asking where an existing card is or how to activate it goes to get_physical_card.",
+      "cues": "order a card, request new card, replacement card, how much does it cost, delivery options",
+      "not_for": "Tracking or activating a card already sent (get_physical_card) and which cards are supported (supported_cards_and_currencies)."
+    },
+    "pending_transfer": {
+      "what": "A transfer is still showing as pending and has not yet completed.",
+      "when": "Assign when the customer asks why a sent transfer is pending or how long it stays so; general timing questions go to transfer_timing.",
+      "cues": "still pending, transfer pending, not gone through yet, status pending, waiting for completion",
+      "not_for": "General transfer duration questions (transfer_timing) and failed or returned transfers (failed_transfer)."
+    },
+    "receiving_money": {
+      "what": "Questions about how to receive money into the account from other people or sources.",
+      "when": "Assign when the customer asks how to be paid or share account details; adding funds to their own account is transfer_into_account.",
+      "cues": "receive money, someone sending me, account details, IBAN, get paid, incoming payment",
+      "not_for": "Topping up own balance (transfer_into_account or topping_up_by_card) and money that has not arrived (balance_not_updated_after_bank_transfer)."
+    },
+    "supported_cards_and_currencies": {
+      "what": "Questions about which card types and currencies the app supports.",
+      "when": "Assign when the customer asks what the app supports for cards or currencies; use of the card in shops is card_acceptance.",
+      "cues": "supported currencies, which cards, Visa, Mastercard, can I hold, countries supported, available currencies",
+      "not_for": "Where cards are accepted (card_acceptance) and exchange rate questions (exchange_rate)."
+    },
+    "top_up_failed": {
+      "what": "An attempt to top up the account failed or was rejected.",
+      "when": "Assign when a top-up was tried and did not work; asking how to top up by card is topping_up_by_card.",
+      "cues": "top up failed, could not add money, top-up rejected, error when adding funds, not working",
+      "not_for": "General how-to questions on topping up (topping_up_by_card) and bank transfers not yet showing (balance_not_updated_after_bank_transfer)."
+    },
+    "topping_up_by_card": {
+      "what": "Questions about topping up the account balance using a bank card.",
+      "when": "Assign when the customer asks how or whether they can top up with a card; if an attempt failed, use top_up_failed.",
+      "cues": "top up with card, add money by card, card top-up, limits, fees, which cards for top-up",
+      "not_for": "Failed top-up attempts (top_up_failed) and adding funds by bank transfer (transfer_into_account)."
+    },
+    "transfer_into_account": {
+      "what": "Questions about how to add money to the account by bank transfer.",
+      "when": "Assign when the customer asks how to move funds in from a bank; if the money was sent but is missing, use balance_not_updated_after_bank_transfer.",
+      "cues": "transfer into account, add money from my bank, deposit, how to fund, bank details, send money to myself",
+      "not_for": "Funds already sent but not showing (balance_not_updated_after_bank_transfer) and card top-ups (topping_up_by_card)."
+    },
+    "transfer_not_received_by_recipient": {
+      "what": "The customer sent a transfer out but the recipient says it has not arrived.",
+      "when": "Assign when the sent money is missing on the receiving side; if the transfer still shows as pending in the app, use pending_transfer.",
+      "cues": "recipient has not received, sent days ago, payee says missing, money not arrived, transfer not shown",
+      "not_for": "Incoming money missing from the customer's own balance (balance_not_updated_after_bank_transfer) and general timing questions (transfer_timing)."
+    },
+    "transfer_timing": {
+      "what": "General questions about how long transfers take to complete.",
+      "when": "Assign when the customer asks about expected duration or cut-off times without reporting a specific stuck transfer.",
+      "cues": "how long does a transfer take, arrival time, business days, cut-off, when will it arrive",
+      "not_for": "A specific transfer showing pending (pending_transfer) and a transfer the recipient says is missing (transfer_not_received_by_recipient)."
+    },
+    "verify_my_identity": {
+      "what": "Questions or problems about verifying the customer's identity with documents or checks.",
+      "when": "Assign when the customer asks what identity proof is needed or has trouble completing verification.",
+      "cues": "verify identity, ID document, selfie, passport, proof of address, verification failed, KYC",
+      "not_for": "Beneficiary rejections (beneficiary_not_allowed) and declined payments or transfers (declined_card_payment or declined_transfer)."
+    }
+  }
+}

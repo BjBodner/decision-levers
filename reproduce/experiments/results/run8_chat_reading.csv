@@ -1,0 +1,7 @@
+rule,desc,chat_estimate,chat_ci90,chat_status,typed_api_evidence,reading
+T1,ids + defs NI (-2) to names + defs,-0.007518796992481203,"[-0.0373717361980923, 0.018041702333544223]",not resolved,not shown non-inferior; vendors: partially transfers,not resolved on the chat model
+T2,one rival costs more than distinct rivals,-0.10204081632653061,"[-0.12943288639892567, -0.07547030255665961]",holds,confirmed (harm); vendors: transfers,not specific to typed decision APIs (holds on the chat model too)
+T3,kNN-20 beats bare,0.12155388471177944,"[0.08, 0.16881720430107527]",holds,confirmed; vendors: partially transfers,not specific to typed decision APIs (holds on the chat model too)
+N1,30% confusable pool noise costs accuracy,-0.11654135338345864,"[-0.1488843470211657, -0.08576028260705953]",holds,confirmed (harm); vendors: transfers,not specific to typed decision APIs (holds on the chat model too)
+D,ids + definitions beat ids alone by more than 10 points,0.7556390977443609,"[0.6543493825276028, 0.8427762039660056]",holds,-,not specific to typed decision APIs (holds on the chat model too)
+W,persona and politeness each equivalent (+-2) to bare,0.0035087719298245615,"[-0.012931248927774919, 0.020454836084631476]",not resolved,-,not resolved on the chat model

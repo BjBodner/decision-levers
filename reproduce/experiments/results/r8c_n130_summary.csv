@@ -1,0 +1,10 @@
+scheme,core_rows_total,core_holm_survivors_all,core_bh_survivors_all,few_class_core_rows,few_class_holm,few_class_bh,few_class_holm_acc,few_class_retrieval_rows,few_class_retrieval_holm
+r8 as published (class clusters; G<8 falls back to item level),319,44,93,16,13,14,2,10,9
+neardup_0.9,319,44,93,16,13,14,0,10,9
+neardup_0.8,319,44,93,16,13,14,0,10,9
+neardup_0.9+shared_top1,319,41,92,16,10,13,0,10,8
+"NEW DATASETS family (55 arms), p = p_item",55,29,35,17,7,9,,,6
+"NEW DATASETS family (55 arms), p = p_neardup_0.9",55,29,35,17,7,9,,,6
+"NEW DATASETS family (55 arms), p = p_neardup_0.8",55,29,35,17,7,9,,,6
+"NEW DATASETS family (55 arms), p = p_neardup_0.9+shared_top1",55,28,34,17,7,8,,,4
+"NEW DATASETS family (55 arms), p = p_builder_cluster",55,29,35,17,7,9,,,6

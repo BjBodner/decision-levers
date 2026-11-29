@@ -1,0 +1,57 @@
+analysis,table,dataset,system,n_items,classes,classes_with_>=10_items,accuracy_pts,macro_f1_pts,worst_class_recall_pts,worst_class,prompt_minus_this_macro_f1_pts,macro_f1_diff_ci90,prompt_minus_this_worst_recall_pts,worst_recall_diff_ci90
+"EXPLORATORY (post hoc, round 13)","G4 (Run 2, 5 labels per class)",Tweets,kNN-20 prompt,1170,20,17,71.84,67.27,30.43,Financials,,,,
+"EXPLORATORY (post hoc, round 13)","G4 (Run 2, 5 labels per class)",Tweets,bare Jev,1170,20,17,68.16,61.76,0.0,Financials,5.51,"[3.83, 7.26]",30.43,"[19.23, 40.35]"
+"EXPLORATORY (post hoc, round 13)","G4 (Run 2, 5 labels per class)",Tweets,tuned LR (5/class),1170,20,17,54.53,53.32,17.39,Financials,13.95,"[10.12, 19.22]",13.04,"[2.78, 26.85]"
+"EXPLORATORY (post hoc, round 13)","G4 (Run 2, 5 labels per class)",Tweets,nearest centroid (5/class),1170,20,17,55.38,50.77,15.22,Financials,16.5,"[12.49, 21.73]",15.22,"[4.89, 30.44]"
+"EXPLORATORY (post hoc, round 13)","G4 (Run 2, 5 labels per class)",Tweets,dense vote (5/class),1170,20,17,32.74,19.47,0.0,Analyst Update,47.8,"[44.14, 51.41]",30.43,"[19.23, 40.35]"
+"EXPLORATORY (post hoc, round 13)","G5 (Run 2, 100 labels per class)",Tweets,kNN-20 prompt,1170,20,17,76.97,73.0,42.78,General News | Opinion,,,,
+"EXPLORATORY (post hoc, round 13)","G5 (Run 2, 100 labels per class)",Tweets,bare x vote x LR (one bare call),1170,20,17,78.59,76.12,41.3,Financials,-3.12,"[-5.75, -0.54]",1.47,"[-7.87, 15.49]"
+"EXPLORATORY (post hoc, round 13)","G5 (Run 2, 100 labels per class)",Tweets,bare Jev,1170,20,17,68.16,61.76,0.0,Financials,11.24,"[9.11, 13.31]",42.78,"[34.65, 51.19]"
+"EXPLORATORY (post hoc, round 13)","G5 (Run 2, 100 labels per class)",Tweets,tuned LR (100/class),1170,20,17,72.82,71.37,44.44,General News | Opinion,1.63,"[-2.0, 6.53]",-1.67,"[-8.34, 13.4]"
+"EXPLORATORY (post hoc, round 13)","G5 (Run 2, 100 labels per class)",Tweets,dense vote (100/class),1170,20,17,63.68,58.11,12.2,M&A | Investments,14.89,"[11.1, 18.92]",30.58,"[22.42, 44.2]"
+"EXPLORATORY (post hoc, round 13)","G4 (Run 2, 5 labels per class)",CFPB,kNN-20 prompt,1406,8,8,76.42,73.59,65.58,Debt collection,,,,
+"EXPLORATORY (post hoc, round 13)","G4 (Run 2, 5 labels per class)",CFPB,bare Jev,1406,8,8,74.32,71.82,61.06,Debt collection,1.77,"[0.69, 2.9]",4.52,"[1.16, 6.86]"
+"EXPLORATORY (post hoc, round 13)","G4 (Run 2, 5 labels per class)",CFPB,tuned LR (5/class),1406,8,8,60.31,52.45,19.64,"Payday loan, title loan, personal loan, or advance loan",21.14,"[18.5, 24.28]",45.94,"[37.7, 54.34]"
+"EXPLORATORY (post hoc, round 13)","G4 (Run 2, 5 labels per class)",CFPB,nearest centroid (5/class),1406,8,8,60.03,47.71,1.79,"Payday loan, title loan, personal loan, or advance loan",25.87,"[23.24, 29.08]",63.79,"[58.26, 67.73]"
+"EXPLORATORY (post hoc, round 13)","G4 (Run 2, 5 labels per class)",CFPB,dense vote (5/class),1406,8,8,48.36,25.82,0.0,Credit reporting or other personal consumer reports,47.77,"[45.28, 50.5]",65.58,"[60.92, 68.83]"
+"EXPLORATORY (post hoc, round 13)","G5 (Run 2, 100 labels per class)",CFPB,kNN-20 prompt,1406,8,8,77.99,74.94,68.72,Debt collection,,,,
+"EXPLORATORY (post hoc, round 13)","G5 (Run 2, 100 labels per class)",CFPB,bare x vote x LR (one bare call),1406,8,8,79.2,75.04,58.93,"Payday loan, title loan, personal loan, or advance loan",-0.1,"[-1.57, 1.37]",9.79,"[-1.75, 17.65]"
+"EXPLORATORY (post hoc, round 13)","G5 (Run 2, 100 labels per class)",CFPB,bare Jev,1406,8,8,74.32,71.82,61.06,Debt collection,3.12,"[1.85, 4.53]",7.66,"[0.59, 10.05]"
+"EXPLORATORY (post hoc, round 13)","G5 (Run 2, 100 labels per class)",CFPB,tuned LR (100/class),1406,8,8,73.19,68.65,46.43,"Payday loan, title loan, personal loan, or advance loan",6.29,"[3.9, 8.6]",22.29,"[10.35, 31.16]"
+"EXPLORATORY (post hoc, round 13)","G5 (Run 2, 100 labels per class)",CFPB,dense vote (100/class),1406,8,8,67.0,59.91,17.86,"Payday loan, title loan, personal loan, or advance loan",15.03,"[12.27, 17.4]",50.86,"[38.75, 56.88]"
+"EXPLORATORY (post hoc, round 13)","H4 (Run 3, 5 labels per class)",MASSIVE,kNN-20 prompt,600,56,19,82.33,83.44,38.16,general_quirky,,,,
+"EXPLORATORY (post hoc, round 13)","H4 (Run 3, 5 labels per class)",MASSIVE,bare Jev,600,56,19,79.08,79.06,25.0,general_quirky,4.39,"[1.21, 7.05]",13.16,"[1.04, 23.81]"
+"EXPLORATORY (post hoc, round 13)","H4 (Run 3, 5 labels per class)",MASSIVE,nearest centroid (5/class),600,56,19,73.17,73.78,34.38,qa_factoid,9.67,"[5.84, 13.89]",3.78,"[-8.34, 21.88]"
+"EXPLORATORY (post hoc, round 13)","H4 (Run 3, 5 labels per class)",MASSIVE,tuned LR (5/class),600,56,19,74.33,74.82,36.84,general_quirky,8.63,"[4.78, 12.86]",1.32,"[-7.96, 15.81]"
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",MASSIVE,kNN-20 prompt,600,56,19,85.33,84.74,38.16,general_quirky,,,,
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",MASSIVE,bare x vote x LR (one bare call),600,56,19,85.42,84.77,31.58,general_quirky,-0.03,"[-3.9, 2.35]",6.58,"[-1.35, 14.71]"
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",MASSIVE,bare Jev,600,56,19,79.08,79.06,25.0,general_quirky,5.69,"[1.98, 8.27]",13.16,"[1.06, 25.58]"
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",MASSIVE,tuned LR (100/class),600,56,19,85.33,83.5,47.37,general_quirky,1.24,"[-2.98, 3.93]",-9.21,"[-21.88, 2.63]"
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",MASSIVE,dense vote (100/class),600,56,19,81.17,78.67,26.32,general_quirky,6.08,"[2.09, 8.63]",11.84,"[0.0, 24.25]"
+"EXPLORATORY (post hoc, round 13)","H4 (Run 3, 5 labels per class)",LEDGAR,kNN-20 prompt,600,25,23,91.17,88.31,13.04,General,,,,
+"EXPLORATORY (post hoc, round 13)","H4 (Run 3, 5 labels per class)",LEDGAR,bare Jev,600,25,23,90.5,87.5,4.35,General,0.82,"[-0.63, 2.36]",8.7,"[-2.08, 20.0]"
+"EXPLORATORY (post hoc, round 13)","H4 (Run 3, 5 labels per class)",LEDGAR,nearest centroid (5/class),600,25,23,83.5,79.76,21.74,General,8.55,"[6.17, 11.39]",-8.7,"[-21.74, 8.35]"
+"EXPLORATORY (post hoc, round 13)","H4 (Run 3, 5 labels per class)",LEDGAR,tuned LR (5/class),600,25,23,82.67,79.46,17.39,General,8.86,"[6.38, 11.71]",-4.35,"[-16.67, 8.02]"
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",LEDGAR,kNN-20 prompt,1000,25,24,93.2,91.66,40.79,General,,,,
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",LEDGAR,bare x vote x LR (one bare call),1000,25,24,93.45,91.81,39.47,General,-0.15,"[-1.23, 0.9]",1.32,"[-7.69, 10.26]"
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",LEDGAR,bare Jev,1000,25,24,91.75,89.29,10.53,General,2.38,"[1.03, 3.61]",30.26,"[17.19, 43.55]"
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",LEDGAR,tuned LR (100/class),1000,25,24,91.6,89.65,50.0,General,2.01,"[0.36, 3.62]",-9.21,"[-21.88, 4.45]"
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",LEDGAR,dense vote (100/class),1000,25,24,89.0,86.41,28.95,General,5.25,"[3.42, 7.24]",11.84,"[-4.29, 28.35]"
+"EXPLORATORY (post hoc, round 13)","H4 (Run 3, 5 labels per class)",MetaTool,kNN-20 prompt,600,20,20,85.92,85.06,32.81,ResearchFinder,,,,
+"EXPLORATORY (post hoc, round 13)","H4 (Run 3, 5 labels per class)",MetaTool,bare Jev,600,20,20,83.75,81.37,37.5,ResearchHelper,3.69,"[1.65, 6.08]",-4.69,"[-24.29, 18.17]"
+"EXPLORATORY (post hoc, round 13)","H4 (Run 3, 5 labels per class)",MetaTool,nearest centroid (5/class),600,20,20,76.83,74.63,34.38,TripAdviceTool,10.43,"[7.58, 13.56]",-1.56,"[-14.66, 18.74]"
+"EXPLORATORY (post hoc, round 13)","H4 (Run 3, 5 labels per class)",MetaTool,tuned LR (5/class),600,20,20,79.0,77.41,40.62,ResearchFinder,7.65,"[4.86, 10.49]",-7.81,"[-17.86, 15.38]"
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",MetaTool,kNN-20 prompt,600,20,20,90.08,88.93,50.0,ResearchHelper,,,,
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",MetaTool,bare x vote x LR (one bare call),600,20,20,91.17,89.74,50.0,ResearchHelper,-0.81,"[-3.01, 1.25]",0.0,"[-23.09, 20.29]"
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",MetaTool,bare Jev,600,20,20,83.75,81.37,37.5,ResearchHelper,7.56,"[5.27, 10.2]",12.5,"[-8.33, 30.0]"
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",MetaTool,tuned LR (100/class),600,20,20,88.67,86.92,43.75,ResearchHelper,2.01,"[-0.34, 4.76]",6.25,"[-21.76, 30.77]"
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",MetaTool,dense vote (100/class),600,20,20,85.83,83.91,52.0,HousePurchasingTool,5.02,"[2.37, 7.63]",-2.0,"[-22.22, 19.45]"
+"EXPLORATORY (post hoc, round 13)","H4 (Run 3, 5 labels per class)",CFPB (Run 3),kNN-20 prompt,600,8,8,79.0,76.74,69.12,Debt collection,,,,
+"EXPLORATORY (post hoc, round 13)","H4 (Run 3, 5 labels per class)",CFPB (Run 3),bare Jev,600,8,8,76.75,75.27,59.56,Debt collection,1.47,"[-0.12, 3.03]",9.56,"[-2.18, 12.99]"
+"EXPLORATORY (post hoc, round 13)","H4 (Run 3, 5 labels per class)",CFPB (Run 3),nearest centroid (5/class),600,8,8,57.0,46.24,0.0,"Payday loan, title loan, personal loan, or advance loan",30.5,"[25.78, 35.07]",69.12,"[55.56, 72.83]"
+"EXPLORATORY (post hoc, round 13)","H4 (Run 3, 5 labels per class)",CFPB (Run 3),tuned LR (5/class),600,8,8,59.17,52.84,9.09,"Payday loan, title loan, personal loan, or advance loan",23.9,"[19.43, 28.22]",60.03,"[37.93, 70.59]"
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",CFPB (Run 3),kNN-20 prompt,1000,8,8,80.5,78.3,68.75,"Money transfer, virtual currency, or money service",,,,
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",CFPB (Run 3),bare x vote x LR (one bare call),1000,8,8,80.4,77.32,52.63,"Payday loan, title loan, personal loan, or advance loan",0.98,"[-1.6, 3.79]",16.12,"[-0.79, 34.46]"
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",CFPB (Run 3),bare Jev,1000,8,8,77.0,75.48,60.78,Debt collection,2.83,"[1.33, 4.27]",7.97,"[0.0, 13.75]"
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",CFPB (Run 3),tuned LR (100/class),1000,8,8,70.2,64.68,21.05,"Payday loan, title loan, personal loan, or advance loan",13.62,"[10.19, 17.43]",47.7,"[29.48, 63.64]"
+"EXPLORATORY (post hoc, round 13)","H5 (Run 3, 100 labels per class)",CFPB (Run 3),dense vote (100/class),1000,8,8,68.2,60.07,5.26,"Payday loan, title loan, personal loan, or advance loan",18.24,"[14.88, 21.93]",63.49,"[50.9, 72.5]"

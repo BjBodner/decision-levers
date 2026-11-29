@@ -1,0 +1,328 @@
+analysis,table,request_type,metric,units,scheme,estimate,ci90_lo,ci90_hi,p_two,n_items,n_clusters,per_dataset,dataset,n_pairs,acc_cached_pts,share_same_argmax,share_identical_vector,n_item_paras_hit_differs,mean_abs_delta_p_gold,cached_ts_utc,resent_ts_utc,returned_model_ids,group,alias,stage,rep_vs_0,reject_two_sided_0.05
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),clean,acc,accuracy points,class clusters,0.111111,-0.193809,0.459226,0.618138,450,94,"{""ledgar"": -0.3333, ""massive"": 0.3333, ""metatool"": 0.3333}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),clean,acc,accuracy points,item level (near-duplicate groups),0.111111,-0.222222,0.444444,0.758324,450,450,"{""ledgar"": -0.3333, ""massive"": 0.3333, ""metatool"": 0.3333}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),clean,lp,nats (log p_gold),class clusters,0.001813,0.000153,0.003505,0.073393,450,94,"{""ledgar"": 0.0007, ""massive"": -0.001, ""metatool"": 0.0058}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),clean,lp,nats (log p_gold),item level (near-duplicate groups),0.001813,0.000194,0.003513,0.063794,450,450,"{""ledgar"": 0.0007, ""massive"": -0.001, ""metatool"": 0.0058}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: agreement of the two copies,clean,,,,,,,,,,,ledgar,300,96.666667,0.996667,0.866667,1,0.002867,"[""2026-11-09T21:18+00:00"", ""2026-11-09T21:19+00:00""]","[""2026-11-10T04:25+00:00"", ""2026-11-10T04:25+00:00""]","{""jev-1.13.0->jev-1.13.0"": 300}",,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: agreement of the two copies,clean,,,,,,,,,,,massive,300,98.0,0.996667,0.81,1,0.004567,"[""2026-11-09T21:13+00:00"", ""2026-11-09T21:14+00:00""]","[""2026-11-10T04:23+00:00"", ""2026-11-10T04:23+00:00""]","{""jev-1.13.0->jev-1.13.0"": 300}",,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: agreement of the two copies,clean,,,,,,,,,,,metatool,300,91.0,0.996667,0.76,1,0.005967,"[""2026-11-09T21:25+00:00"", ""2026-11-09T21:25+00:00""]","[""2026-11-10T04:27+00:00"", ""2026-11-10T04:27+00:00""]","{""jev-1.13.0->jev-1.13.0"": 300}",,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),dist2,acc,accuracy points,class clusters,0.222222,-0.330063,0.856594,0.517348,450,94,"{""ledgar"": 0.0, ""massive"": 0.0, ""metatool"": 0.6667}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),dist2,acc,accuracy points,item level (near-duplicate groups),0.222222,-0.333333,0.777778,0.611339,450,450,"{""ledgar"": 0.0, ""massive"": 0.0, ""metatool"": 0.6667}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),dist2,lp,nats (log p_gold),class clusters,0.002214,-0.001663,0.006059,0.348765,450,94,"{""ledgar"": -0.0016, ""massive"": 0.0, ""metatool"": 0.0082}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),dist2,lp,nats (log p_gold),item level (near-duplicate groups),0.002214,-0.002181,0.006681,0.409159,450,450,"{""ledgar"": -0.0016, ""massive"": 0.0, ""metatool"": 0.0082}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: agreement of the two copies,dist2,,,,,,,,,,,ledgar,300,89.333333,0.99,0.396667,2,0.011833,"[""2026-11-09T21:20+00:00"", ""2026-11-09T21:21+00:00""]","[""2026-11-10T04:25+00:00"", ""2026-11-10T04:25+00:00""]","{""jev-1.13.0->jev-1.13.0"": 300}",,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: agreement of the two copies,dist2,,,,,,,,,,,massive,300,84.666667,0.99,0.28,2,0.0164,"[""2026-11-09T21:15+00:00"", ""2026-11-09T21:15+00:00""]","[""2026-11-10T04:23+00:00"", ""2026-11-10T04:23+00:00""]","{""jev-1.13.0->jev-1.13.0"": 300}",,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: agreement of the two copies,dist2,,,,,,,,,,,metatool,300,66.333333,0.98,0.24,6,0.014933,"[""2026-11-09T21:26+00:00"", ""2026-11-09T21:26+00:00""]","[""2026-11-10T04:27+00:00"", ""2026-11-10T04:27+00:00""]","{""jev-1.13.0->jev-1.13.0"": 300}",,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),dist3,acc,accuracy points,class clusters,-0.666667,-1.663259,0.265064,0.243976,450,94,"{""ledgar"": 0.0, ""massive"": -2.0, ""metatool"": 0.0}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),dist3,acc,accuracy points,item level (near-duplicate groups),-0.666667,-1.666667,0.333333,0.288971,450,450,"{""ledgar"": 0.0, ""massive"": -2.0, ""metatool"": 0.0}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),dist3,lp,nats (log p_gold),class clusters,-0.006177,-0.034694,0.018716,0.665933,450,94,"{""ledgar"": -0.0003, ""massive"": -0.0082, ""metatool"": -0.01}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),dist3,lp,nats (log p_gold),item level (near-duplicate groups),-0.006177,-0.031614,0.018992,0.651735,450,450,"{""ledgar"": -0.0003, ""massive"": -0.0082, ""metatool"": -0.01}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: agreement of the two copies,dist3,,,,,,,,,,,ledgar,300,74.0,0.95,0.06,14,0.030033,"[""2026-11-09T21:21+00:00"", ""2026-11-09T21:21+00:00""]","[""2026-11-10T04:25+00:00"", ""2026-11-10T04:25+00:00""]","{""jev-1.13.0->jev-1.13.0"": 300}",,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: agreement of the two copies,dist3,,,,,,,,,,,massive,300,42.333333,0.953333,0.026667,10,0.0255,"[""2026-11-09T21:15+00:00"", ""2026-11-09T21:16+00:00""]","[""2026-11-10T04:23+00:00"", ""2026-11-10T04:23+00:00""]","{""jev-1.13.0->jev-1.13.0"": 300}",,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: agreement of the two copies,dist3,,,,,,,,,,,metatool,300,29.333333,0.966667,0.09,10,0.017267,"[""2026-11-09T21:26+00:00"", ""2026-11-09T21:26+00:00""]","[""2026-11-10T04:27+00:00"", ""2026-11-10T04:27+00:00""]","{""jev-1.13.0->jev-1.13.0"": 300}",,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),same2,acc,accuracy points,class clusters,-0.222222,-0.874664,0.38202,0.565143,450,94,"{""ledgar"": 0.3333, ""massive"": 0.0, ""metatool"": -1.0}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),same2,acc,accuracy points,item level (near-duplicate groups),-0.222222,-1.0,0.555556,0.721328,450,450,"{""ledgar"": 0.3333, ""massive"": 0.0, ""metatool"": -1.0}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),same2,lp,nats (log p_gold),class clusters,0.003264,-0.002635,0.009553,0.364764,450,94,"{""ledgar"": -0.0022, ""massive"": 0.0083, ""metatool"": 0.0037}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),same2,lp,nats (log p_gold),item level (near-duplicate groups),0.003264,-0.002229,0.008793,0.321568,450,450,"{""ledgar"": -0.0022, ""massive"": 0.0083, ""metatool"": 0.0037}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: agreement of the two copies,same2,,,,,,,,,,,ledgar,300,88.333333,0.993333,0.36,1,0.012767,"[""2026-11-09T21:21+00:00"", ""2026-11-09T21:21+00:00""]","[""2026-11-10T04:25+00:00"", ""2026-11-10T04:25+00:00""]","{""jev-1.13.0->jev-1.13.0"": 300}",,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: agreement of the two copies,same2,,,,,,,,,,,massive,300,72.333333,0.98,0.21,4,0.0201,"[""2026-11-09T21:16+00:00"", ""2026-11-09T21:16+00:00""]","[""2026-11-10T04:23+00:00"", ""2026-11-10T04:24+00:00""]","{""jev-1.13.0->jev-1.13.0"": 300}",,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: agreement of the two copies,same2,,,,,,,,,,,metatool,300,59.666667,0.953333,0.176667,13,0.020533,"[""2026-11-09T21:26+00:00"", ""2026-11-09T21:26+00:00""]","[""2026-11-10T04:27+00:00"", ""2026-11-10T04:27+00:00""]","{""jev-1.13.0->jev-1.13.0"": 300}",,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),same3,acc,accuracy points,class clusters,-0.333333,-1.01403,0.333591,0.423558,450,94,"{""ledgar"": -0.6667, ""massive"": -0.3333, ""metatool"": 0.0}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),same3,acc,accuracy points,item level (near-duplicate groups),-0.333333,-1.111111,0.444444,0.521748,450,450,"{""ledgar"": -0.6667, ""massive"": -0.3333, ""metatool"": 0.0}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),same3,lp,nats (log p_gold),class clusters,-0.002543,-0.051898,0.050441,0.937506,450,94,"{""ledgar"": 0.0053, ""massive"": -0.0351, ""metatool"": 0.0221}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: observed A/A (re-sent - cached),same3,lp,nats (log p_gold),item level (near-duplicate groups),-0.002543,-0.05679,0.051682,0.945305,450,450,"{""ledgar"": 0.0053, ""massive"": -0.0351, ""metatool"": 0.0221}",,,,,,,,,,,,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: agreement of the two copies,same3,,,,,,,,,,,ledgar,300,67.666667,0.946667,0.116667,16,0.033333,"[""2026-11-09T21:21+00:00"", ""2026-11-09T21:21+00:00""]","[""2026-11-10T04:25+00:00"", ""2026-11-10T04:25+00:00""]","{""jev-1.13.0->jev-1.13.0"": 300}",,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: agreement of the two copies,same3,,,,,,,,,,,massive,300,10.0,0.986667,0.246667,3,0.0157,"[""2026-11-09T21:16+00:00"", ""2026-11-09T21:16+00:00""]","[""2026-11-10T04:23+00:00"", ""2026-11-10T04:24+00:00""]","{""jev-1.13.0->jev-1.13.0"": 300}",,,,,
+"EXPLORATORY (post hoc, round 16)",Run 6 drift: agreement of the two copies,same3,,,,,,,,,,,metatool,300,7.666667,0.976667,0.3,4,0.0159,"[""2026-11-09T21:26+00:00"", ""2026-11-09T21:26+00:00""]","[""2026-11-10T04:27+00:00"", ""2026-11-10T04:27+00:00""]","{""jev-1.13.0->jev-1.13.0"": 300}",,,,,
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.214286,-0.215517,0.698758,0.509749,700,20,,,,,,,,,,,,AA_b77_20,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.214286,-0.214286,0.642857,0.511749,700,700,,,,,,,,,,,,AA_b77_20,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.037488,-0.076707,0.00042,0.10379,700,20,,,,,,,,,,,,AA_b77_20,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.037488,-0.078699,0.002199,0.118788,700,700,,,,,,,,,,,,AA_b77_20,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.166667,-0.557621,0.880437,0.842916,300,20,,,,,,,,,,,,AA_b77_20,jev-1.14,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.166667,-0.833333,1.166667,0.909909,300,300,,,,,,,,,,,,AA_b77_20,jev-1.14,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.028967,-0.002274,0.062895,0.152985,300,20,,,,,,,,,,,,AA_b77_20,jev-1.14,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.028967,-0.018957,0.079072,0.372363,300,300,,,,,,,,,,,,AA_b77_20,jev-1.14,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.5,-1.35468,0.373134,0.407359,400,77,,,,,,,,,,,,AA_b77full,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.5,-1.25,0.25,0.360364,400,400,,,,,,,,,,,,AA_b77full,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.01793,-0.049664,0.010068,0.30177,400,77,,,,,,,,,,,,AA_b77full,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.01793,-0.052132,0.015148,0.367363,400,400,,,,,,,,,,,,AA_b77full,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.75,0.372208,1.136364,0.0012,400,20,,,,,,,,,,,,AA_b77s1,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.75,0.25,1.375,0.032197,400,400,,,,,,,,,,,,AA_b77s1,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.008598,-0.031031,0.00581,0.687731,400,20,,,,,,,,,,,,AA_b77s1,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.008598,-0.031867,0.005591,0.634337,400,400,,,,,,,,,,,,AA_b77s1,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,-0.552486,0.60687,1.0,400,20,,,,,,,,,,,,AA_b77s2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,-0.5,0.5,1.0,400,400,,,,,,,,,,,,AA_b77s2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.000363,-0.004363,0.00418,0.877912,400,20,,,,,,,,,,,,AA_b77s2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.000363,-0.026407,0.025383,0.967703,400,400,,,,,,,,,,,,AA_b77s2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.125,-0.465116,0.243309,0.774323,400,20,,,,,,,,,,,,AA_b77s3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.125,-0.5,0.25,0.792921,400,400,,,,,,,,,,,,AA_b77s3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.024318,-0.065903,0.00017,0.110989,400,20,,,,,,,,,,,,AA_b77s3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.024318,-0.057042,-0.000602,0.067593,400,400,,,,,,,,,,,,AA_b77s3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.625,-1.058232,-0.245098,0.006599,400,20,,,,,,,,,,,,AA_b77s4,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.625,-1.125,-0.25,0.014599,400,400,,,,,,,,,,,,AA_b77s4,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.02251,-0.051107,0.003007,0.19578,400,20,,,,,,,,,,,,AA_b77s4,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.02251,-0.060908,0.013,0.332567,400,400,,,,,,,,,,,,AA_b77s4,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.375,-0.726392,-0.113122,0.076792,400,20,,,,,,,,,,,,AA_b77s5,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.375,-0.75,-0.125,0.09759,400,400,,,,,,,,,,,,AA_b77s5,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.013725,-0.03405,-0.000615,0.061594,400,20,,,,,,,,,,,,AA_b77s5,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.013725,-0.037067,0.000341,0.124788,400,400,,,,,,,,,,,,AA_b77s5,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.25,-0.680272,0.0,0.49655,400,2,,,,,,,,,,,,AA_bfclgate,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.25,-0.75,0.25,0.536746,400,400,,,,,,,,,,,,AA_bfclgate,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.0019,-0.004477,0.002534,0.49535,400,2,,,,,,,,,,,,AA_bfclgate,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.0019,-0.00808,0.004199,0.611339,400,400,,,,,,,,,,,,AA_bfclgate,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,-1.724138,2.380952,1.0,100,2,,,,,,,,,,,,AA_boolq,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,-2.0,2.0,1.0,100,100,,,,,,,,,,,,AA_boolq,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.003613,0.00215,0.005632,0.0002,100,2,,,,,,,,,,,,AA_boolq,jev-1.13,S0,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.003613,-0.000283,0.007953,0.130187,100,100,,,,,,,,,,,,AA_boolq,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.166667,-0.277778,0.0,0.521748,300,2,,,,,,,,,,,,AA_boolq,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.166667,-0.833333,0.333333,0.917508,300,300,,,,,,,,,,,,AA_boolq,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.000681,-0.000837,-0.000448,0.0002,300,2,,,,,,,,,,,,AA_boolq,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.000681,-0.002607,0.00122,0.553145,300,300,,,,,,,,,,,,AA_boolq,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,0.0,0.0,1.0,100,2,,,,,,,,,,,,AA_boolq,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,0.0,0.0,1.0,100,100,,,,,,,,,,,,AA_boolq,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.001061,-0.002861,0.000242,0.519148,100,2,,,,,,,,,,,,AA_boolq,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.001061,-0.005402,0.003336,0.674133,100,100,,,,,,,,,,,,AA_boolq,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.333333,-0.416667,0.833333,0.50275,300,2,,,,,,,,,,,,AA_boolq,jev-1.14,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.333333,-0.333333,1.166667,0.640536,300,300,,,,,,,,,,,,AA_boolq,jev-1.14,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,7.7e-05,-0.002947,0.002093,0.490351,300,2,,,,,,,,,,,,AA_boolq,jev-1.14,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,7.7e-05,-0.002484,0.002631,0.943906,300,300,,,,,,,,,,,,AA_boolq,jev-1.14,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.125,-0.779597,0.896414,0.936906,400,8,,,,,,,,,,,,AA_cfpb,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.125,-0.75,1.0,0.90431,400,400,,,,,,,,,,,,AA_cfpb,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.012854,-0.0465,0.00266,0.362764,400,8,,,,,,,,,,,,AA_cfpb,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.012854,-0.035715,0.002336,0.252175,400,400,,,,,,,,,,,,AA_cfpb,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,-2.631579,2.631579,1.0,49,8,,,,,,,,,,,,AA_cfpb_nd,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,-2.040816,2.040816,1.0,49,49,,,,,,,,,,,,AA_cfpb_nd,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.108358,-0.238914,-0.011879,0.0002,49,8,,,,,,,,,,,,AA_cfpb_nd,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.108358,-0.293946,-0.003349,0.042796,49,49,,,,,,,,,,,,AA_cfpb_nd,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.062578,0.0,0.065876,0.49795,799,2,,,,,,,,,,,,AA_enron05,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.062578,-0.187735,0.312891,0.832717,799,799,,,,,,,,,,,,AA_enron05,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.000556,-0.000374,0.000605,0.50155,799,2,,,,,,,,,,,,AA_enron05,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.000556,-0.000624,0.001746,0.445355,799,799,,,,,,,,,,,,AA_enron05,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,-0.35461,0.160256,1.0,453,2,,,,,,,,,,,,AA_enron20,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,-0.220751,0.220751,1.0,453,453,,,,,,,,,,,,AA_enron20,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.000553,-0.001348,0.004758,0.512149,453,2,,,,,,,,,,,,AA_enron20,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.000553,-0.000928,0.002027,0.537746,453,453,,,,,,,,,,,,AA_enron20,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.75,-1.452785,0.0,0.50475,400,3,,,,,,,,,,,,AA_fomc,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.75,-1.625,0.125,0.215778,400,400,,,,,,,,,,,,AA_fomc,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.025234,-0.064595,0.00033,0.30417,400,3,,,,,,,,,,,,AA_fomc,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.025234,-0.055373,-0.001301,0.072993,400,400,,,,,,,,,,,,AA_fomc,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.375,-0.744048,0.185874,0.30237,400,3,,,,,,,,,,,,AA_fpb50,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.375,-1.125,0.375,0.476952,400,400,,,,,,,,,,,,AA_fpb50,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.00445,-0.005863,-0.003665,0.0002,400,3,,,,,,,,,,,,AA_fpb50,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.00445,-0.010293,0.001457,0.214179,400,400,,,,,,,,,,,,AA_fpb50,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.519481,-0.746269,-0.298507,0.072993,385,3,,,,,,,,,,,,AA_fpbdial,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.519481,-1.298701,0.25974,0.320968,385,385,,,,,,,,,,,,AA_fpbdial,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.000581,-0.000938,0.000322,0.30057,385,3,,,,,,,,,,,,AA_fpbdial,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.000581,-0.004558,0.003238,0.79632,385,385,,,,,,,,,,,,AA_fpbdial,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.25,0.0,0.570776,0.248775,400,25,,,,,,,,,,,,AA_ledgar,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.25,0.0,0.5,0.271573,400,400,,,,,,,,,,,,AA_ledgar,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.000702,-0.001653,0.00336,0.659334,400,25,,,,,,,,,,,,AA_ledgar,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.000702,-0.002099,0.003582,0.70033,400,400,,,,,,,,,,,,AA_ledgar,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.568182,0.0,1.785714,0.723328,88,22,,,,,,,,,,,,AA_ledgar_nd,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.568182,0.0,1.704545,0.727327,88,88,,,,,,,,,,,,AA_ledgar_nd,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.00183,-0.004851,0.000715,0.260574,88,22,,,,,,,,,,,,AA_ledgar_nd,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.00183,-0.005848,0.001573,0.440356,88,88,,,,,,,,,,,,AA_ledgar_nd,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.125,-0.397878,0.706215,0.890711,400,20,,,,,,,,,,,,AA_metatool,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.125,-0.375,0.75,0.89611,400,400,,,,,,,,,,,,AA_metatool,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.012428,-0.002523,0.036645,0.321568,400,20,,,,,,,,,,,,AA_metatool,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.012428,-0.002056,0.03523,0.273973,400,400,,,,,,,,,,,,AA_metatool,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,0.0,0.0,1.0,400,20,,,,,,,,,,,,AA_metatool_c,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,0.0,0.0,1.0,400,400,,,,,,,,,,,,AA_metatool_c,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.008816,-0.009533,0.03609,0.625937,400,20,,,,,,,,,,,,AA_metatool_c,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.008816,-0.009199,0.032763,0.536946,400,400,,,,,,,,,,,,AA_metatool_c,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.125,-0.512821,0.243902,0.828517,400,3,,,,,,,,,,,,AA_nlbse,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.125,-0.875,0.625,0.862914,400,400,,,,,,,,,,,,AA_nlbse,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.026118,-0.088783,0.039761,0.539346,400,3,,,,,,,,,,,,AA_nlbse,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.026118,-0.073381,0.018728,0.334767,400,400,,,,,,,,,,,,AA_nlbse,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.125,-0.552486,0.757576,0.870713,400,4,,,,,,,,,,,,AA_nvdsev,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.125,-0.75,1.0,0.920908,400,400,,,,,,,,,,,,AA_nvdsev,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.035888,-0.010406,0.150284,0.119388,400,4,,,,,,,,,,,,AA_nvdsev,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.035888,0.004643,0.072698,0.046595,400,400,,,,,,,,,,,,AA_nvdsev,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.125,-0.13089,0.0,0.515548,400,2,,,,,,,,,,,,AA_oaimod_v,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.125,-0.625,0.25,0.816718,400,400,,,,,,,,,,,,AA_oaimod_v,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.00021,-0.002824,0.000353,0.49575,400,2,,,,,,,,,,,,AA_oaimod_v,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.00021,-0.002656,0.00303,0.909709,400,400,,,,,,,,,,,,AA_oaimod_v,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.333333,-0.214592,0.681199,0.50375,300,3,,,,,,,,,,,,AA_pubmedqa,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.333333,-0.5,1.166667,0.641536,300,300,,,,,,,,,,,,AA_pubmedqa,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.020594,-0.026634,0.102453,0.50335,300,3,,,,,,,,,,,,AA_pubmedqa,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.020594,-0.023962,0.067652,0.426757,300,300,,,,,,,,,,,,AA_pubmedqa,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-1.136364,-5.0,0.0,0.627537,88,4,,,,,,,,,,,,AA_severity,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-1.136364,-3.409091,0.0,0.723928,88,88,,,,,,,,,,,,AA_severity,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.003528,-0.007477,0.038513,0.844716,88,4,,,,,,,,,,,,AA_severity,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.003528,-0.00762,0.015514,0.642736,88,88,,,,,,,,,,,,AA_severity,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.21645,-2.459016,0.534188,0.851715,231,4,,,,,,,,,,,,AA_severity,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.21645,-1.298701,0.865801,0.877712,231,231,,,,,,,,,,,,AA_severity,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.042923,-0.191466,0.004793,0.388561,231,4,,,,,,,,,,,,AA_severity,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.042923,-0.095748,-0.000138,0.09779,231,231,,,,,,,,,,,,AA_severity,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,0.0,0.0,1.0,88,4,,,,,,,,,,,,AA_severity,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,-2.272727,2.272727,1.0,88,88,,,,,,,,,,,,AA_severity,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.00122,-0.013568,0.005859,0.664334,88,4,,,,,,,,,,,,AA_severity,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.00122,-0.015268,0.012907,0.887911,88,88,,,,,,,,,,,,AA_severity,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.21645,-0.294118,0.0,0.642336,231,4,,,,,,,,,,,,AA_severity,jev-1.14,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.21645,-1.298701,0.865801,0.834917,231,231,,,,,,,,,,,,AA_severity,jev-1.14,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.02045,-0.059094,0.100007,0.745725,231,4,,,,,,,,,,,,AA_severity,jev-1.14,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.02045,-0.102659,0.04464,0.693931,231,231,,,,,,,,,,,,AA_severity,jev-1.14,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,0.0,0.0,1.0,98,4,,,,,,,,,,,,AA_tickets,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,-3.061224,3.061224,1.0,98,98,,,,,,,,,,,,AA_tickets,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.000518,-0.003672,0.0041,0.855914,98,4,,,,,,,,,,,,AA_tickets,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.000518,-0.010038,0.011125,0.929907,98,98,,,,,,,,,,,,AA_tickets,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.877193,0.0,2.279635,0.633137,285,4,,,,,,,,,,,,AA_tickets,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.877193,-0.350877,2.105263,0.29977,285,285,,,,,,,,,,,,AA_tickets,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.002125,-0.004554,8.7e-05,0.260374,285,4,,,,,,,,,,,,AA_tickets,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.002125,-0.006604,0.002439,0.443756,285,285,,,,,,,,,,,,AA_tickets,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,0.0,0.0,1.0,98,4,,,,,,,,,,,,AA_tickets,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,-2.040816,2.040816,1.0,98,98,,,,,,,,,,,,AA_tickets,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.003838,-0.006903,0.0,0.125187,98,4,,,,,,,,,,,,AA_tickets,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.003838,-0.012804,0.004162,0.464954,98,98,,,,,,,,,,,,AA_tickets,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.526316,0.0,1.367781,0.650935,285,4,,,,,,,,,,,,AA_tickets,jev-1.14,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.526316,-0.526316,1.578947,0.493151,285,285,,,,,,,,,,,,AA_tickets,jev-1.14,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.004119,-0.000191,0.009034,0.510749,285,4,,,,,,,,,,,,AA_tickets,jev-1.14,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.004119,0.00033,0.007998,0.075592,285,285,,,,,,,,,,,,AA_tickets,jev-1.14,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,-0.397878,0.221893,1.0,400,10,,,,,,,,,,,,AA_tickq,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,-0.625,0.625,1.0,400,400,,,,,,,,,,,,AA_tickq,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.0266,-0.053425,0.014842,0.250575,400,10,,,,,,,,,,,,AA_tickq,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.0266,-0.081071,0.025976,0.410759,400,400,,,,,,,,,,,,AA_tickq,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.787402,-2.083333,0.704225,0.551345,127,10,,,,,,,,,,,,AA_tickq_nd,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.787402,-1.968504,0.393701,0.469953,127,127,,,,,,,,,,,,AA_tickq_nd,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.108975,-0.230304,-0.008342,0.005599,127,10,,,,,,,,,,,,AA_tickq_nd,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.108975,-0.219594,-0.015505,0.038996,127,127,,,,,,,,,,,,AA_tickq_nd,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.083472,0.045914,0.458716,0.0002,1198,2,,,,,,,,,,,,AA_toxicchat,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.083472,-0.041736,0.208681,0.454555,1198,1198,,,,,,,,,,,,AA_toxicchat,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.004772,0.000388,0.048572,0.0002,1198,2,,,,,,,,,,,,AA_toxicchat,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.004772,-0.006076,0.016391,0.434957,1198,1198,,,,,,,,,,,,AA_toxicchat,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.609756,0.0,12.5,0.50475,82,2,,,,,,,,,,,,AA_toxicchat_nd,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.609756,0.0,1.829268,0.742126,82,82,,,,,,,,,,,,AA_toxicchat_nd,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.005729,5e-06,0.117356,0.0002,82,2,,,,,,,,,,,,AA_toxicchat_nd,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.005729,0.000156,0.016026,0.032597,82,82,,,,,,,,,,,,AA_toxicchat_nd,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.25,-0.803571,0.465911,0.707329,400,17,,,,,,,,,,,,AA_tweetfin,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.25,-0.875,0.375,0.650335,400,400,,,,,,,,,,,,AA_tweetfin,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.055285,0.025879,0.086611,0.0038,400,17,,,,,,,,,,,,AA_tweetfin,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.055285,0.016864,0.101119,0.009199,400,400,,,,,,,,,,,,AA_tweetfin,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.617284,0.0,2.142857,0.713929,81,19,,,,,,,,,,,,AA_tweetfin_nd,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.617284,-1.234568,2.469136,0.790321,81,81,,,,,,,,,,,,AA_tweetfin_nd,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.005598,-0.013773,0.005114,0.542746,81,19,,,,,,,,,,,,AA_tweetfin_nd,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.005598,-0.0161,0.003409,0.348565,81,81,,,,,,,,,,,,AA_tweetfin_nd,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.625,-0.678733,0.0,0.689731,400,9,,,,,,,,,,,,AA_unfairtos,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.625,-1.375,0.0,0.169183,400,400,,,,,,,,,,,,AA_unfairtos,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.034595,-0.002994,0.03738,0.236976,400,9,,,,,,,,,,,,AA_unfairtos,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.034595,0.004571,0.070158,0.053195,400,400,,,,,,,,,,,,AA_unfairtos,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.125,0.0,0.276243,0.609539,400,3,,,,,,,,,,,,AA_w2c,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.125,-0.375,0.625,0.828517,400,400,,,,,,,,,,,,AA_w2c,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-8.2e-05,-0.000384,0.000277,0.516148,400,3,,,,,,,,,,,,AA_w2c,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-8.2e-05,-0.00474,0.004443,0.979102,400,400,,,,,,,,,,,,AA_w2c,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.5,-1.328904,0.15528,0.326967,300,20,,,,,,,,,,,,NUL_b77_20_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.5,-1.166667,0.166667,0.330767,300,300,,,,,,,,,,,,NUL_b77_20_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.047959,-0.102908,-0.004015,0.043196,300,20,,,,,,,,,,,,NUL_b77_20_resend2,jev-1.13,S1,2,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.047959,-0.096642,-0.00808,0.037396,300,300,,,,,,,,,,,,NUL_b77_20_resend2,jev-1.13,S1,2,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.666667,-0.180505,1.572327,0.292371,300,20,,,,,,,,,,,,NUL_b77_20_resend3,jev-1.13,S1,3,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.666667,-0.166667,1.666667,0.305369,300,300,,,,,,,,,,,,NUL_b77_20_resend3,jev-1.13,S1,3,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.093705,-0.167212,-0.026625,0.010399,300,20,,,,,,,,,,,,NUL_b77_20_resend3,jev-1.13,S1,3,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.093705,-0.156621,-0.036214,0.001,300,300,,,,,,,,,,,,NUL_b77_20_resend3,jev-1.13,S1,3,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.166667,0.0,0.416667,0.518348,300,2,,,,,,,,,,,,NUL_boolq_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.166667,-0.333333,0.666667,0.79932,300,300,,,,,,,,,,,,NUL_boolq_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.000969,0.000917,0.001004,0.0002,300,2,,,,,,,,,,,,NUL_boolq_resend2,jev-1.13,S1,2,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.000969,-0.001186,0.003229,0.466953,300,300,,,,,,,,,,,,NUL_boolq_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.4329,-2.459016,0.229358,0.531347,231,4,,,,,,,,,,,,NUL_severity_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.4329,-1.515152,0.649351,0.589941,231,231,,,,,,,,,,,,NUL_severity_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.021197,-0.079478,-0.001099,0.0002,231,4,,,,,,,,,,,,NUL_severity_resend2,jev-1.13,S1,2,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.021197,-0.061255,0.00338,0.272573,231,231,,,,,,,,,,,,NUL_severity_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.701754,0.0,1.823708,0.628337,285,4,,,,,,,,,,,,NUL_tickets_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.701754,-0.350877,1.754386,0.312969,285,285,,,,,,,,,,,,NUL_tickets_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.001487,-0.000802,0.004667,0.646935,285,4,,,,,,,,,,,,NUL_tickets_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.001487,-0.002792,0.006015,0.577942,285,285,,,,,,,,,,,,NUL_tickets_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.333333,-0.967742,0.0,0.730327,150,25,,,,,,,,,,,,R6_ledgar_A2_clean,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.333333,-1.0,0.0,0.737126,150,150,,,,,,,,,,,,R6_ledgar_A2_clean,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.000677,-0.001101,0.002625,0.564744,150,25,,,,,,,,,,,,R6_ledgar_A2_clean,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.000677,-0.000804,0.002106,0.436556,150,150,,,,,,,,,,,,R6_ledgar_A2_clean,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,-0.775194,0.806452,1.0,150,25,,,,,,,,,,,,R6_ledgar_A2_dist2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,-0.666667,0.666667,1.0,150,150,,,,,,,,,,,,R6_ledgar_A2_dist2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.001609,-0.007723,0.004337,0.676132,150,25,,,,,,,,,,,,R6_ledgar_A2_dist2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.001609,-0.006393,0.003541,0.578942,150,150,,,,,,,,,,,,R6_ledgar_A2_dist2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,-1.811594,1.736111,1.0,150,25,,,,,,,,,,,,R6_ledgar_A2_dist3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,-2.0,2.0,1.0,150,150,,,,,,,,,,,,R6_ledgar_A2_dist3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.000339,-0.008622,0.007391,0.955104,150,25,,,,,,,,,,,,R6_ledgar_A2_dist3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.000339,-0.009556,0.008742,0.977302,150,150,,,,,,,,,,,,R6_ledgar_A2_dist3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.333333,0.0,0.967899,0.708329,150,25,,,,,,,,,,,,R6_ledgar_A2_same2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.333333,0.0,1.0,0.737326,150,150,,,,,,,,,,,,R6_ledgar_A2_same2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.002196,-0.007276,0.002353,0.454555,150,25,,,,,,,,,,,,R6_ledgar_A2_same2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.002196,-0.007446,0.002828,0.489151,150,150,,,,,,,,,,,,R6_ledgar_A2_same2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.666667,-2.272727,0.869565,0.589541,150,25,,,,,,,,,,,,R6_ledgar_A2_same3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.666667,-2.333333,1.0,0.636136,150,150,,,,,,,,,,,,R6_ledgar_A2_same3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.005342,-0.005435,0.018021,0.417558,150,25,,,,,,,,,,,,R6_ledgar_A2_same3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.005342,-0.006539,0.017618,0.467153,150,150,,,,,,,,,,,,R6_ledgar_A2_same3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.333333,0.0,1.013514,0.727927,150,49,,,,,,,,,,,,R6_massive_A2_clean,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.333333,0.0,1.0,0.728727,150,150,,,,,,,,,,,,R6_massive_A2_clean,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.000996,-0.00369,0.001589,0.510749,150,49,,,,,,,,,,,,R6_massive_A2_clean,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.000996,-0.003501,0.001585,0.507749,150,150,,,,,,,,,,,,R6_massive_A2_clean,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,-0.714286,0.763359,1.0,150,49,,,,,,,,,,,,R6_massive_A2_dist2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,-0.666667,0.666667,1.0,150,150,,,,,,,,,,,,R6_massive_A2_dist2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,4.1e-05,-0.006226,0.006079,0.976102,150,49,,,,,,,,,,,,R6_massive_A2_dist2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,4.1e-05,-0.007816,0.008023,0.991901,150,150,,,,,,,,,,,,R6_massive_A2_dist2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-2.0,-3.846154,-0.320411,0.079592,150,49,,,,,,,,,,,,R6_massive_A2_dist3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-2.0,-3.666667,-0.333333,0.064394,150,150,,,,,,,,,,,,R6_massive_A2_dist3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.008161,-0.022285,0.004067,0.286171,150,49,,,,,,,,,,,,R6_massive_A2_dist3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.008161,-0.021543,0.005327,0.30357,150,150,,,,,,,,,,,,R6_massive_A2_dist3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,-1.162791,1.020408,1.0,150,49,,,,,,,,,,,,R6_massive_A2_same2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,-1.0,1.0,1.0,150,150,,,,,,,,,,,,R6_massive_A2_same2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.008327,-0.000297,0.016646,0.116388,150,49,,,,,,,,,,,,R6_massive_A2_same2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.008327,0.000244,0.016838,0.089791,150,150,,,,,,,,,,,,R6_massive_A2_same2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.333333,-1.333333,0.617284,0.80072,150,49,,,,,,,,,,,,R6_massive_A2_same3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.333333,-1.333333,0.666667,0.785921,150,150,,,,,,,,,,,,R6_massive_A2_same3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.035087,-0.151395,0.074392,0.59814,150,49,,,,,,,,,,,,R6_massive_A2_same3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.035087,-0.154152,0.076505,0.616338,150,150,,,,,,,,,,,,R6_massive_A2_same3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.333333,0.0,1.041667,0.718528,150,20,,,,,,,,,,,,R6_metatool_A2_clean,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.333333,0.0,1.0,0.736526,150,150,,,,,,,,,,,,R6_metatool_A2_clean,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.005756,0.001898,0.009728,0.013199,150,20,,,,,,,,,,,,R6_metatool_A2_clean,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.005756,0.002034,0.009786,0.012799,150,150,,,,,,,,,,,,R6_metatool_A2_clean,jev-1.13,S1,1,True
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.666667,-0.60241,2.173913,0.525547,150,20,,,,,,,,,,,,R6_metatool_A2_dist2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.666667,-0.666667,2.0,0.533347,150,150,,,,,,,,,,,,R6_metatool_A2_dist2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.008209,0.000611,0.016412,0.075592,150,20,,,,,,,,,,,,R6_metatool_A2_dist2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.008209,-0.001155,0.017805,0.147985,150,150,,,,,,,,,,,,R6_metatool_A2_dist2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,-1.470588,1.25,1.0,150,20,,,,,,,,,,,,R6_metatool_A2_dist3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,-1.666667,1.666667,1.0,150,150,,,,,,,,,,,,R6_metatool_A2_dist3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.01003,-0.09504,0.06255,0.769323,150,20,,,,,,,,,,,,R6_metatool_A2_dist3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.01003,-0.08005,0.062109,0.763524,150,150,,,,,,,,,,,,R6_metatool_A2_dist3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-1.0,-2.447552,0.357143,0.312969,150,20,,,,,,,,,,,,R6_metatool_A2_same2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-1.0,-3.0,1.0,0.489351,150,150,,,,,,,,,,,,R6_metatool_A2_same2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.003662,-0.010615,0.019789,0.69653,150,20,,,,,,,,,,,,R6_metatool_A2_same2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.003662,-0.009649,0.017837,0.665333,150,150,,,,,,,,,,,,R6_metatool_A2_same2,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,-0.649351,0.833333,1.0,150,20,,,,,,,,,,,,R6_metatool_A2_same3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,-1.0,1.0,1.0,150,150,,,,,,,,,,,,R6_metatool_A2_same3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.022115,-0.06884,0.141894,0.729527,150,20,,,,,,,,,,,,R6_metatool_A2_same3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.022115,-0.089977,0.138822,0.760524,150,150,,,,,,,,,,,,R6_metatool_A2_same3,jev-1.13,S1,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.125,-0.857143,0.875,0.978902,400,8,,,,,,,,,,,,R7N_cfpb_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.125,-0.625,0.875,0.888911,400,400,,,,,,,,,,,,R7N_cfpb_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.011152,-0.021192,0.000478,0.137986,400,8,,,,,,,,,,,,R7N_cfpb_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.011152,-0.034031,0.004019,0.420558,400,400,,,,,,,,,,,,R7N_cfpb_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,-0.295858,0.282486,1.0,400,25,,,,,,,,,,,,R7N_ledgar_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,-0.25,0.25,1.0,400,400,,,,,,,,,,,,R7N_ledgar_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.021595,-0.065968,0.001938,0.416758,400,25,,,,,,,,,,,,R7N_ledgar_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.021595,-0.054523,0.002045,0.208179,400,400,,,,,,,,,,,,R7N_ledgar_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,-0.375,-1.024209,0.328947,0.729527,400,17,,,,,,,,,,,,R7N_tweetfin_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,-0.375,-1.0,0.25,0.415558,400,400,,,,,,,,,,,,R7N_tweetfin_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.034011,0.005972,0.058828,0.063194,400,17,,,,,,,,,,,,R7N_tweetfin_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.034011,0.004748,0.069824,0.050195,400,400,,,,,,,,,,,,R7N_tweetfin_resend2,jev-1.13,S1,2,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,-2.173913,2.150538,1.0,100,56,,,,,,,,,,,,S0_banking77,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,-2.0,2.0,1.0,100,100,,,,,,,,,,,,S0_banking77,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.09078,-0.274896,0.010128,0.360164,100,56,,,,,,,,,,,,S0_banking77,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.09078,-0.275782,0.00985,0.419158,100,100,,,,,,,,,,,,S0_banking77,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,-2.222222,2.173913,1.0,100,56,,,,,,,,,,,,S0_banking77,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,-2.0,2.0,1.0,100,100,,,,,,,,,,,,S0_banking77,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.086807,-0.015911,0.261292,0.424958,100,56,,,,,,,,,,,,S0_banking77,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.086807,-0.01818,0.270805,0.492951,100,100,,,,,,,,,,,,S0_banking77,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,0.0,0.0,1.0,100,72,,,,,,,,,,,,S0_clinc150,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,0.0,0.0,1.0,100,100,,,,,,,,,,,,S0_clinc150,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.005539,-0.003129,0.015536,0.315368,100,72,,,,,,,,,,,,S0_clinc150,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.005539,-0.002639,0.014554,0.287571,100,100,,,,,,,,,,,,S0_clinc150,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,0.0,0.0,1.0,100,72,,,,,,,,,,,,S0_clinc150,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,0.0,0.0,1.0,100,100,,,,,,,,,,,,S0_clinc150,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,-0.008112,-0.023388,0.004497,0.341766,100,72,,,,,,,,,,,,S0_clinc150,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,-0.008112,-0.023128,0.005081,0.352965,100,100,,,,,,,,,,,,S0_clinc150,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,0.0,0.0,1.0,100,2,,,,,,,,,,,,S0_planted,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,0.0,0.0,1.0,100,100,,,,,,,,,,,,S0_planted,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.000412,0.0,0.000737,0.50215,100,2,,,,,,,,,,,,S0_planted,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.000412,-0.000102,0.000929,0.173983,100,100,,,,,,,,,,,,S0_planted,jev-1.13,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,class clusters,0.0,0.0,0.0,1.0,100,2,,,,,,,,,,,,S0_planted,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,acc,,item level,0.0,0.0,0.0,1.0,100,100,,,,,,,,,,,,S0_planted,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,class clusters,0.00021,-0.000355,0.00093,0.506749,100,2,,,,,,,,,,,,S0_planted,jev-1.14,S0,1,False
+"EXPLORATORY (post hoc, round 16)",A/A sets: observed contrast (rep - rep 0),,lp,,item level,0.00021,-0.000705,0.001125,0.641536,100,100,,,,,,,,,,,,S0_planted,jev-1.14,S0,1,False

@@ -1,0 +1,25 @@
+analysis,table,study,status,source,n_items,n_classes,estimate_pts,se_used_pts,se_basis,r15_estimate_pts,match_r15,shared_item_ids,shared_gold_classes,classes_a,classes_b,pool_assumption
+"EXPLORATORY (post hoc, round 17)",studies,Run 1 b77full,exploratory (Run 1 items),banking77,2975,77,-0.76,0.48,class,-0.76,True,,,,,
+"EXPLORATORY (post hoc, round 17)",studies,Run 1 clinc (80/class),exploratory (Run 1 items),clinc150,4443,150,-0.83,0.3,class,-0.83,True,,,,,
+"EXPLORATORY (post hoc, round 17)",studies,Run 1 tweetfin,exploratory (Run 1 items),tweets,1300,20,0.31,2.52,class,0.31,True,,,,,
+"EXPLORATORY (post hoc, round 17)",studies,Run 1 cfpb,exploratory (Run 1 items),cfpb,1600,8,0.81,1.81,class,0.81,True,,,,,
+"EXPLORATORY (post hoc, round 17)",studies,Run 1 toxicchat,exploratory (Run 1 items),toxicchat,2600,2,-1.54,0.43,item (near-dup group),-1.54,True,,,,,
+"EXPLORATORY (post hoc, round 17)",studies,Run 2 tweetfin,"G5 (confirmatory, item-level)",tweets,1170,20,1.67,2.54,class,1.67,True,,,,,
+"EXPLORATORY (post hoc, round 17)",studies,Run 2 cfpb,"G5 (confirmatory, item-level)",cfpb,1406,8,1.17,2.05,class,1.17,True,,,,,
+"EXPLORATORY (post hoc, round 17)",studies,Run 2 toxicchat,exploratory (Run 2 items),toxicchat,2244,2,-1.2,0.47,item (near-dup group),-1.2,True,,,,,
+"EXPLORATORY (post hoc, round 17)",studies,Run 3 massive,H5i (secondary),massive,600,56,0.08,1.01,class,0.08,True,,,,,
+"EXPLORATORY (post hoc, round 17)",studies,Run 3 ledgar,H5 (secondary),ledgar,1000,25,0.2,0.44,class,0.2,True,,,,,
+"EXPLORATORY (post hoc, round 17)",studies,Run 3 metatool,H5i (secondary),metatool,600,20,1.17,1.29,class,1.17,True,,,,,
+"EXPLORATORY (post hoc, round 17)",studies,Run 3 cfpb3,H5 (secondary),cfpb,1000,8,-0.05,2.25,class,-0.05,True,,,,,
+"EXPLORATORY (post hoc, round 17)",studies,Run 4 massive,X1b (confirmatory),massive,1725,59,-0.75,0.92,class,-0.75,True,,,,,
+"EXPLORATORY (post hoc, round 17)",studies,Run 4 ledgar,X1b (confirmatory),ledgar,1500,25,-1.33,0.9,class,-1.33,True,,,,,
+"EXPLORATORY (post hoc, round 17)",studies,Run 4 metatool,X1b (confirmatory),metatool,2381,20,-0.1,0.99,class,-0.1,True,,,,,
+"EXPLORATORY (post hoc, round 17)",overlap between studies of one source,Run 1 cfpb | Run 2 cfpb,,cfpb,,,,,,,,0,8,8,8,the same labelled pool family (source); pool draws treated as shared in J3
+"EXPLORATORY (post hoc, round 17)",overlap between studies of one source,Run 1 cfpb | Run 3 cfpb3,,cfpb,,,,,,,,0,8,8,8,the same labelled pool family (source); pool draws treated as shared in J3
+"EXPLORATORY (post hoc, round 17)",overlap between studies of one source,Run 2 cfpb | Run 3 cfpb3,,cfpb,,,,,,,,0,8,8,8,the same labelled pool family (source); pool draws treated as shared in J3
+"EXPLORATORY (post hoc, round 17)",overlap between studies of one source,Run 3 ledgar | Run 4 ledgar,,ledgar,,,,,,,,0,25,25,25,the same labelled pool family (source); pool draws treated as shared in J3
+"EXPLORATORY (post hoc, round 17)",overlap between studies of one source,Run 3 massive | Run 4 massive,,massive,,,,,,,,0,56,56,59,the same labelled pool family (source); pool draws treated as shared in J3
+"EXPLORATORY (post hoc, round 17)",overlap between studies of one source,Run 3 metatool | Run 4 metatool,,metatool,,,,,,,,0,20,20,20,the same labelled pool family (source); pool draws treated as shared in J3
+"EXPLORATORY (post hoc, round 17)",overlap between studies of one source,Run 1 toxicchat | Run 2 toxicchat,,toxicchat,,,,,,,,0,2,2,2,the same labelled pool family (source); pool draws treated as shared in J3
+"EXPLORATORY (post hoc, round 17)",overlap between studies of one source,Run 1 tweetfin | Run 2 tweetfin,,tweets,,,,,,,,0,20,20,20,the same labelled pool family (source); pool draws treated as shared in J3
+"EXPLORATORY (post hoc, round 17)","pool-draw SD used (points; X2, six pools on Run 2 items)","{""tweets"": 0.93, ""cfpb"": 1.18}",other sources: sqrt(mean variance) = 1.06,,,,,,,,,,,,,

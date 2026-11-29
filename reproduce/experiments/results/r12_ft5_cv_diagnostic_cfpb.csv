@@ -1,0 +1,5 @@
+analysis,dataset,epochs,cv_acc,cv_nll
+"EXPLORATORY (post hoc, round 12) ft5 pool-CV diagnostic (seed 0)",cfpb,10,0.525,1.3107
+"EXPLORATORY (post hoc, round 12) ft5 pool-CV diagnostic (seed 0)",cfpb,20,0.475,1.6692
+"EXPLORATORY (post hoc, round 12) ft5 pool-CV diagnostic (seed 0)",cfpb,30,0.5,1.7817
+"EXPLORATORY (post hoc, round 12) ft5 pool-CV diagnostic (seed 0)",cfpb,40,0.5,1.7994

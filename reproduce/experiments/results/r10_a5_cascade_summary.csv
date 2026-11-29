@@ -1,0 +1,16 @@
+analysis,dataset,rule,n,full_knn20_acc_pts,bare_acc_pts,local_only_acc_pts,threshold,min_fraction_to_jev_within_0.5pt,cascade_acc_pts,cascade_minus_full_pts,ci90_lo_pts,ci90_hi_pts,crossfit_fraction_to_jev,crossfit_cascade_minus_full_pts,tokens_per_knn20_call,tokens_per_bare_call,cost_per_1k_full_knn20_usd,cost_per_1k_cascade_usd,cost_per_1k_bare_usd
+"EXPLORATORY (post hoc, round 10)",b77full,vote confidence,2975,93.66,79.46,92.47,0.474087,0.04,93.23,-0.44,-0.99,0.12,0.0435,-0.3,1117.2,1021.6,0.04692,0.00188,0.04291
+"EXPLORATORY (post hoc, round 10)",b77full,tuned LR confidence,2975,93.66,79.46,92.87,0.383337,0.0101,93.21,-0.45,-1.18,0.28,0.0073,-0.73,1117.2,1021.6,0.04692,0.00047,0.04291
+"EXPLORATORY (post hoc, round 10)",b77full,top-k dense neighbours agree,2975,93.66,79.46,92.3,1.5,0.0884,93.92,0.25,-0.27,0.77,0.0885,0.25,1117.2,1021.6,0.04692,0.00415,0.04291
+"EXPLORATORY (post hoc, round 10)",clinc,vote confidence,4443,98.0,91.86,93.11,0.691959,0.1551,97.52,-0.47,-0.81,-0.15,0.1551,-0.54,1487.1,1412.1,0.06246,0.00969,0.05931
+"EXPLORATORY (post hoc, round 10)",clinc,tuned LR confidence,4443,98.0,91.86,96.04,0.734879,0.045,97.56,-0.44,-0.75,-0.12,0.0447,-0.71,1487.1,1412.1,0.06246,0.00281,0.05931
+"EXPLORATORY (post hoc, round 10)",clinc,top-k dense neighbours agree,4443,98.0,91.86,91.22,4.5,0.2269,97.61,-0.38,-0.69,-0.09,0.2269,-0.38,1487.1,1412.1,0.06246,0.01417,0.05931
+"EXPLORATORY (post hoc, round 10)",tweetfin,vote confidence,1300,78.42,68.31,61.46,0.695469,0.5846,78.0,-0.42,-1.62,0.73,0.5709,-0.84,906.3,466.6,0.03806,0.02225,0.0196
+"EXPLORATORY (post hoc, round 10)",tweetfin,tuned LR confidence,1300,78.42,68.31,72.92,0.712223,0.33,77.96,-0.46,-1.93,1.0,0.324,-1.13,906.3,466.6,0.03806,0.01256,0.0196
+"EXPLORATORY (post hoc, round 10)",tweetfin,top-k dense neighbours agree,1300,78.42,68.31,53.85,4.5,0.8177,78.15,-0.27,-0.73,0.15,0.8177,-0.27,906.3,466.6,0.03806,0.03112,0.0196
+"EXPLORATORY (post hoc, round 10)",cfpb,vote confidence,1600,80.31,75.41,71.12,0.58459,0.355,79.84,-0.47,-1.68,0.78,0.3305,-1.03,2145.6,514.4,0.09012,0.03199,0.02161
+"EXPLORATORY (post hoc, round 10)",cfpb,tuned LR confidence,1600,80.31,75.41,74.56,0.587897,0.215,79.81,-0.5,-1.91,0.93,0.2137,-0.59,2145.6,514.4,0.09012,0.01938,0.02161
+"EXPLORATORY (post hoc, round 10)",cfpb,top-k dense neighbours agree,1600,80.31,75.41,57.5,3.5,0.68,79.88,-0.44,-1.03,0.16,0.7107,-0.06,2145.6,514.4,0.09012,0.06128,0.02161
+"EXPLORATORY (post hoc, round 10)",toxicchat,vote confidence,2600,97.06,95.44,91.27,0.99815,0.915,96.73,-0.33,-0.73,0.08,0.9076,-0.81,1282.6,320.5,0.05387,0.04929,0.01346
+"EXPLORATORY (post hoc, round 10)",toxicchat,tuned LR confidence,2600,97.06,95.44,94.5,0.777857,0.08,96.63,-0.42,-0.92,0.06,0.0799,-0.42,1282.6,320.5,0.05387,0.00431,0.01346
+"EXPLORATORY (post hoc, round 10)",toxicchat,top-k dense neighbours agree,2600,97.06,95.44,66.96,20.5,1.0,97.06,0.0,0.0,0.0,0.9811,-0.57,1282.6,320.5,0.05387,0.05387,0.01346

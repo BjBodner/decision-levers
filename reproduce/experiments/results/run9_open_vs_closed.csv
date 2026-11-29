@@ -1,0 +1,9 @@
+technique,desc,open_pts,open_lo,open_hi,open_datasets,closed_pts,closed_lo,closed_hi,closed_datasets,diff_pts,diff_lo,diff_hi,diff_p_two,diff_p_holm,diff_reject_holm
+D2,Cryptic ids vs readable names,-82.745727,-88.563441,-76.979738,3,-85.6375,-89.017651,-82.231826,4,2.891773,-3.685024,9.606074,0.4942,1.0,False
+D3,Three wrong labels vs three correct (display),-49.53587,-52.911867,-46.044404,3,-56.121836,-58.796186,-53.443112,4,6.585966,2.328789,10.953667,0.0094,0.0752,False
+D4,"One rival vs distinct rivals (k = 2, 3)",-13.759853,-15.126708,-12.386441,3,-12.516331,-13.241824,-11.77594,4,-1.243522,-2.750603,0.324686,0.1888,0.944,False
+D1,Retrieved kNN-20 examples vs bare,7.713952,5.459067,9.942082,3,10.1,6.995271,13.193583,4,-2.386048,-6.040717,1.229499,0.2756,1.0,False
+D5,30% confusable pool noise vs clean pool,-7.019201,-8.121017,-5.851216,3,-7.8125,-8.691562,-6.941498,4,0.793299,-0.640721,2.226305,0.3638,1.0,False
+N1,Descriptions on readable names vs names,2.34521,0.350947,4.343029,3,7.1,4.370286,9.914566,4,-4.75479,-8.020488,-1.463061,0.0198,0.1188,False
+N2,True class shares stated vs none,1.106279,0.139721,2.072799,3,1.5125,-0.007809,2.996627,4,-0.406221,-2.168593,1.34735,0.6948,1.0,False
+N3,Persona and politeness wrappers vs bare,0.350898,0.014479,0.678254,3,-0.76875,-1.455632,-0.103233,4,1.119648,0.387298,1.875747,0.0128,0.0896,False

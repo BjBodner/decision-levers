@@ -1,0 +1,53 @@
+group,comparison,n_cells,mean,lo,hi,equiv_pm2pt,p_tost_pm2pt
+tfidf_banking_clinc,jev,9,0.9497,,,,
+tfidf_banking_clinc,bare,9,0.8332,,,,
+tfidf_banking_clinc,vote_alone,9,0.9527,,,,
+tfidf_banking_clinc,bare_x_vote,9,0.9517,,,,
+tfidf_banking_clinc,bare_plus_lr,9,0.9561,,,,
+tfidf_banking_clinc,bare_x_vote_x_lr,9,0.9527,,,,
+tfidf_banking_clinc,lr,9,0.954,,,,
+tfidf_banking_clinc,jev - bare_x_vote,9,-0.002,-0.0076,0.0036,True,0.0
+tfidf_banking_clinc,jev - bare_plus_lr,9,-0.0064,-0.0118,-0.001,True,0.0005
+tfidf_banking_clinc,jev - bare_x_vote_x_lr,9,-0.0029,-0.0085,0.0024,True,0.0
+tfidf_banking_clinc,jev - vote_alone,9,-0.003,-0.0094,0.0029,True,0.0
+tfidf_banking_clinc,bare_x_vote - vote_alone,9,-0.0009,-0.0043,0.0023,True,0.0
+tfidf_banking_clinc,bare_x_vote - bare,9,0.1185,0.1087,0.1286,False,1.0
+tfidf_other,jev,7,0.828,,,,
+tfidf_other,bare,7,0.7965,,,,
+tfidf_other,vote_alone,7,0.7649,,,,
+tfidf_other,bare_x_vote,7,0.8245,,,,
+tfidf_other,bare_plus_lr,7,0.8283,,,,
+tfidf_other,bare_x_vote_x_lr,7,0.8345,,,,
+tfidf_other,lr,7,0.7846,,,,
+tfidf_other,jev - bare_x_vote,7,0.0035,-0.0046,0.0112,True,0.0
+tfidf_other,jev - bare_plus_lr,7,-0.0004,-0.0088,0.0083,True,0.0
+tfidf_other,jev - bare_x_vote_x_lr,7,-0.0065,-0.0142,0.0009,True,0.0005
+tfidf_other,jev - vote_alone,7,0.063,0.0526,0.0733,False,1.0
+tfidf_other,bare_x_vote - vote_alone,7,0.0596,0.0505,0.0685,False,1.0
+tfidf_other,bare_x_vote - bare,7,0.028,0.0194,0.0364,False,0.932
+dense_banking_clinc,jev,1,0.9275,,,,
+dense_banking_clinc,bare,1,0.6975,,,,
+dense_banking_clinc,vote_alone,1,0.9232,,,,
+dense_banking_clinc,bare_x_vote,1,0.9227,,,,
+dense_banking_clinc,bare_plus_lr,1,0.9223,,,,
+dense_banking_clinc,bare_x_vote_x_lr,1,0.9197,,,,
+dense_banking_clinc,lr,1,0.9275,,,,
+dense_banking_clinc,jev - bare_x_vote,1,0.0047,-0.012,0.0222,False,0.0755
+dense_banking_clinc,jev - bare_plus_lr,1,0.0053,-0.0125,0.0225,False,0.0855
+dense_banking_clinc,jev - bare_x_vote_x_lr,1,0.0078,-0.0085,0.0245,False,0.117
+dense_banking_clinc,jev - vote_alone,1,0.0042,-0.013,0.0222,False,0.074
+dense_banking_clinc,bare_x_vote - vote_alone,1,-0.0005,-0.008,0.0073,True,0.0005
+dense_banking_clinc,bare_x_vote - bare,1,0.2253,0.1907,0.261,False,1.0
+dense_other,jev,4,0.8673,,,,
+dense_other,bare,4,0.8302,,,,
+dense_other,vote_alone,4,0.7824,,,,
+dense_other,bare_x_vote,4,0.8668,,,,
+dense_other,bare_plus_lr,4,0.8775,,,,
+dense_other,bare_x_vote_x_lr,4,0.8844,,,,
+dense_other,lr,4,0.8206,,,,
+dense_other,jev - bare_x_vote,4,0.0005,-0.0104,0.0111,True,0.0015
+dense_other,jev - bare_plus_lr,4,-0.0102,-0.0217,0.0016,False,0.0795
+dense_other,jev - bare_x_vote_x_lr,4,-0.0171,-0.0279,-0.0064,False,0.325
+dense_other,jev - vote_alone,4,0.0849,0.069,0.1012,False,1.0
+dense_other,bare_x_vote - vote_alone,4,0.0844,0.0717,0.0974,False,1.0
+dense_other,bare_x_vote - bare,4,0.0366,0.0249,0.0482,False,0.991

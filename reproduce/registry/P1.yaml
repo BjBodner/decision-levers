@@ -1,0 +1,13 @@
+id: P1
+family: option_design
+injection_point: option_descriptions
+question_type: choice
+control: bare option names
+treatment: one-line definitions per option
+transform: jev_prompt_lab.transforms.add_definitions
+hypothesis: "+ accuracy, + calibration"
+dataset: banking77-20        # 20 most-confusable intents, picked from the S0 confusion matrix (not built yet)
+split: {dev: train, test: test}
+paraphrases: 4               # authored + blind meaning check, see plan protocol step 2
+controls: [token_length_matched]
+status: draft                # becomes 'registered' when this folder is git-tagged (pre-registration)

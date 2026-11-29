@@ -1,5 +1,40 @@
 # Changelog
 
+## 0.4.0 — reproducibility package
+
+Adds `reproduce/`, the reproducibility package for the paper (v29), and syncs the repository with the final v29. The
+`decision_levers` package itself is unchanged apart from the version number and one docstring.
+
+- **Research code.** The `jev_prompt_lab` package that ran the development screen and all ten planned runs
+  (`reproduce/src/`), its tests (mock backend; no key, no network), the launch and freeze scripts, and the analysis
+  and figure scripts (`reproduce/experiments/*.py`, the open-weight pilot code). The folder mirrors the research
+  project's root, so the paths in the paper's Appendices K, L and Y resolve under `reproduce/`.
+- **Private datasets.** The code that generated, labelled and validated the four private synthetic datasets of Runs 9
+  and 10 (`stages/run9_generate.py`, with its prompt templates) is included, so others can build fresh private sets.
+  The generation briefs, label definitions and glossaries (`stages/run9_specs.py`) are withheld, because the
+  generators copied some of their wording into the items; `run9_generate.py` documents the structure a replacement
+  must have. The original items stay private: only SHA-256 hashes are published (Run 9 and Run 10 manifests); no item
+  text, example file or spot-check sheet is included. Run 9's design note ships without its example items, label
+  definitions, briefs and glossaries. The Run 9 blind definitions (written from label names only) stay: none of their
+  wording occurs in any private item.
+- **Plans and manifests.** Every pre-registration (`reproduce/reports/preregistration*.md`), the frozen item-id
+  lists and the SHA-256 freeze manifests (`reproduce/registry/`, `reproduce/registry_post/`). `.gitattributes` keeps
+  `reproduce/` byte for byte so the hashes survive a clone.
+- **Aggregate results.** 163 result tables (3.5 MB) with one row per test, arm, dataset or model, and the numbers
+  behind each figure. No per-item model outputs, response or embedding caches, or dataset texts are released.
+- **`reproduce/check_paper_numbers.py`.** Compares 300 numbers as printed in the final paper v29 (abstract, Tables 4
+  and 5, Figure 1(b), Figure 3, Table 6, the Run 10 leakage verdicts) with those tables: 300 pass, 0 fail.
+- **Model versions.** `reproduce/README.md` lists the identifier sent, the snapshot returned and the dates of every
+  model used: Jev 1.13 and 1.14 (TypeSafe and, in Run 10, OpenRouter), the six other decision models, Solar Decide
+  (dropped), the gpt-6-luna chat model, the three language models that wrote and labelled the private sets, and the
+  local and open-weight models with their revisions. The main README links to it.
+- **Paper v29.** `paper/Rules_of_Thumb_for_Decision_Models.pdf` is now v29 (76 pages): Run 9's Jev 1.13 numbers come
+  from the complete Run 9 analysis, and its new Appendix K.1 lists the model versions. Numbers from Run 9 are synced
+  in the README, `docs/`, `examples/03` and the `rename_to_ids` docstring: a description on an invented catalogue
+  +25.0 (was +23.8; Figure 1(b) "+11 to +25"), brand-only names 5.8% (was 5.0%), cryptic ids 2.8% (was 2.1%), the
+  function word alone +0.4 [−3.4, +4.2] (was −1.5 [−7.0, +3.9]). Code behaviour is unchanged.
+- **README.** A short "Reproduce the paper" section, and a pointer to the model versions.
+
 ## 0.3.1 — synced with paper v28
 
 Synced with paper v28 (v27 and v28 revised the text after mock reviews; no new experiments). Every number added is

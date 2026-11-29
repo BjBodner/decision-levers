@@ -1,0 +1,321 @@
+{
+ "stage": "RUN10",
+ "models": [
+  "decider",
+  "decider-flash",
+  "luna-decisions",
+  "ms-decision-1",
+  "d1-ultra",
+  "kev-4b"
+ ],
+ "techniques": {
+  "D1": [
+   "Retrieved kNN-20 examples vs bare",
+   [
+    "knn100"
+   ],
+   [
+    "bare"
+   ]
+  ],
+  "D2": [
+   "Cryptic ids vs readable names",
+   [
+    "ids"
+   ],
+   [
+    "bare"
+   ]
+  ],
+  "D3": [
+   "Three wrong labels vs three correct (display)",
+   [
+    "x3_dist3"
+   ],
+   [
+    "x3_clean"
+   ]
+  ],
+  "D4": [
+   "One rival vs distinct rivals (k = 2, 3)",
+   [
+    "x3_same2",
+    "x3_same3"
+   ],
+   [
+    "x3_dist2",
+    "x3_dist3"
+   ]
+  ],
+  "D5": [
+   "30% confusable pool noise vs clean pool",
+   [
+    "nc30"
+   ],
+   [
+    "knn100"
+   ]
+  ],
+  "N1": [
+   "Descriptions on readable names vs names",
+   [
+    "names_defs"
+   ],
+   [
+    "bare"
+   ]
+  ],
+  "N2": [
+   "True class shares stated vs none",
+   [
+    "shares_true"
+   ],
+   [
+    "bare"
+   ]
+  ],
+  "N3": [
+   "Persona and politeness wrappers vs bare",
+   [
+    "persona_s0",
+    "persona_s1",
+    "persona_s2",
+    "persona_s3",
+    "persona_s4",
+    "polite_s0",
+    "polite_s1",
+    "polite_s2",
+    "polite_s3",
+    "polite_s4"
+   ],
+   [
+    "bare"
+   ]
+  ]
+ },
+ "exp2": {
+  "metatool": {
+   "E1": [
+    "One-word vs two-word names",
+    [
+     "w1"
+    ],
+    [
+     "w2"
+    ]
+   ],
+   "E2": [
+    "Two-word + description vs two-word",
+    [
+     "w2_defs"
+    ],
+    [
+     "w2"
+    ]
+   ],
+   "E3": [
+    "Two-word vs original names",
+    [
+     "w2"
+    ],
+    [
+     "bare"
+    ]
+   ],
+   "E4": [
+    "Ids + description vs names + description",
+    [
+     "ids_defs"
+    ],
+    [
+     "names_defs"
+    ]
+   ]
+  },
+  "opsdeck24": {
+   "E1": [
+    "One-word (function word) vs two-word names",
+    [
+     "w1_func"
+    ],
+    [
+     "bare"
+    ]
+   ],
+   "E2": [
+    "Two-word + description vs two-word",
+    [
+     "names_defs"
+    ],
+    [
+     "bare"
+    ]
+   ],
+   "E5": [
+    "One-word (brand word) vs two-word names",
+    [
+     "w1_brand"
+    ],
+    [
+     "bare"
+    ]
+   ],
+   "E4": [
+    "Ids + description vs names + description",
+    [
+     "ids_defs"
+    ],
+    [
+     "names_defs"
+    ]
+   ]
+  }
+ },
+ "code": {
+  "src/jev_prompt_lab/stages/run10.py": "13c8f28bb870a5acddf4e3806a6f12e16b45ad5461869598b19cc2441cb2d3a3",
+  "src/jev_prompt_lab/stages/run9.py": "f18ed80245371afe511cfb7434e5e81833cdbf34162048cbb73d8215cd1b00c6",
+  "src/jev_prompt_lab/stages/run8.py": "7e6e011bf9ade52ea9311c1c9780dbaabf85ce5e8af48ae7cd718a79849577da",
+  "src/jev_prompt_lab/stages/run9_specs.py": "ec0222b3d1892c0b114be7360cfe4d53923472418696d93b70510ada94062821"
+ },
+ "closed_items_sha256": "ba0286b65c27cc8121d7d238fbac813452826ab2b1564a90fc60bd6a13b59310",
+ "blind_defs_sha256": "66339211bce2f2612de7e4d9f3ae49d05d053e4cc36a9b3efedb3de5bfcd9646",
+ "datasets": {
+  "clinc_v": {
+   "items": 600,
+   "item_ids_sha256": "1e5701e970820a0afbe985c2ac69ee411123f2e29f8d4e3d15f58b974703fc2e",
+   "requests_per_model": 16570,
+   "requests_sha256": "d2342999ba93b049b2c839eb1004c62e2e19059b48b3385b744694cb50ee64d6"
+  },
+  "ledgar": {
+   "items": 400,
+   "item_ids_sha256": "dd8a99e362266cd050e0f856a099d70832e4b3dcbb60b647342ccb56e000fb08",
+   "requests_per_model": 12580,
+   "requests_sha256": "9e0a0387480bd9051b5283758f0d6f3f444ba7b0597e27500632173d20b67e01"
+  },
+  "metatool": {
+   "items": 399,
+   "item_ids_sha256": "22efffc74f2921e45cd1e137cf4fcf9116d3680dfaef7b8530e311be915ddaf1",
+   "requests_per_model": 15400,
+   "requests_sha256": "6b4fffc04525a891c9d10fac562746fc468796738db7f60b4be36d41a2f4127a"
+  },
+  "kitchen80": {
+   "items": 600,
+   "item_ids_sha256": "f03bf34da2b8caf6e34f6c1f74c39ec1269f76a12bc73e92f886f235a50bbd92",
+   "requests_per_model": 16850,
+   "requests_sha256": "970ca30754639ab115e7d66f072ac3f449009e0d4fc6a4eea06f349a9e11cf78"
+  },
+  "opsdeck24": {
+   "items": 600,
+   "item_ids_sha256": "1262f69d2e30e9516334866c4992f9f6b77ff78bf28b551a6b3e1bb27707a9c1",
+   "requests_per_model": 20480,
+   "requests_sha256": "4f25262deaa78b8a8b1bacec6220f42efd3b2208986ef715314f390ca500a051"
+  },
+  "scotlease25": {
+   "items": 600,
+   "item_ids_sha256": "0ac2f8ff8ca671aaab643382e210a9c1ec4d0423bd56dcd1ed8b319dfaea9b18",
+   "requests_per_model": 17160,
+   "requests_sha256": "ee6144c4e33c4602562d16a2d4ad82043d1a79c0a4e6d4fa8eb85102615d2e55"
+  },
+  "beamdesk14": {
+   "items": 600,
+   "item_ids_sha256": "1bc653245d34e099248f7a4c4105e8ae9e68cf706931b20494bb5d65cb395633",
+   "requests_per_model": 17180,
+   "requests_sha256": "c56eca036d7c3da935848fa143c5d874959ee871a97d77baf4c840aef5fcc492"
+  }
+ },
+ "dry": {
+  "decider": {
+   "unique": 116202,
+   "new": 91242,
+   "new_by_dataset": {
+    "clinc_v": 7600,
+    "ledgar": 4800,
+    "metatool": 7182,
+    "kitchen80": 16846,
+    "opsdeck24": 20478,
+    "scotlease25": 17156,
+    "beamdesk14": 17180
+   },
+   "estimate_usd": 1.4851380199999977,
+   "cap_usd": 2.9702760399999955
+  },
+  "decider-flash": {
+   "unique": 116202,
+   "new": 91242,
+   "new_by_dataset": {
+    "clinc_v": 7600,
+    "ledgar": 4800,
+    "metatool": 7182,
+    "kitchen80": 16846,
+    "opsdeck24": 20478,
+    "scotlease25": 17156,
+    "beamdesk14": 17180
+   },
+   "estimate_usd": 0.7425690099999989,
+   "cap_usd": 1.4851380199999977
+  },
+  "luna-decisions": {
+   "unique": 116202,
+   "new": 91428,
+   "new_by_dataset": {
+    "clinc_v": 7601,
+    "ledgar": 4893,
+    "metatool": 7274,
+    "kitchen80": 16846,
+    "opsdeck24": 20478,
+    "scotlease25": 17156,
+    "beamdesk14": 17180
+   },
+   "estimate_usd": 7.8983625000000846,
+   "cap_usd": 15.796725000000169
+  },
+  "ms-decision-1": {
+   "unique": 116202,
+   "new": 91242,
+   "new_by_dataset": {
+    "clinc_v": 7600,
+    "ledgar": 4800,
+    "metatool": 7182,
+    "kitchen80": 16846,
+    "opsdeck24": 20478,
+    "scotlease25": 17156,
+    "beamdesk14": 17180
+   },
+   "estimate_usd": 2.955032387999993,
+   "cap_usd": 5.910064775999986
+  },
+  "d1-ultra": {
+   "unique": 116202,
+   "new": 91242,
+   "new_by_dataset": {
+    "clinc_v": 7600,
+    "ledgar": 4800,
+    "metatool": 7182,
+    "kitchen80": 16846,
+    "opsdeck24": 20478,
+    "scotlease25": 17156,
+    "beamdesk14": 17180
+   },
+   "estimate_usd": 2.392275563999945,
+   "cap_usd": 4.78455112799989
+  },
+  "kev-4b": {
+   "unique": 116202,
+   "new": 91242,
+   "new_by_dataset": {
+    "clinc_v": 7600,
+    "ledgar": 4800,
+    "metatool": 7182,
+    "kitchen80": 16846,
+    "opsdeck24": 20478,
+    "scotlease25": 17156,
+    "beamdesk14": 17180
+   },
+   "estimate_usd": 2.5150457639999195,
+   "cap_usd": 5.030091527999839
+  }
+ },
+ "dry_total_usd": 17.988423245999936,
+ "ledger_usd": 74.724963038,
+ "frozen_at": "2026-11-11T13:29:22Z"
+}

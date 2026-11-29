@@ -1,0 +1,48 @@
+analysis,test,dataset,contrast,stratum,n,share_of_items,estimate_pts,ci90_lo_pts,ci90_hi_pts,p_sup,acc_treat,acc_ref
+"EXPLORATORY (post hoc, round 10)",T1a,b77full,kNN-20 TF-IDF - bare,all items,600,1.0,11.25,7.49,15.23,5e-05,93.42,82.17
+"EXPLORATORY (post hoc, round 10)",T1a,b77full,kNN-20 TF-IDF - bare,"lowest tercile of max pool sim (tfidf, <= 0.478)",200,0.333,13.25,7.61,18.94,5e-05,90.25,77.0
+"EXPLORATORY (post hoc, round 10)",T1a,b77full,kNN-20 TF-IDF - bare,middle tercile (tfidf),200,0.333,9.25,4.13,14.8,0.001,95.5,86.25
+"EXPLORATORY (post hoc, round 10)",T1a,b77full,kNN-20 TF-IDF - bare,"highest tercile (tfidf, > 0.639)",200,0.333,11.25,6.88,16.18,5e-05,94.5,83.25
+"EXPLORATORY (post hoc, round 10)",T1a,b77full,kNN-20 TF-IDF - bare,"no pool twin at cos >= 0.8 (tfidf, the arm's retriever)",553,0.922,11.84,7.71,16.25,5e-05,93.76,81.92
+"EXPLORATORY (post hoc, round 10)",T1a,b77full,kNN-20 TF-IDF - bare,no pool twin at cos >= 0.8 (twin-rule TF-IDF),566,0.943,11.66,7.62,15.97,5e-05,93.55,81.89
+"EXPLORATORY (post hoc, round 10)",T1a,b77full,kNN-20 TF-IDF - bare,lowest tercile of max pool sim (other retriever: dense),200,0.333,9.25,4.17,14.65,0.0016,86.0,76.75
+"EXPLORATORY (post hoc, round 10)",T1b,clinc,kNN-20 TF-IDF - bare,all items,1400,1.0,5.86,4.21,7.62,5e-05,97.14,91.29
+"EXPLORATORY (post hoc, round 10)",T1b,clinc,kNN-20 TF-IDF - bare,"lowest tercile of max pool sim (tfidf, <= 0.481)",467,0.334,6.64,3.93,9.68,5e-05,95.18,88.54
+"EXPLORATORY (post hoc, round 10)",T1b,clinc,kNN-20 TF-IDF - bare,middle tercile (tfidf),466,0.333,5.26,3.4,7.3,5e-05,97.0,91.74
+"EXPLORATORY (post hoc, round 10)",T1b,clinc,kNN-20 TF-IDF - bare,"highest tercile (tfidf, > 0.628)",467,0.334,5.67,3.82,7.74,5e-05,99.25,93.58
+"EXPLORATORY (post hoc, round 10)",T1b,clinc,kNN-20 TF-IDF - bare,"no pool twin at cos >= 0.8 (tfidf, the arm's retriever)",1289,0.921,5.93,4.25,7.78,5e-05,96.9,90.96
+"EXPLORATORY (post hoc, round 10)",T1b,clinc,kNN-20 TF-IDF - bare,no pool twin at cos >= 0.8 (twin-rule TF-IDF),1331,0.951,5.94,4.27,7.78,5e-05,96.99,91.06
+"EXPLORATORY (post hoc, round 10)",T1b,clinc,kNN-20 TF-IDF - bare,no pool twin at cos >= 0.8 under BOTH TF-IDF retriever and dense,112,0.08,8.04,3.85,12.73,0.0003,93.75,85.71
+"EXPLORATORY (post hoc, round 10)",T1b,clinc,kNN-20 TF-IDF - bare,lowest tercile of max pool sim (other retriever: dense),467,0.334,8.78,5.61,12.38,5e-05,95.07,86.3
+"EXPLORATORY (post hoc, round 10)",T1c,tweetfin,kNN-20 TF-IDF - bare,all items,2700,1.0,8.74,7.56,9.94,5e-05,76.07,67.33
+"EXPLORATORY (post hoc, round 10)",T1c,tweetfin,kNN-20 TF-IDF - bare,"lowest tercile of max pool sim (tfidf, <= 0.156)",900,0.333,4.22,2.38,6.1,0.0002,71.33,67.11
+"EXPLORATORY (post hoc, round 10)",T1c,tweetfin,kNN-20 TF-IDF - bare,middle tercile (tfidf),900,0.333,8.61,6.58,10.64,5e-05,72.83,64.22
+"EXPLORATORY (post hoc, round 10)",T1c,tweetfin,kNN-20 TF-IDF - bare,"highest tercile (tfidf, > 0.241)",900,0.333,13.39,11.13,15.65,5e-05,84.06,70.67
+"EXPLORATORY (post hoc, round 10)",T1c,tweetfin,kNN-20 TF-IDF - bare,"no pool twin at cos >= 0.8 (tfidf, the arm's retriever)",2671,0.989,8.54,7.33,9.74,5e-05,75.81,67.28
+"EXPLORATORY (post hoc, round 10)",T1c,tweetfin,kNN-20 TF-IDF - bare,no pool twin at cos >= 0.8 (twin-rule TF-IDF),2688,0.996,8.63,7.44,9.83,5e-05,75.97,67.34
+"EXPLORATORY (post hoc, round 10)",T1c,tweetfin,kNN-20 TF-IDF - bare,no pool twin at cos >= 0.8 under BOTH TF-IDF retriever and dense,2186,0.81,7.02,5.74,8.32,5e-05,74.31,67.29
+"EXPLORATORY (post hoc, round 10)",T1c,tweetfin,kNN-20 TF-IDF - bare,lowest tercile of max pool sim (other retriever: dense),900,0.333,4.78,3.1,6.52,5e-05,73.44,68.67
+"EXPLORATORY (post hoc, round 10)",T3a,tweetfin,dense kNN-20 - frozen vote,all items,1300,1.0,16.96,14.56,19.39,5e-05,78.42,61.46
+"EXPLORATORY (post hoc, round 10)",T3a,tweetfin,dense kNN-20 - frozen vote,"lowest tercile of max pool sim (dense, <= 0.695)",434,0.334,27.53,23.11,31.99,5e-05,76.61,49.08
+"EXPLORATORY (post hoc, round 10)",T3a,tweetfin,dense kNN-20 - frozen vote,middle tercile (dense),433,0.333,16.4,12.04,20.81,5e-05,76.21,59.82
+"EXPLORATORY (post hoc, round 10)",T3a,tweetfin,dense kNN-20 - frozen vote,"highest tercile (dense, > 0.767)",433,0.333,6.93,3.46,10.48,0.0009,82.45,75.52
+"EXPLORATORY (post hoc, round 10)",T3a,tweetfin,dense kNN-20 - frozen vote,"no pool twin at cos >= 0.8 (dense, the arm's retriever)",1067,0.821,19.17,16.4,21.9,5e-05,76.71,57.54
+"EXPLORATORY (post hoc, round 10)",T3a,tweetfin,dense kNN-20 - frozen vote,no pool twin at cos >= 0.8 (twin-rule TF-IDF),1296,0.997,16.94,14.51,19.36,5e-05,78.36,61.42
+"EXPLORATORY (post hoc, round 10)",T3a,tweetfin,dense kNN-20 - frozen vote,no pool twin at cos >= 0.8 under BOTH TF-IDF retriever and dense,1066,0.82,19.18,16.4,21.95,5e-05,76.69,57.5
+"EXPLORATORY (post hoc, round 10)",T3a,tweetfin,dense kNN-20 - frozen vote,lowest tercile of max pool sim (other retriever: tfidf),434,0.334,17.4,12.76,22.07,5e-05,74.77,57.37
+"EXPLORATORY (post hoc, round 10)",T3b,cfpb,dense kNN-20 - frozen vote,all items,1600,1.0,9.19,7.17,11.21,5e-05,80.31,71.12
+"EXPLORATORY (post hoc, round 10)",T3b,cfpb,dense kNN-20 - frozen vote,"lowest tercile of max pool sim (dense, <= 0.825)",534,0.334,14.89,11.43,18.45,5e-05,81.93,67.04
+"EXPLORATORY (post hoc, round 10)",T3b,cfpb,dense kNN-20 - frozen vote,middle tercile (dense),533,0.333,8.63,5.16,12.17,0.0001,77.3,68.67
+"EXPLORATORY (post hoc, round 10)",T3b,cfpb,dense kNN-20 - frozen vote,"highest tercile (dense, > 0.856)",533,0.333,4.03,0.9,7.18,0.018149,81.71,77.67
+"EXPLORATORY (post hoc, round 10)",T3b,cfpb,dense kNN-20 - frozen vote,"no pool twin at cos >= 0.8 (dense, the arm's retriever)",214,0.134,15.42,9.81,21.03,5e-05,79.44,64.02
+"EXPLORATORY (post hoc, round 10)",T3b,cfpb,dense kNN-20 - frozen vote,no pool twin at cos >= 0.8 (twin-rule TF-IDF),1569,0.981,9.37,7.34,11.37,5e-05,79.92,70.55
+"EXPLORATORY (post hoc, round 10)",T3b,cfpb,dense kNN-20 - frozen vote,no pool twin at cos >= 0.8 under BOTH TF-IDF retriever and dense,214,0.134,15.42,9.81,21.03,5e-05,79.44,64.02
+"EXPLORATORY (post hoc, round 10)",T3b,cfpb,dense kNN-20 - frozen vote,lowest tercile of max pool sim (other retriever: tfidf),534,0.334,12.64,9.05,16.2,5e-05,79.68,67.04
+"EXPLORATORY (post hoc, round 10)",T3c,toxicchat,dense kNN-20 - frozen vote,all items,2600,1.0,5.79,4.82,6.78,5e-05,97.06,91.27
+"EXPLORATORY (post hoc, round 10)",T3c,toxicchat,dense kNN-20 - frozen vote,"lowest tercile of max pool sim (dense, <= 0.636)",867,0.333,3.29,2.09,4.51,5e-05,98.67,95.39
+"EXPLORATORY (post hoc, round 10)",T3c,toxicchat,dense kNN-20 - frozen vote,middle tercile (dense),866,0.333,4.85,3.47,6.24,5e-05,98.38,93.53
+"EXPLORATORY (post hoc, round 10)",T3c,toxicchat,dense kNN-20 - frozen vote,"highest tercile (dense, > 0.691)",867,0.333,9.23,6.94,11.56,5e-05,94.12,84.89
+"EXPLORATORY (post hoc, round 10)",T3c,toxicchat,dense kNN-20 - frozen vote,"no pool twin at cos >= 0.8 (dense, the arm's retriever)",2450,0.942,5.49,4.49,6.48,5e-05,97.24,91.76
+"EXPLORATORY (post hoc, round 10)",T3c,toxicchat,dense kNN-20 - frozen vote,no pool twin at cos >= 0.8 (twin-rule TF-IDF),2596,0.998,5.68,4.71,6.67,5e-05,97.05,91.37
+"EXPLORATORY (post hoc, round 10)",T3c,toxicchat,dense kNN-20 - frozen vote,no pool twin at cos >= 0.8 under BOTH TF-IDF retriever and dense,2448,0.942,5.45,4.48,6.45,5e-05,97.24,91.79
+"EXPLORATORY (post hoc, round 10)",T3c,toxicchat,dense kNN-20 - frozen vote,lowest tercile of max pool sim (other retriever: tfidf),867,0.333,5.07,3.52,6.66,5e-05,97.81,92.73

@@ -1,0 +1,30 @@
+run,test,kind,decision,unique_items,analysis_n (as in CSV),components,per_component_n,clusters (as in CSV)
+Run 1,T1a,sup,confirmed,600,600,1,b77full_gk20_tfidf_P100 600,77
+Run 1,T1b,sup,confirmed,1400,1400,1,clinc_gk20_tfidf_P80 1400,150
+Run 1,T1c,sup,confirmed,2700,2700,1,tweetfin_gk20_tfidf_P100 2700,2647
+Run 1,T2,tost,not equivalent,7418,7418,2,b77full_gk20_dense_P100 2975; clinc_gk20_dense_P80 4443,227
+Run 1,T3a,sup,confirmed,1300,1300,1,tweetfin_gk20_dense_P100 1300,1282
+Run 1,T3b,sup,confirmed,1600,1600,1,cfpb_gk20_dense_P100 1600,1547
+Run 1,T3c,sup,confirmed,2600,2600,1,toxicchat_gk20_dense_P100 2600,2540
+Run 1,T4a,harm,confirmed (harm),400,400,1,b77full_top3 400,77
+Run 1,T4b,harm,confirmed (harm),600,600,1,tweetfin_top3 600,596
+Run 1,T5a,sup,confirmed,1800,1800,1,tweetfin_prior_true_vs_shuffled 1800,1775
+Run 1,T5b,sup,confirmed,1400,1400,1,cfpb_prior_true_vs_shuffled 1400,1366
+Run 1,T6,tost,equivalent,3000,9000,6,tweetfin_persona 1500; tweetfin_caps 1500; tweetfin_polite 1500; cfpb_persona 1500; cfpb_caps 1500; cfpb_polite 1500,8796
+Run 1,T7a,sup,confirmed,1000,1000,1,metatool_defs 1000,1000
+Run 1,T7b,noninf,non-inferior,1000,1000,1,metatool_c_defs 1000,1000
+Run 1,T8,tost,equivalent,600,1200,2,tweetfin_fan_k8 600; tweetfin_fan_k8_last 600,1192
+Run 2,G1c,noninf,non-inferior,2244,2244,,,2206
+Run 2,G2,sup,confirmed,2576,2576,,,2552
+Run 2,G3,sup,not confirmed,938,938,,,932
+Run 2,G4a,sup,confirmed,1170,1170,,,1162
+Run 2,G4b,sup,confirmed,1406,1406,,,1390
+Run 2,G5,noninf,non-inferior,2576,2576,,,2552
+Run 3,H1,tost,equivalent,2400,2400,,massive 600; ledgar 600; metatool 600; cfpb3 600,109
+Run 3,H2,harm,confirmed,1049,1049,,massive 231; ledgar 282; metatool 267; cfpb3 269,105
+Run 3,H3,iut,confirmed (not consistent across datasets: b ledgar -2.42),3424,3424,,massive 1200; ledgar 1200; cfpb3 1024,91
+Run 4,X1a,noninf,not shown non-inferior,5606,5606,,massive 1725; ledgar 1500; metatool 2381,104
+Run 4,X1b,noninf,not shown non-inferior,5606,5606,,massive 1725; ledgar 1500; metatool 2381,104
+Run 4,X3a,sup,confirmed,1057,1057,,massive 311; ledgar 380; metatool 366,98
+Run 4,X3b,harm,confirmed,1057,1057,,massive 311; ledgar 380; metatool 366,98
+Run 4,X3c,sup,confirmed,1057,1057,,massive 311; ledgar 380; metatool 366,98

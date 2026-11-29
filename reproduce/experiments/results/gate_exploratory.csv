@@ -1,0 +1,13 @@
+analysis,arm,n,acc_prompt,acc_bare_x_vote,prompt_minus_ensemble,vote_acc_clean,vote_acc_corrupt,vote_drop,jev_drop,dataset,pool_per_class,model,acc,macro_f1,brier
+E2 bare x vote ensemble,GATE_b77full_gk20_dense_P100,2975,0.9366386554621848,0.906890756302521,0.029747899159663804,,,,,,,,,,
+E2 bare x vote ensemble,GATE_clinc_gk20_dense_P80,4443,0.9799684897591717,0.962862930452397,0.01710555930677471,,,,,,,,,,
+E2 bare x vote ensemble,GATE_tweetfin_gk20_dense_P100,1300,0.7842307692307692,0.7453846153846154,0.03884615384615375,,,,,,,,,,
+E2 bare x vote ensemble,GATE_cfpb_gk20_dense_P100,1600,0.803125,0.798125,0.0050000000000000044,,,,,,,,,,
+E2 bare x vote ensemble,GATE_toxicchat_gk20_dense_P100,2600,0.9705769230769231,0.9534615384615385,0.017115384615384643,,,,,,,,,,
+E3 shown-set vote under top-3 corruption,GATE_b77full_top3,400,,,,0.8175,0.1025,-0.715,-0.335,,,,,,
+E3 shown-set vote under top-3 corruption,GATE_tweetfin_top3,600,,,,0.505,0.11,-0.395,-0.13416666666666666,,,,,,
+E4 dense logistic regression on the same pool,,,,,,,,,,b77full,100,tfidf_logreg,0.9253781512605042,0.9257204556505011,0.14029988646507263
+E4 dense logistic regression on the same pool,,,,,,,,,,clinc,100,tfidf_logreg,0.9619626378573036,0.9620633756103355,0.09013798087835312
+E4 dense logistic regression on the same pool,,,,,,,,,,tweetfin,100,tfidf_logreg,0.7088220295767466,0.6893522392322009,0.4120311141014099
+E4 dense logistic regression on the same pool,,,,,,,,,,cfpb,100,tfidf_logreg,0.723182262797522,0.6792217105363859,0.40635383129119873
+E4 dense logistic regression on the same pool,,,,,,,,,,toxicchat,100,tfidf_logreg,0.8740875912408759,0.7047759585880589,0.19329653680324554

@@ -1,0 +1,287 @@
+analysis,table,quantity,this_script,frozen,match
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E5a estimate (stage code),0.005853,0.005853,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E5a p_raw (stage code),0.165242,0.165242,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E5a n_items (stage code),866,866,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E5a estimate (r18 item values),0.005853,0.005853,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E5b estimate (stage code),0.008512,0.008512,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E5b p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E5b n_items (stage code),866,866,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E5b estimate (r18 item values),0.008512,0.008512,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E6a estimate (stage code),0.073997,0.073997,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E6a p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E6a n_items (stage code),691,691,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E6a estimate (r18 item values),0.073997,0.073997,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E6b estimate (stage code),0.081161,0.081161,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E6b p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E6b n_items (stage code),691,691,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E6b estimate (r18 item values),0.081161,0.081161,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E7a estimate (stage code),-0.115263,-0.115263,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E7a p_raw (stage code),0.010399,0.010399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E7a n_items (stage code),1900,1900,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E7a estimate (r18 item values),-0.115263,-0.115263,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E7b estimate (stage code),0.007368,0.007368,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E7b p_raw (stage code),0.073796,0.073796,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E7b n_items (stage code),1900,1900,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E7b estimate (r18 item values),0.007368,0.007368,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E7c estimate (stage code),-0.006842,-0.006842,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E7c p_raw (stage code),0.241138,0.241138,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E7c n_items (stage code),1900,1900,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 7 E7c estimate (r18 item values),-0.006842,-0.006842,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N1 estimate (stage code),-0.070192,-0.070192,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N1 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N1 n_items (stage code),2454,2454,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N1 estimate (r18 item values),-0.070192,-0.070192,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N2 estimate (stage code),-0.039351,-0.039351,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N2 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N2 n_items (stage code),2454,2454,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N2 estimate (r18 item values),-0.039351,-0.039351,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N3 estimate (stage code),-0.030841,-0.030841,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N3 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N3 n_items (stage code),2454,2454,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N3 estimate (r18 item values),-0.030841,-0.030841,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N4 estimate (stage code),0.006948,0.006948,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N4 p_raw (stage code),0.580971,0.580971,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N4 n_items (stage code),2454,2454,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N4 estimate (r18 item values),0.006948,0.006948,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N5 estimate (stage code),0.002675,0.002675,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N5 p_raw (stage code),0.267337,0.267337,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N5 n_items (stage code),2454,2454,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 N5 estimate (r18 item values),0.002675,0.002675,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 T1 estimate (stage code),-0.023129,-0.023129,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 T1 p_raw (stage code),0.634418,0.634418,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 T1 n_items (stage code),954,954,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 T1 estimate (r18 item values),-0.023129,-0.023129,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 T2 estimate (stage code),-0.137599,-0.137599,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 T2 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 T2 n_items (stage code),2213,2213,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 T2 estimate (r18 item values),-0.137599,-0.137599,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 T3 estimate (stage code),0.07714,0.07714,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 T3 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 T3 n_items (stage code),2454,2454,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 T3 estimate (r18 item values),0.07714,0.07714,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 L1 estimate (stage code),-0.007303,-0.007303,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 L1 p_raw (stage code),0.293935,0.293935,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 L1 n_items (stage code),2055,2055,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 L1 estimate (r18 item values),-0.007303,-0.007303,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 L2 estimate (stage code),-0.011862,-0.011862,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 L2 p_raw (stage code),0.248588,0.248588,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 L2 n_items (stage code),2055,2055,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 L2 estimate (r18 item values),-0.011862,-0.011862,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 L3 estimate (stage code),0.030937,0.030937,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 L3 p_raw (stage code),0.0001,0.0001,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 L3 n_items (stage code),2055,2055,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 L3 estimate (r18 item values),0.030937,0.030937,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 S1 estimate (stage code),0.018919,0.018919,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 S1 p_raw (stage code),0.106545,0.106545,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 S1 n_items (stage code),555,555,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 J jev-1.13 S1 estimate (r18 item values),0.018919,0.018919,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W1 estimate (stage code),0.002509,0.002509,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W1 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W1 n_items (stage code),799,799,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W1 estimate (r18 item values),0.002509,0.002509,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W2 estimate (stage code),0.003005,0.003005,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W2 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W2 n_items (stage code),799,799,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W2 estimate (r18 item values),0.003005,0.003005,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W3 estimate (stage code),-0.003604,-0.003604,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W3 p_raw (stage code),0.824859,0.824859,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W3 n_items (stage code),555,555,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W3 estimate (r18 item values),-0.003604,-0.003604,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W4 estimate (stage code),-0.010811,-0.010811,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W4 p_raw (stage code),0.012499,0.012499,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W4 n_items (stage code),555,555,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W4 estimate (r18 item values),-0.010811,-0.010811,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W5 estimate (stage code),0.010774,0.010774,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W5 p_raw (stage code),0.093145,0.093145,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W5 n_items (stage code),799,799,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W5 estimate (r18 item values),0.010774,0.010774,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W6 estimate (stage code),0.065163,0.065163,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W6 p_raw (stage code),0.019049,0.019049,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W6 n_items (stage code),399,399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 W jev-1.13 W6 estimate (r18 item values),0.065163,0.065163,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider T1 estimate (stage code),-0.011264,-0.011264,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider T1 p_raw (stage code),0.127344,0.127344,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider T1 n_items (stage code),799,799,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider T1 estimate (r18 item values),-0.011264,-0.011264,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider T2 estimate (stage code),-0.047279,-0.047279,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider T2 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider T2 n_items (stage code),1258,1258,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider T2 estimate (r18 item values),-0.047279,-0.047279,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider T3 estimate (stage code),0.039832,0.039832,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider T3 p_raw (stage code),0.0005,0.0005,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider T3 n_items (stage code),1399,1399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider T3 estimate (r18 item values),0.039832,0.039832,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider N1 estimate (stage code),-0.044113,-0.044113,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider N1 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider N1 n_items (stage code),1399,1399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider N1 estimate (r18 item values),-0.044113,-0.044113,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider-flash T1 estimate (stage code),-0.020645,-0.020645,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider-flash T1 p_raw (stage code),0.504125,0.504125,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider-flash T1 n_items (stage code),799,799,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider-flash T1 estimate (r18 item values),-0.020645,-0.020645,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider-flash T2 estimate (stage code),-0.063001,-0.063001,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider-flash T2 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider-flash T2 n_items (stage code),1258,1258,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider-flash T2 estimate (r18 item values),-0.063001,-0.063001,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider-flash T3 estimate (stage code),-0.145056,-0.145056,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider-flash T3 p_raw (stage code),1.0,1.0,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider-flash T3 n_items (stage code),1399,1399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider-flash T3 estimate (r18 item values),-0.145056,-0.145056,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider-flash N1 estimate (stage code),-0.04537,-0.04537,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider-flash N1 p_raw (stage code),0.0002,0.0002,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider-flash N1 n_items (stage code),1399,1399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V decider-flash N1 estimate (r18 item values),-0.04537,-0.04537,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V luna-decisions T1 estimate (stage code),-0.035663,-0.035663,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V luna-decisions T1 p_raw (stage code),0.858657,0.858657,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V luna-decisions T1 n_items (stage code),798,798,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V luna-decisions T1 estimate (r18 item values),-0.035663,-0.035663,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V luna-decisions T2 estimate (stage code),-0.07342,-0.07342,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V luna-decisions T2 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V luna-decisions T2 n_items (stage code),1258,1258,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V luna-decisions T2 estimate (r18 item values),-0.07342,-0.07342,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V luna-decisions T3 estimate (stage code),0.072227,0.072227,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V luna-decisions T3 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V luna-decisions T3 n_items (stage code),1398,1398,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V luna-decisions T3 estimate (r18 item values),0.072227,0.072227,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V luna-decisions N1 estimate (stage code),-0.069961,-0.069961,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V luna-decisions N1 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V luna-decisions N1 n_items (stage code),1399,1399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V luna-decisions N1 estimate (r18 item values),-0.069961,-0.069961,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V ms-decision-1 T1 estimate (stage code),-0.015005,-0.015005,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V ms-decision-1 T1 p_raw (stage code),0.234688,0.234688,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V ms-decision-1 T1 n_items (stage code),799,799,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V ms-decision-1 T1 estimate (r18 item values),-0.015005,-0.015005,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V ms-decision-1 T2 estimate (stage code),-0.100921,-0.100921,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V ms-decision-1 T2 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V ms-decision-1 T2 n_items (stage code),1258,1258,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V ms-decision-1 T2 estimate (r18 item values),-0.100921,-0.100921,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V ms-decision-1 T3 estimate (stage code),0.031868,0.031868,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V ms-decision-1 T3 p_raw (stage code),0.00305,0.00305,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V ms-decision-1 T3 n_items (stage code),1399,1399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V ms-decision-1 T3 estimate (r18 item values),0.031868,0.031868,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V ms-decision-1 N1 estimate (stage code),-0.106528,-0.106528,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V ms-decision-1 N1 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V ms-decision-1 N1 n_items (stage code),1399,1399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V ms-decision-1 N1 estimate (r18 item values),-0.106528,-0.106528,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V d1-ultra T1 estimate (stage code),0.003758,0.003758,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V d1-ultra T1 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V d1-ultra T1 n_items (stage code),799,799,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V d1-ultra T1 estimate (r18 item values),0.003758,0.003758,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V d1-ultra T2 estimate (stage code),-0.063292,-0.063292,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V d1-ultra T2 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V d1-ultra T2 n_items (stage code),1258,1258,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V d1-ultra T2 estimate (r18 item values),-0.063292,-0.063292,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V d1-ultra T3 estimate (stage code),0.010594,0.010594,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V d1-ultra T3 p_raw (stage code),0.250987,0.250987,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V d1-ultra T3 n_items (stage code),1399,1399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V d1-ultra T3 estimate (r18 item values),0.010594,0.010594,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V d1-ultra N1 estimate (stage code),-0.289626,-0.289626,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V d1-ultra N1 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V d1-ultra N1 n_items (stage code),1399,1399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V d1-ultra N1 estimate (r18 item values),-0.289626,-0.289626,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V kev-4b T1 estimate (stage code),-0.025648,-0.025648,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V kev-4b T1 p_raw (stage code),0.615019,0.615019,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V kev-4b T1 n_items (stage code),799,799,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V kev-4b T1 estimate (r18 item values),-0.025648,-0.025648,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V kev-4b T2 estimate (stage code),-0.028,-0.028,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V kev-4b T2 p_raw (stage code),0.0001,0.0001,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V kev-4b T2 n_items (stage code),1258,1258,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V kev-4b T2 estimate (r18 item values),-0.028,-0.028,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V kev-4b T3 estimate (stage code),0.056343,0.056343,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V kev-4b T3 p_raw (stage code),0.002,0.002,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V kev-4b T3 n_items (stage code),1399,1399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V kev-4b T3 estimate (r18 item values),0.056343,0.056343,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V kev-4b N1 estimate (stage code),-0.201495,-0.201495,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V kev-4b N1 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V kev-4b N1 n_items (stage code),1399,1399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 V kev-4b N1 estimate (r18 item values),-0.201495,-0.201495,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob T1 estimate (stage code),-0.007519,-0.007519,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob T1 p_raw (stage code),0.229089,0.229089,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob T1 n_items (stage code),399,399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob T1 estimate (r18 item values),-0.007519,-0.007519,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob T2 estimate (stage code),-0.102041,-0.102041,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob T2 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob T2 n_items (stage code),343,343,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob T2 estimate (r18 item values),-0.102041,-0.102041,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob T3 estimate (stage code),0.121554,0.121554,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob T3 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob T3 n_items (stage code),399,399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob T3 estimate (r18 item values),0.121554,0.121554,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob N1 estimate (stage code),-0.116541,-0.116541,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob N1 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob N1 n_items (stage code),399,399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob N1 estimate (r18 item values),-0.116541,-0.116541,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob D estimate (stage code),0.755639,0.755639,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob D p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob D n_items (stage code),399,399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob D estimate (r18 item values),0.755639,0.755639,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob W estimate (stage code),0.003509,0.003509,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob W p_raw (stage code),0.054097,0.054097,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob W n_items (stage code),399,399,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 C luna-logprob W estimate (r18 item values),0.003509,0.003509,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A jev-1.13 H1 estimate (stage code),0.063502,0.063502,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A jev-1.13 H1 p_raw (stage code),0.00075,0.00075,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A jev-1.13 H1 n_items (stage code),512,512,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A jev-1.13 H1 estimate (r18 item values),0.063502,0.063502,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 Aref jev-1.13 H2 estimate (stage code),-0.114,-0.114,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 Aref jev-1.13 H2 p_raw (stage code),0.012999,0.012999,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 Aref jev-1.13 H2 n_items (stage code),1000,1000,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 Aref jev-1.13 H2 estimate (r18 item values),-0.114,-0.114,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A decider H1 estimate (stage code),-0.158879,-0.158879,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A decider H1 p_raw (stage code),1.0,1.0,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A decider H1 n_items (stage code),512,512,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A decider H1 estimate (r18 item values),-0.158879,-0.158879,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A decider H2 estimate (stage code),-0.099,-0.099,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A decider H2 p_raw (stage code),0.088196,0.088196,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A decider H2 n_items (stage code),1000,1000,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A decider H2 estimate (r18 item values),-0.099,-0.099,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A decider-flash H1 estimate (stage code),0.089892,0.089892,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A decider-flash H1 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A decider-flash H1 n_items (stage code),512,512,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A decider-flash H1 estimate (r18 item values),0.089892,0.089892,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A decider-flash H2 estimate (stage code),-0.041,-0.041,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A decider-flash H2 p_raw (stage code),0.098195,0.098195,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A decider-flash H2 n_items (stage code),1000,1000,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A decider-flash H2 estimate (r18 item values),-0.041,-0.041,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A luna-decisions H1 estimate (stage code),-0.040195,-0.040195,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A luna-decisions H1 p_raw (stage code),0.99235,0.99235,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A luna-decisions H1 n_items (stage code),512,512,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A luna-decisions H1 estimate (r18 item values),-0.040195,-0.040195,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A luna-decisions H2 estimate (stage code),-0.124124,-0.124124,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A luna-decisions H2 p_raw (stage code),0.105195,0.105195,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A luna-decisions H2 n_items (stage code),999,999,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A luna-decisions H2 estimate (r18 item values),-0.124124,-0.124124,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A ms-decision-1 H1 estimate (stage code),0.075163,0.075163,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A ms-decision-1 H1 p_raw (stage code),5e-05,5e-05,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A ms-decision-1 H1 n_items (stage code),512,512,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A ms-decision-1 H1 estimate (r18 item values),0.075163,0.075163,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A ms-decision-1 H2 estimate (stage code),-0.114,-0.114,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A ms-decision-1 H2 p_raw (stage code),0.026499,0.026499,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A ms-decision-1 H2 n_items (stage code),1000,1000,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A ms-decision-1 H2 estimate (r18 item values),-0.114,-0.114,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A d1-ultra H1 estimate (stage code),0.031643,0.031643,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A d1-ultra H1 p_raw (stage code),0.0005,0.0005,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A d1-ultra H1 n_items (stage code),512,512,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A d1-ultra H1 estimate (r18 item values),0.031643,0.031643,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A d1-ultra H2 estimate (stage code),-0.163,-0.163,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A d1-ultra H2 p_raw (stage code),0.0089,0.0089,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A d1-ultra H2 n_items (stage code),1000,1000,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A d1-ultra H2 estimate (r18 item values),-0.163,-0.163,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A kev-4b H1 estimate (stage code),0.03919,0.03919,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A kev-4b H1 p_raw (stage code),0.012449,0.012449,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A kev-4b H1 n_items (stage code),512,512,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A kev-4b H1 estimate (r18 item values),0.03919,0.03919,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A kev-4b H2 estimate (stage code),-0.039,-0.039,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A kev-4b H2 p_raw (stage code),0.319784,0.319784,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A kev-4b H2 n_items (stage code),1000,1000,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A kev-4b H2 estimate (r18 item values),-0.039,-0.039,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A luna-logprob H1 estimate (stage code),-0.048105,-0.048105,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A luna-logprob H1 p_raw (stage code),0.980801,0.980801,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A luna-logprob H1 n_items (stage code),343,343,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A luna-logprob H1 estimate (r18 item values),-0.048105,-0.048105,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A luna-logprob H2 estimate (stage code),-0.128,-0.128,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A luna-logprob H2 p_raw (stage code),0.159392,0.159392,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A luna-logprob H2 n_items (stage code),1000,1000,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 A luna-logprob H2 estimate (r18 item values),-0.128,-0.128,True
+"EXPLORATORY (post hoc, round 18)",reproduction check,Run 8 items dropped (sent by another stage after the freeze),"{""clinc_v"": 0, ""ledgar"": 0, ""metatool"": 0}","{""clinc_v"": 0, ""ledgar"": 0, ""metatool"": 0}",True
+"EXPLORATORY (post hoc, round 18)",reproduction check,"Run 8 local embedding cache misses (CPU, not an API call)",0,0,True

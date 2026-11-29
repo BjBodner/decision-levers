@@ -1,0 +1,57 @@
+dataset,side,technique,desc,effect_pts,lo_pts,hi_pts,p_two_wcr,n_items,classes,treat_acc,ctrl_acc,model,pct_cached
+metatool,open,E1,One-word vs two-word names,-10.651629,-17.581085,-3.909927,0.0088,399,20,66.917293,77.568922,decider,100.0
+metatool,open,E2,Two-word + description vs two-word,7.894737,1.819358,13.920743,0.0066,399,20,85.463659,77.568922,decider,100.0
+metatool,open,E3,Two-word vs original names,0.626566,-0.975863,2.237293,0.5512,399,20,77.568922,76.942356,decider,100.0
+metatool,open,E4,Ids + description vs names + description,-1.12782,-2.857185,0.634336,0.409,399,20,84.837093,85.964912,decider,100.0
+opsdeck24,closed,E1,One-word (function word) vs two-word names,0.75,-4.72286,6.262715,0.7908,600,24,82.0,81.25,decider,100.0
+opsdeck24,closed,E2,Two-word + description vs two-word,16.75,8.425804,24.980702,0.0002,600,24,98.0,81.25,decider,100.0
+opsdeck24,closed,E5,One-word (brand word) vs two-word names,-76.666667,-84.171316,-69.690503,0.0002,600,24,4.583333,81.25,decider,100.0
+opsdeck24,closed,E4,Ids + description vs names + description,-0.25,-0.808486,0.303274,0.7124,600,24,97.75,98.0,decider,100.0
+metatool,open,E1,One-word vs two-word names,-9.273183,-17.553384,-0.960674,0.0526,399,20,65.037594,74.310777,decider-flash,100.0
+metatool,open,E2,Two-word + description vs two-word,9.774436,1.87705,17.631867,0.0312,399,20,84.085213,74.310777,decider-flash,100.0
+metatool,open,E3,Two-word vs original names,-2.506266,-4.904912,-0.106926,0.076,399,20,74.310777,76.817043,decider-flash,100.0
+metatool,open,E4,Ids + description vs names + description,-1.629073,-6.603624,3.312125,0.5874,399,20,81.954887,83.58396,decider-flash,100.0
+opsdeck24,closed,E1,One-word (function word) vs two-word names,3.083333,-4.226955,10.212894,0.446,600,24,61.75,58.666667,decider-flash,100.0
+opsdeck24,closed,E2,Two-word + description vs two-word,36.583333,23.543428,49.68372,0.0002,600,24,95.25,58.666667,decider-flash,100.0
+opsdeck24,closed,E5,One-word (brand word) vs two-word names,-53.416667,-66.930334,-40.038719,0.0002,600,24,5.25,58.666667,decider-flash,100.0
+opsdeck24,closed,E4,Ids + description vs names + description,-0.833333,-3.028658,1.343235,0.5876,600,24,94.416667,95.25,decider-flash,100.0
+metatool,open,E1,One-word vs two-word names,-11.278195,-19.694747,-2.882824,0.0152,399,20,61.528822,72.807018,luna-decisions,99.396104
+metatool,open,E2,Two-word + description vs two-word,7.769424,0.580835,14.784741,0.0994,399,20,80.576441,72.807018,luna-decisions,99.396104
+metatool,open,E3,Two-word vs original names,0.250627,-1.735993,2.216138,0.8394,399,20,72.807018,72.556391,luna-decisions,99.396104
+metatool,open,E4,Ids + description vs names + description,-1.507538,-5.320976,2.319423,0.5306,398,20,78.894472,80.40201,luna-decisions,99.396104
+opsdeck24,closed,E1,One-word (function word) vs two-word names,3.071672,-2.615697,8.770092,0.367,586,24,76.962457,73.890785,luna-decisions,90.677801
+opsdeck24,closed,E2,Two-word + description vs two-word,20.826162,7.538895,34.054989,0.0002,581,24,95.008606,74.182444,luna-decisions,90.677801
+opsdeck24,closed,E5,One-word (brand word) vs two-word names,-63.934426,-81.978857,-44.881027,0.0002,61,18,4.918033,68.852459,luna-decisions,90.677801
+opsdeck24,closed,E4,Ids + description vs names + description,0.169492,-0.644317,0.958865,0.7632,590,24,95.254237,95.084746,luna-decisions,90.677801
+metatool,open,E1,One-word vs two-word names,-11.152882,-19.947575,-2.44441,0.0274,399,20,66.290727,77.443609,ms-decision-1,100.0
+metatool,open,E2,Two-word + description vs two-word,7.142857,-0.821204,14.92745,0.1724,399,20,84.586466,77.443609,ms-decision-1,100.0
+metatool,open,E3,Two-word vs original names,-2.380952,-5.526399,0.778077,0.2784,399,20,77.443609,79.824561,ms-decision-1,100.0
+metatool,open,E4,Ids + description vs names + description,-0.37594,-1.666094,0.91293,0.7344,399,20,84.461153,84.837093,ms-decision-1,100.0
+opsdeck24,closed,E1,One-word (function word) vs two-word names,7.25,1.16733,13.433354,0.051,600,24,78.333333,71.083333,ms-decision-1,100.0
+opsdeck24,closed,E2,Two-word + description vs two-word,24.5,13.041876,35.922142,0.0004,600,24,95.583333,71.083333,ms-decision-1,100.0
+opsdeck24,closed,E5,One-word (brand word) vs two-word names,-69.166667,-82.137435,-56.833137,0.0002,600,24,1.916667,71.083333,ms-decision-1,100.0
+opsdeck24,closed,E4,Ids + description vs names + description,0.416667,-0.524422,1.371147,0.429,600,24,96.0,95.583333,ms-decision-1,100.0
+metatool,open,E1,One-word vs two-word names,-7.894737,-15.907973,-0.033073,0.0926,399,20,70.426065,78.320802,d1-ultra,100.0
+metatool,open,E2,Two-word + description vs two-word,5.764411,-1.555096,13.023206,0.176,399,20,84.085213,78.320802,d1-ultra,100.0
+metatool,open,E3,Two-word vs original names,0.501253,-1.445772,2.432859,0.6702,399,20,78.320802,77.819549,d1-ultra,100.0
+metatool,open,E4,Ids + description vs names + description,0.626566,-0.392116,1.667602,0.3206,399,20,84.33584,83.709273,d1-ultra,100.0
+opsdeck24,closed,E1,One-word (function word) vs two-word names,2.0,-2.31186,6.271918,0.4278,600,24,81.0,79.0,d1-ultra,100.0
+opsdeck24,closed,E2,Two-word + description vs two-word,18.833333,8.460711,29.066072,0.0006,600,24,97.833333,79.0,d1-ultra,100.0
+opsdeck24,closed,E5,One-word (brand word) vs two-word names,-74.916667,-85.791339,-63.829331,0.0002,600,24,4.083333,79.0,d1-ultra,100.0
+opsdeck24,closed,E4,Ids + description vs names + description,0.0,-0.628174,0.625383,1.0,600,24,97.833333,97.833333,d1-ultra,100.0
+metatool,open,E1,One-word vs two-word names,-12.406015,-21.499479,-3.337871,0.0204,399,20,51.754386,64.160401,kev-4b,100.0
+metatool,open,E2,Two-word + description vs two-word,14.661654,1.888663,27.271901,0.0674,399,20,78.822055,64.160401,kev-4b,100.0
+metatool,open,E3,Two-word vs original names,-1.879699,-5.189537,1.412129,0.5636,399,20,64.160401,66.0401,kev-4b,100.0
+metatool,open,E4,Ids + description vs names + description,-1.879699,-6.882904,3.214036,0.6632,399,20,75.56391,77.443609,kev-4b,100.0
+opsdeck24,closed,E1,One-word (function word) vs two-word names,8.25,2.906264,13.926458,0.0134,600,24,52.583333,44.333333,kev-4b,100.0
+opsdeck24,closed,E2,Two-word + description vs two-word,39.833333,29.386999,50.357776,0.0002,600,24,84.166667,44.333333,kev-4b,100.0
+opsdeck24,closed,E5,One-word (brand word) vs two-word names,-40.583333,-51.655981,-29.397866,0.0002,600,24,3.75,44.333333,kev-4b,100.0
+opsdeck24,closed,E4,Ids + description vs names + description,-0.166667,-2.283429,2.016692,0.9096,600,24,84.0,84.166667,kev-4b,100.0
+metatool,open,E1,One-word vs two-word names,-11.528822,-19.392397,-3.810895,0.0144,399,20,62.406015,73.934837,jev-1.14-or,100.0
+metatool,open,E2,Two-word + description vs two-word,10.776942,3.605216,17.836287,0.0076,399,20,84.711779,73.934837,jev-1.14-or,100.0
+metatool,open,E3,Two-word vs original names,-2.380952,-5.602003,0.848261,0.2956,399,20,73.934837,76.315789,jev-1.14-or,100.0
+metatool,open,E4,Ids + description vs names + description,-0.626566,-2.211515,0.932736,0.5212,399,20,83.333333,83.9599,jev-1.14-or,100.0
+opsdeck24,closed,E1,One-word (function word) vs two-word names,-0.916667,-4.345161,2.44185,0.6186,600,24,70.916667,71.833333,jev-1.14-or,100.0
+opsdeck24,closed,E2,Two-word + description vs two-word,24.25,14.487653,33.868923,0.0002,600,24,96.083333,71.833333,jev-1.14-or,100.0
+opsdeck24,closed,E5,One-word (brand word) vs two-word names,-65.75,-75.416416,-56.130801,0.0002,600,24,6.083333,71.833333,jev-1.14-or,100.0
+opsdeck24,closed,E4,Ids + description vs names + description,0.333333,-0.461655,1.106238,0.4324,600,24,96.416667,96.083333,jev-1.14-or,100.0

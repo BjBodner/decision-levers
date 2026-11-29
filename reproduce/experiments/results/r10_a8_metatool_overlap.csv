@@ -1,0 +1,14 @@
+analysis,dataset,measure,stratum,n,acc_bare_names_pts,acc_names_plus_defs_pts,defs_gain_pts,ci90_lo_pts,ci90_hi_pts,mean_overlap,lexical_def_match_acc
+"EXPLORATORY (post hoc, round 10)",metatool (T7a items),all,all T7a items,1000,79.15,84.9,5.75,4.35,7.15,0.103,0.198
+"EXPLORATORY (post hoc, round 10)",metatool (T7a items),share of query content tokens in the gold definition,low tercile (range 0.00 to 0.00),378,71.16,76.32,5.16,2.91,7.54,0.0,
+"EXPLORATORY (post hoc, round 10)",metatool (T7a items),share of query content tokens in the gold definition,middle tercile (range 0.02 to 0.12),289,81.66,87.72,6.06,3.46,8.65,0.085,
+"EXPLORATORY (post hoc, round 10)",metatool (T7a items),share of query content tokens in the gold definition,high tercile (range 0.13 to 1.00),333,86.04,92.19,6.16,3.9,8.56,0.235,
+"EXPLORATORY (post hoc, round 10)",metatool (T7a items),share of query content tokens in the gold definition,high minus low tercile (gain),711,,,1.0,-2.31,4.34,,
+"EXPLORATORY (post hoc, round 10)",metatool (T7a items),gold-definition overlap minus best other definition (specificity),low tercile (range -0.50 to -0.06),336,70.68,75.6,4.91,2.38,7.59,-0.152,
+"EXPLORATORY (post hoc, round 10)",metatool (T7a items),gold-definition overlap minus best other definition (specificity),middle tercile (range -0.06 to 0.00),466,80.04,86.7,6.65,4.61,8.69,-0.006,
+"EXPLORATORY (post hoc, round 10)",metatool (T7a items),gold-definition overlap minus best other definition (specificity),high tercile (range 0.03 to 1.00),198,91.41,96.46,5.05,2.53,7.83,0.169,
+"EXPLORATORY (post hoc, round 10)",metatool (T7a items),gold-definition overlap minus best other definition (specificity),high minus low tercile (gain),534,,,0.14,-3.54,3.93,,
+"EXPLORATORY (post hoc, round 10)",metatool (T7a items),lexical match: gold definition has the unique highest overlap,yes,198,91.41,96.46,5.05,2.53,7.83,,
+"EXPLORATORY (post hoc, round 10)",metatool (T7a items),lexical match: gold definition has the unique highest overlap,no,802,76.12,82.04,5.92,4.3,7.54,,
+"EXPLORATORY (post hoc, round 10)",metatool (T7a items),query shares a token with the gold tool NAME,yes,288,90.28,92.36,2.08,0.17,3.99,,
+"EXPLORATORY (post hoc, round 10)",metatool (T7a items),query shares a token with the gold tool NAME,no,712,74.65,81.88,7.23,5.48,9.06,,

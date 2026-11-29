@@ -1,0 +1,137 @@
+analysis,table,quantity,this_script,frozen,match
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T1a b77full_gk20_tfidf_P100 estimate,0.1125,0.1125,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T1b clinc_gk20_tfidf_P80 estimate,0.058571,0.058571,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T1c tweetfin_gk20_tfidf_P100 estimate,0.087407,0.087407,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T2 b77full_gk20_dense_P100 vs vote estimate,0.011933,0.011933,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T2 clinc_gk20_dense_P80 vs vote estimate,0.048841,0.048841,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T3a tweetfin_gk20_dense_P100 vs vote estimate,0.169615,0.169615,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T3b cfpb_gk20_dense_P100 vs vote estimate,0.091875,0.091875,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T3c toxicchat_gk20_dense_P100 vs vote estimate,0.057885,0.057885,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T4a b77full_top3 estimate,-0.335,-0.335,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T4b tweetfin_top3 estimate,-0.134167,-0.134167,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T5a tweetfin_prior_true_vs_shuffled estimate,0.067778,0.067778,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T5b cfpb_prior_true_vs_shuffled estimate,0.0625,0.0625,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T6 tweetfin_persona estimate,-0.001333,-0.001333,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T6 tweetfin_caps estimate,0.0,0.0,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T6 tweetfin_polite estimate,-0.008,-0.008,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T6 cfpb_persona estimate,-0.001333,-0.001333,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T6 cfpb_caps estimate,-0.001,-0.001,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T6 cfpb_polite estimate,-0.003667,-0.003667,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T7a metatool_defs estimate,0.0575,0.0575,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T7b metatool_c_defs vs metatool_defs estimate,-0.0055,-0.0055,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T8 tweetfin_fan_k8 estimate,-0.0075,-0.0075,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 1 T8 tweetfin_fan_k8_last estimate,-0.0025,-0.0025,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 2 G1c cascade:toxicchat estimate,-0.002228,-0.002228,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 2 G2 ctl:G2_tweetfin_shares+ctl:G2_cfpb_shares estimate,0.018975,0.018975,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 2 G3 g3:tweetfin estimate,0.011727,0.011727,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 2 G4a vs_lr5:tweetfin estimate,0.17265,0.17265,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 2 G4a vs_bare5:tweetfin estimate,0.036325,0.036325,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 2 G4b vs_lr5:cfpb estimate,0.161451,0.161451,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 2 G4b vs_bare5:cfpb estimate,0.020982,0.020982,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 2 G5 ens:tweetfin+ens:cfpb estimate,0.014201,0.014201,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 3 H2 estimate,-0.123041,-0.123041,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 4 X1a estimate,-0.006365,-0.006365,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 4 X1b estimate,-0.007307,-0.007307,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 4 X3a estimate,0.13127,0.13127,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 4 X3b estimate,-0.131962,-0.131962,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 4 X3c estimate,0.101196,0.101196,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 jev-1.14 R1 estimate (component with the larger p),"[-0.003333333333333333, -0.0033333333333333335]",-0.003333,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 jev-1.14 R1 n items,1200,1200,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 jev-1.14 R2a estimate,0.084444,0.084444,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 jev-1.14 R2a n items,1800,1800,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 jev-1.14 R2b estimate,-0.673333,-0.673333,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 jev-1.14 R2b n items,300,300,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 jev-1.14 R2c estimate,0.815,0.815,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 jev-1.14 R2c n items,200,200,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 d1-ultra R1 estimate (component with the larger p),"[0.0024999999999999996, 0.002999999999999999]",0.0025,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 d1-ultra R1 n items,1200,1200,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 d1-ultra R2a estimate,0.026389,0.026389,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 d1-ultra R2a n items,1800,1800,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 d1-ultra R2b estimate,-0.406416,-0.406416,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 d1-ultra R2b n items,498,498,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 d1-ultra R2c estimate,0.81,0.81,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 d1-ultra R2c n items,400,400,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 decider R1 estimate (component with the larger p),"[-0.003, -0.004166666666666667]",-0.003,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 decider R1 n items,1200,1200,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 decider R2a estimate,0.036389,0.036389,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 decider R2a n items,1800,1800,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 decider R2b estimate,-0.212535,-0.212535,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 decider R2b n items,498,498,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 decider R2c estimate,0.82,0.82,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 decider R2c n items,400,400,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 decider-flash R1 estimate (component with the larger p),"[-0.0004999999999999996, -0.0008333333333333335]",-0.0005,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 decider-flash R1 n items,1200,1200,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 decider-flash R2a estimate,0.045833,0.045833,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 decider-flash R2a n items,1800,1800,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 decider-flash R2b estimate,-0.257503,-0.257503,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 decider-flash R2b n items,498,498,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 decider-flash R2c estimate,0.80875,0.80875,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 decider-flash R2c n items,400,400,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 kev-4b R1 estimate (component with the larger p),"[0.005333333333333334, 0.004666666666666668]",0.005333,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 kev-4b R1 n items,1200,1200,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 kev-4b R2a estimate,0.099167,0.099167,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 kev-4b R2a n items,1800,1800,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 kev-4b R2b estimate,-0.249283,-0.249283,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 kev-4b R2b n items,498,498,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 kev-4b R2c estimate,0.7125,0.7125,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 kev-4b R2c n items,400,400,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 luna-decisions R1 estimate (component with the larger p),"[-0.012637034827354763, -0.013854981919426853]",-0.013855,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 luna-decisions R1 n items,1189,1189,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 luna-decisions R2a estimate,0.105124,0.105124,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 luna-decisions R2a n items,1786,1786,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 luna-decisions R2b estimate,-0.256342,-0.256342,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 luna-decisions R2b n items,496,496,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 luna-decisions R2c estimate,0.750049,0.750049,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 luna-decisions R2c n items,290,290,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 ms-decision-1 R1 estimate (component with the larger p),"[-0.0008333333333333334, -0.00033333333333333327]",-0.000833,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 ms-decision-1 R1 n items,1200,1200,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 ms-decision-1 R2a estimate,0.025278,0.025278,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 ms-decision-1 R2a n items,1800,1800,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 ms-decision-1 R2b estimate,-0.276983,-0.276983,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 ms-decision-1 R2b n items,498,498,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 ms-decision-1 R2c estimate,0.8175,0.8175,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 5 ms-decision-1 R2c n items,400,400,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 6 P1 estimate,0.070323,0.070323,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 6 P2 estimate,-0.067742,-0.067742,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,Run 6 P3 estimate,0.06422,0.06422,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, T1a (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, T1b (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, T1c (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, T2 (r14_holm29.csv)",0.9949,0.9949,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, T3a (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, T3b (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, T3c (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, T4a (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, T4b (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, T5a (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, T5b (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, T6 (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, T7a (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, T7b (r14_holm29.csv)",0.044798,0.044798,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, T8 (r14_holm29.csv)",0.052197,0.052197,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, G1c (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, G2 (r14_holm29.csv)",0.0015,0.0015,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, G3 (r14_holm29.csv)",0.329984,0.329984,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, G4a (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, G4b (r14_holm29.csv)",0.004,0.004,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, G5 (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, H1 (r14_holm29.csv)",0.0036,0.0036,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, H2 (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, H3 (r14_holm29.csv)",0.069997,0.069997,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, X1a (r14_holm29.csv)",0.329984,0.329984,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, X1b (r14_holm29.csv)",0.329984,0.329984,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, X3a (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, X3b (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"Holm over 29, X3c (r14_holm29.csv)",0.00145,0.00145,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"luna R2c as frozen (estimate, n)","[75.0, 290]","[75.0, 290]",True
+"EXPLORATORY (post hoc, round 17)",reproduction check,luna unique missing requests in the primary cells (worker log: 210 over all cells),205,210,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,pool DL mu: all multi-class studies (13) / class-cluster SE,-0.47,-0.47,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,pool DL mu: all multi-class studies (13) / class-cluster SE + pool-draw variance,-0.2,-0.2,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,pool DL mu: all studies incl. ToxicChat (15; ToxicChat at item-level SE) / class-cluster SE,-0.69,-0.69,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,pool DL mu: all studies incl. ToxicChat (15; ToxicChat at item-level SE) / class-cluster SE + pool-draw variance,-0.45,-0.45,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,pool DL mu: fresh-item runs only (Run 3 + Run 4; no selection on Run 1) / class-cluster SE,-0.08,-0.08,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,pool DL mu: fresh-item runs only (Run 3 + Run 4; no selection on Run 1) / class-cluster SE + pool-draw variance,-0.16,-0.16,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"pool DL mu: confirmatory/secondary only (G5, H5/H5i, X1b) / class-cluster SE",-0.03,-0.03,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,"pool DL mu: confirmatory/secondary only (G5, H5/H5i, X1b) / class-cluster SE + pool-draw variance",-0.02,-0.02,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,pool DL mu: Run 4 X1b only / class-cluster SE,-0.77,-0.77,True
+"EXPLORATORY (post hoc, round 17)",reproduction check,pool DL mu: Run 4 X1b only / class-cluster SE + pool-draw variance,-0.75,-0.75,True

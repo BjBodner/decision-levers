@@ -1,0 +1,54 @@
+element,lever_test,model,value_pts,ci90_lo_pts,ci90_hi_pts,status,source_file,source_line,source_columns
+point: Define cryptic option names,R2c,"Jev 1.13 (reference, same items)",81.0,75.81,85.7,reference,experiments/results/run5_primary.csv,5,"ref_jev113_estimate, ref_jev113_ci90"
+point: Define cryptic option names,R2c,Jev 1.14,81.5,74.92,87.63,confirmed,experiments/results/run5_primary.csv,17,"estimate, ci90_lo, ci90_hi, decision"
+point: Define cryptic option names,R2c,Perplexity Decider v1.2,82.0,77.0,87.03,confirmed,experiments/results/run5_primary.csv,9,"estimate, ci90_lo, ci90_hi, decision"
+point: Define cryptic option names,R2c,Perplexity Decider Flash,80.88,74.89,86.19,confirmed,experiments/results/run5_primary.csv,13,"estimate, ci90_lo, ci90_hi, decision"
+point: Define cryptic option names,R2c,OpenAI Decisions (gpt-6-luna),75.0,68.89,81.22,confirmed,experiments/results/run5_primary.csv,25,"estimate, ci90_lo, ci90_hi, decision"
+point: Define cryptic option names,R2c,Microsoft-Decision-1,81.75,76.3,86.76,confirmed,experiments/results/run5_primary.csv,29,"estimate, ci90_lo, ci90_hi, decision"
+point: Define cryptic option names,R2c,Liquid d1-ultra,81.0,75.25,85.95,confirmed,experiments/results/run5_primary.csv,5,"estimate, ci90_lo, ci90_hi, decision"
+point: Define cryptic option names,R2c,Kev-4B,71.25,65.51,76.91,confirmed,experiments/results/run5_primary.csv,21,"estimate, ci90_lo, ci90_hi, decision"
+text range: Define cryptic option names,R2c,kev-4b,71.0,,,confirmed,experiments/results/run5_primary.csv,21,estimate
+text range: Define cryptic option names,R2c,decider,82.0,,,confirmed,experiments/results/run5_primary.csv,9,estimate
+text Jev: Define cryptic option names,R2c,jev-1.13,81.0,,,reference,experiments/results/run5_primary.csv,5,"ref_jev113_estimate, ref_jev113_ci90"
+text Jev: Define cryptic option names,R2c,jev-1.14,82.0,,,confirmed,experiments/results/run5_primary.csv,17,"estimate, ci90_lo, ci90_hi, decision"
+text count: Define cryptic option names,R2c,7 other APIs,6,,,transfers,experiments/results/run5_transfer.csv,5,"confirmed_on (count), verdict"
+footnote: definitions count without OpenAI's incomplete cells,R2c,7 other APIs,5,,,still transfers (sensitivity),experiments/findings.md,"section 28, item 4",text
+point: Add retrieved examples,R2a,"Jev 1.13 (reference, same items)",8.0,5.68,10.23,reference,experiments/results/run5_primary.csv,3,"ref_jev113_estimate, ref_jev113_ci90"
+point: Add retrieved examples,R2a,Jev 1.14,8.44,5.89,11.11,confirmed,experiments/results/run5_primary.csv,15,"estimate, ci90_lo, ci90_hi, decision"
+point: Add retrieved examples,R2a,Perplexity Decider v1.2,3.64,1.76,5.93,confirmed,experiments/results/run5_primary.csv,7,"estimate, ci90_lo, ci90_hi, decision"
+point: Add retrieved examples,R2a,Perplexity Decider Flash,4.58,2.91,6.48,confirmed,experiments/results/run5_primary.csv,11,"estimate, ci90_lo, ci90_hi, decision"
+point: Add retrieved examples,R2a,OpenAI Decisions (gpt-6-luna),10.51,8.01,13.19,confirmed,experiments/results/run5_primary.csv,23,"estimate, ci90_lo, ci90_hi, decision"
+point: Add retrieved examples,R2a,Microsoft-Decision-1,2.53,0.76,4.5,confirmed,experiments/results/run5_primary.csv,27,"estimate, ci90_lo, ci90_hi, decision"
+point: Add retrieved examples,R2a,Liquid d1-ultra,2.64,0.2,5.07,confirmed,experiments/results/run5_primary.csv,3,"estimate, ci90_lo, ci90_hi, decision"
+point: Add retrieved examples,R2a,Kev-4B,9.92,7.31,12.58,confirmed,experiments/results/run5_primary.csv,19,"estimate, ci90_lo, ci90_hi, decision"
+text range: Add retrieved examples,R2a,ms-decision-1,2.5,,,confirmed,experiments/results/run5_primary.csv,27,estimate
+text range: Add retrieved examples,R2a,luna-decisions,10.5,,,confirmed,experiments/results/run5_primary.csv,23,estimate
+text Jev: Add retrieved examples,R2a,jev-1.13,8.0,,,reference,experiments/results/run5_primary.csv,3,"ref_jev113_estimate, ref_jev113_ci90"
+text Jev: Add retrieved examples,R2a,jev-1.14,8.4,,,confirmed,experiments/results/run5_primary.csv,15,"estimate, ci90_lo, ci90_hi, decision"
+text count: Add retrieved examples,R2a,7 other APIs,6,,,transfers,experiments/results/run5_transfer.csv,3,"confirmed_on (count), verdict"
+point: Add persona / politeness,R1,"Jev 1.13 (reference, same items)",-0.37,-1.23,0.43,reference,experiments/results/run5_primary.csv,2,"ref_jev113_estimate, ref_jev113_ci90"
+point: Add persona / politeness,R1,Jev 1.14,-0.33,-1.92,1.42,equivalent,experiments/results/run5_primary.csv,14,"estimate, ci90_lo, ci90_hi, decision"
+point: Add persona / politeness,R1,Perplexity Decider v1.2,-0.3,-0.91,0.22,equivalent,experiments/results/run5_primary.csv,6,"estimate, ci90_lo, ci90_hi, decision"
+point: Add persona / politeness,R1,Perplexity Decider Flash,-0.05,-0.85,0.61,equivalent,experiments/results/run5_primary.csv,10,"estimate, ci90_lo, ci90_hi, decision"
+point: Add persona / politeness,R1,OpenAI Decisions (gpt-6-luna),-1.39,-2.78,-0.14,inconclusive,experiments/results/run5_primary.csv,22,"estimate, ci90_lo, ci90_hi, decision"
+point: Add persona / politeness,R1,Microsoft-Decision-1,-0.08,-0.8,0.51,equivalent,experiments/results/run5_primary.csv,26,"estimate, ci90_lo, ci90_hi, decision"
+point: Add persona / politeness,R1,Liquid d1-ultra,0.25,-0.71,1.13,equivalent,experiments/results/run5_primary.csv,2,"estimate, ci90_lo, ci90_hi, decision"
+point: Add persona / politeness,R1,Kev-4B,0.53,-0.91,2.0,inconclusive,experiments/results/run5_primary.csv,18,"estimate, ci90_lo, ci90_hi, decision"
+text range: Add persona / politeness,R1,luna-decisions,-1.4,,,inconclusive,experiments/results/run5_primary.csv,22,estimate
+text range: Add persona / politeness,R1,kev-4b,0.5,,,inconclusive,experiments/results/run5_primary.csv,18,estimate
+text Jev: Add persona / politeness,R1,jev-1.13,-0.4,,,reference,experiments/results/run5_primary.csv,2,"ref_jev113_estimate, ref_jev113_ci90"
+text Jev: Add persona / politeness,R1,jev-1.14,-0.3,,,equivalent,experiments/results/run5_primary.csv,14,"estimate, ci90_lo, ci90_hi, decision"
+text count: Add persona / politeness,R1,7 other APIs,4,,,partially transfers,experiments/results/run5_transfer.csv,2,"confirmed_on (count), verdict"
+point: Relabel 3 examples wrongly,R2b,"Jev 1.13 (reference, same items)",-60.56,-65.22,-55.98,reference,experiments/results/run5_primary.csv,4,"ref_jev113_estimate, ref_jev113_ci90"
+point: Relabel 3 examples wrongly,R2b,Jev 1.14,-67.33,-72.97,-61.77,confirmed (harm),experiments/results/run5_primary.csv,16,"estimate, ci90_lo, ci90_hi, decision"
+point: Relabel 3 examples wrongly,R2b,Perplexity Decider v1.2,-21.25,-26.1,-16.13,confirmed (harm),experiments/results/run5_primary.csv,8,"estimate, ci90_lo, ci90_hi, decision"
+point: Relabel 3 examples wrongly,R2b,Perplexity Decider Flash,-25.75,-31.01,-20.64,confirmed (harm),experiments/results/run5_primary.csv,12,"estimate, ci90_lo, ci90_hi, decision"
+point: Relabel 3 examples wrongly,R2b,OpenAI Decisions (gpt-6-luna),-25.63,-30.44,-20.7,confirmed (harm),experiments/results/run5_primary.csv,24,"estimate, ci90_lo, ci90_hi, decision"
+point: Relabel 3 examples wrongly,R2b,Microsoft-Decision-1,-27.7,-32.67,-22.77,confirmed (harm),experiments/results/run5_primary.csv,28,"estimate, ci90_lo, ci90_hi, decision"
+point: Relabel 3 examples wrongly,R2b,Liquid d1-ultra,-40.64,-46.62,-33.46,confirmed (harm),experiments/results/run5_primary.csv,4,"estimate, ci90_lo, ci90_hi, decision"
+point: Relabel 3 examples wrongly,R2b,Kev-4B,-24.93,-28.93,-21.07,confirmed (harm),experiments/results/run5_primary.csv,20,"estimate, ci90_lo, ci90_hi, decision"
+text range: Relabel 3 examples wrongly,R2b,d1-ultra,-41.0,,,confirmed (harm),experiments/results/run5_primary.csv,4,estimate
+text range: Relabel 3 examples wrongly,R2b,decider,-21.0,,,confirmed (harm),experiments/results/run5_primary.csv,8,estimate
+text Jev: Relabel 3 examples wrongly,R2b,jev-1.13,-61.0,,,reference,experiments/results/run5_primary.csv,4,"ref_jev113_estimate, ref_jev113_ci90"
+text Jev: Relabel 3 examples wrongly,R2b,jev-1.14,-67.0,,,confirmed (harm),experiments/results/run5_primary.csv,16,"estimate, ci90_lo, ci90_hi, decision"
+text count: Relabel 3 examples wrongly,R2b,7 other APIs,6,,,transfers,experiments/results/run5_transfer.csv,4,"confirmed_on (count), verdict"

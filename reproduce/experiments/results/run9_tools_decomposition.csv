@@ -1,0 +1,9 @@
+technique,desc,opsdeck_pts,metatool_pts,raw_opsdeck_minus_metatool,headroom_opsdeck,headroom_metatool,explained_by_headroom,remaining,remaining_lo,remaining_hi,share_remaining
+D1,Retrieved kNN-20 examples vs bare,27.0,13.408521,13.591479,30.6,23.934837,4.895058,8.696421,-3.346844,20.739685,0.639844
+D2,Cryptic ids vs readable names,-66.6,-68.295739,1.695739,30.6,23.934837,7.004879,-5.30914,-22.319839,11.701559,-3.13087
+D3,Three wrong labels vs three correct (display),-96.606575,-68.658892,-27.947683,30.6,23.934837,-14.401899,-13.545783,-23.805629,-3.285938,0.484684
+D4,"One rival vs distinct rivals (k = 2, 3)",-7.794274,-12.390671,4.596397,30.6,23.934837,0.724993,3.871404,-0.893284,8.636091,0.842269
+D5,30% confusable pool noise vs clean pool,-17.1,-8.897243,-8.202757,30.6,23.934837,-2.855765,-5.346992,-8.725772,-1.968213,0.651853
+N1,Descriptions on readable names vs names,25.0,8.39599,16.60401,30.6,23.934837,3.655574,12.948436,1.968219,23.928653,0.779838
+N2,True class shares stated vs none,2.5,5.012531,-2.512531,30.6,23.934837,1.310057,-3.822588,-8.937211,1.292035,1.521409
+N3,Persona and politeness wrappers vs bare,-4.15,1.077694,-5.227694,30.6,23.934837,-0.226638,-5.001056,-7.369008,-2.633104,0.956647

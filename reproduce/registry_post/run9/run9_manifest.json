@@ -1,0 +1,422 @@
+{
+ "stage": "RUN9",
+ "model": "jev-1.13",
+ "techniques": {
+  "D1": [
+   "Retrieved kNN-20 examples vs bare",
+   [
+    "knn100"
+   ],
+   [
+    "bare"
+   ]
+  ],
+  "D2": [
+   "Cryptic ids vs readable names",
+   [
+    "ids"
+   ],
+   [
+    "bare"
+   ]
+  ],
+  "D3": [
+   "Three wrong labels vs three correct (display)",
+   [
+    "x3_dist3"
+   ],
+   [
+    "x3_clean"
+   ]
+  ],
+  "D4": [
+   "One rival vs distinct rivals (k = 2, 3)",
+   [
+    "x3_same2",
+    "x3_same3"
+   ],
+   [
+    "x3_dist2",
+    "x3_dist3"
+   ]
+  ],
+  "D5": [
+   "30% confusable pool noise vs clean pool",
+   [
+    "nc30"
+   ],
+   [
+    "knn100"
+   ]
+  ],
+  "N1": [
+   "Descriptions on readable names vs names",
+   [
+    "names_defs"
+   ],
+   [
+    "bare"
+   ]
+  ],
+  "N2": [
+   "True class shares stated vs none",
+   [
+    "shares_true"
+   ],
+   [
+    "bare"
+   ]
+  ],
+  "N3": [
+   "Persona and politeness wrappers vs bare",
+   [
+    "persona_s0",
+    "persona_s1",
+    "persona_s2",
+    "persona_s3",
+    "persona_s4",
+    "polite_s0",
+    "polite_s1",
+    "polite_s2",
+    "polite_s3",
+    "polite_s4"
+   ],
+   [
+    "bare"
+   ]
+  ]
+ },
+ "exp2": {
+  "metatool": {
+   "E1": [
+    "One-word vs two-word names",
+    [
+     "w1"
+    ],
+    [
+     "w2"
+    ]
+   ],
+   "E2": [
+    "Two-word + description vs two-word",
+    [
+     "w2_defs"
+    ],
+    [
+     "w2"
+    ]
+   ],
+   "E3": [
+    "Two-word vs original names",
+    [
+     "w2"
+    ],
+    [
+     "bare"
+    ]
+   ],
+   "E4": [
+    "Ids + description vs names + description",
+    [
+     "ids_defs"
+    ],
+    [
+     "names_defs"
+    ]
+   ]
+  },
+  "opsdeck24": {
+   "E1": [
+    "One-word (function word) vs two-word names",
+    [
+     "w1_func"
+    ],
+    [
+     "bare"
+    ]
+   ],
+   "E2": [
+    "Two-word + description vs two-word",
+    [
+     "names_defs"
+    ],
+    [
+     "bare"
+    ]
+   ],
+   "E5": [
+    "One-word (brand word) vs two-word names",
+    [
+     "w1_brand"
+    ],
+    [
+     "bare"
+    ]
+   ],
+   "E4": [
+    "Ids + description vs names + description",
+    [
+     "ids_defs"
+    ],
+    [
+     "names_defs"
+    ]
+   ]
+  }
+ },
+ "code": {
+  "src/jev_prompt_lab/stages/run9.py": "f18ed80245371afe511cfb7434e5e81833cdbf34162048cbb73d8215cd1b00c6",
+  "src/jev_prompt_lab/stages/run9_generate.py": "68809c1138ad8db77f62da1a50bd691bea5c807512856fc3366b45c95380879c",
+  "src/jev_prompt_lab/stages/run9_specs.py": "ec0222b3d1892c0b114be7360cfe4d53923472418696d93b70510ada94062821",
+  "src/jev_prompt_lab/stages/run8.py": "7e6e011bf9ade52ea9311c1c9780dbaabf85ce5e8af48ae7cd718a79849577da"
+ },
+ "closed_items_sha256": "ba0286b65c27cc8121d7d238fbac813452826ab2b1564a90fc60bd6a13b59310",
+ "blind_defs_sha256": "66339211bce2f2612de7e4d9f3ae49d05d053e4cc36a9b3efedb3de5bfcd9646",
+ "datasets": {
+  "clinc_v": {
+   "items": 1500,
+   "item_ids_sha256": "0bfc6b3a31e9420591235dfb56adde97b81b9a1534b3d37ee0ab7751f78b9cb4",
+   "texts_sha256": "77e77b070329b3c70a5266aca0b049c73a2663ba71b03b12e72a8883bbb98f58",
+   "requests": 35500,
+   "unique_requests": 35490,
+   "requests_sha256": "a2ff402bdc0ed064c1937b3ac27a554385279b78e223fe0be6a10df7368a841b",
+   "options": 150,
+   "has_defs": true,
+   "has_prior": true
+  },
+  "ledgar": {
+   "items": 555,
+   "item_ids_sha256": "a6fddc98c1e8ad3aa596ad09098bed796d9b0b2ca7de49df503ca20cac593711",
+   "texts_sha256": "a12a0149198d4fab1aed1b96491056781bf624065007dab3fce9e36b758a3ee1",
+   "requests": 15860,
+   "unique_requests": 15854,
+   "requests_sha256": "d66ac8a4c6d206eb7a7380ff4ac4815fa935edb785421320a2513c4fbdb5ed60",
+   "options": 25,
+   "has_defs": true,
+   "has_prior": true
+  },
+  "metatool": {
+   "items": 399,
+   "item_ids_sha256": "22efffc74f2921e45cd1e137cf4fcf9116d3680dfaef7b8530e311be915ddaf1",
+   "texts_sha256": "e13d936099b792d0acd53ea2c1ed56e3312f4772102de4022de2ff2248de3e1f",
+   "requests": 15400,
+   "unique_requests": 15400,
+   "requests_sha256": "c371af16785e458943c763a6e917dde227a0afb772d573d8b1e0e7c3900348dd",
+   "options": 20,
+   "has_defs": true,
+   "has_prior": true
+  },
+  "kitchen80": {
+   "items": 1000,
+   "item_ids_sha256": "a0a5642ee496a570ecc3be2abe7f7604db7ff8a948f8f159291142cfaf1b78a6",
+   "texts_sha256": "418117ec6464fcc9ef92f3a9595b6e16421d4d5593d8474356478a49f30e5ce0",
+   "requests": 25480,
+   "unique_requests": 25476,
+   "requests_sha256": "ecef2bba18436de21e254b8df21818c05810e0125c74e30d6c1c195574e9111e",
+   "options": 80,
+   "has_defs": true,
+   "has_prior": true
+  },
+  "opsdeck24": {
+   "items": 1000,
+   "item_ids_sha256": "f4b60e1c7dc4bbc87242bb2aaa95ed1c99c3a6e4f8e0480feeda3545322fca4f",
+   "texts_sha256": "0e363b0cd81a8fd8b2e76080c4e50c0993e542bc11835c9621d1adef97df47da",
+   "requests": 31430,
+   "unique_requests": 31428,
+   "requests_sha256": "ea091ec82507ecd181599a71e21706bef983426c966cba702924fed02581242f",
+   "options": 24,
+   "has_defs": true,
+   "has_prior": true
+  },
+  "scotlease25": {
+   "items": 1000,
+   "item_ids_sha256": "6a9df6badd046895258fcf2b927cee9b234dd4a680b7bf05cb6bd8978eb32258",
+   "texts_sha256": "39f7df002cf4e317188dfb8caf84371f55524e306a7d91c9e52abdb301a03cb0",
+   "requests": 25930,
+   "unique_requests": 25926,
+   "requests_sha256": "9a937c0351028434ed01bf87a10bfb2348e7e42b94e5324239d38330315962ce",
+   "options": 25,
+   "has_defs": true,
+   "has_prior": true
+  },
+  "beamdesk14": {
+   "items": 1000,
+   "item_ids_sha256": "34506172cfa0457857bf03a05991ce32d47e6a07bfc40c344d1b3b8b17c8321a",
+   "texts_sha256": "68ea9529e7a302317c6d1982a10be49dd23f3ee4f2ed6a0bd2e05a2eb4eb0cee",
+   "requests": 25960,
+   "unique_requests": 25960,
+   "requests_sha256": "8e45f0fc4446f48d7590ba2682d784a359258533e1c7e3cb4f82ee8a3fb6620a",
+   "options": 14,
+   "has_defs": true,
+   "has_prior": true
+  }
+ },
+ "dry": {
+  "rows": [
+   {
+    "dataset": "clinc_v",
+    "requests": 35500,
+    "new": 9000,
+    "est_usd": 0.4578,
+    "new_by_cond": {
+     "ids": 3000,
+     "names_defs": 3000,
+     "shares_true": 3000
+    }
+   },
+   {
+    "dataset": "ledgar",
+    "requests": 15860,
+    "new": 4000,
+    "est_usd": 0.078,
+    "new_by_cond": {
+     "persona_s0": 400,
+     "persona_s1": 400,
+     "persona_s2": 400,
+     "persona_s3": 400,
+     "persona_s4": 400,
+     "polite_s0": 400,
+     "polite_s1": 400,
+     "polite_s2": 400,
+     "polite_s3": 400,
+     "polite_s4": 400
+    }
+   },
+   {
+    "dataset": "metatool",
+    "requests": 15400,
+    "new": 3192,
+    "est_usd": 0.0678,
+    "new_by_cond": {
+     "shares_true": 798,
+     "w1": 798,
+     "w2": 798,
+     "w2_defs": 798
+    }
+   },
+   {
+    "dataset": "kitchen80",
+    "requests": 25480,
+    "new": 25476,
+    "est_usd": 0.7673,
+    "new_by_cond": {
+     "bare": 2000,
+     "knn100": 2000,
+     "ids": 2000,
+     "nc30": 1996,
+     "names_defs": 2000,
+     "shares_true": 2000,
+     "x3_clean": 1896,
+     "x3_dist2": 1896,
+     "x3_dist3": 1896,
+     "x3_same2": 1896,
+     "x3_same3": 1896,
+     "persona_s0": 400,
+     "persona_s1": 400,
+     "persona_s2": 400,
+     "persona_s3": 400,
+     "persona_s4": 400,
+     "polite_s0": 400,
+     "polite_s1": 400,
+     "polite_s2": 400,
+     "polite_s3": 400,
+     "polite_s4": 400
+    }
+   },
+   {
+    "dataset": "opsdeck24",
+    "requests": 31430,
+    "new": 31428,
+    "est_usd": 0.7509,
+    "new_by_cond": {
+     "bare": 2000,
+     "knn100": 2000,
+     "ids": 2000,
+     "nc30": 1998,
+     "names_defs": 2000,
+     "shares_true": 2000,
+     "x3_clean": 1886,
+     "x3_dist2": 1886,
+     "x3_dist3": 1886,
+     "x3_same2": 1886,
+     "x3_same3": 1886,
+     "persona_s0": 400,
+     "persona_s1": 400,
+     "persona_s2": 400,
+     "persona_s3": 400,
+     "persona_s4": 400,
+     "polite_s0": 400,
+     "polite_s1": 400,
+     "polite_s2": 400,
+     "polite_s3": 400,
+     "polite_s4": 400,
+     "w1_func": 2000,
+     "w1_brand": 2000,
+     "ids_defs": 2000
+    }
+   },
+   {
+    "dataset": "scotlease25",
+    "requests": 25930,
+    "new": 25926,
+    "est_usd": 0.7552,
+    "new_by_cond": {
+     "bare": 2000,
+     "knn100": 2000,
+     "ids": 2000,
+     "nc30": 1998,
+     "names_defs": 2000,
+     "shares_true": 2000,
+     "x3_clean": 1984,
+     "x3_dist2": 1986,
+     "x3_dist3": 1986,
+     "x3_same2": 1986,
+     "x3_same3": 1986,
+     "persona_s0": 400,
+     "persona_s1": 400,
+     "persona_s2": 400,
+     "persona_s3": 400,
+     "persona_s4": 400,
+     "polite_s0": 400,
+     "polite_s1": 400,
+     "polite_s2": 400,
+     "polite_s3": 400,
+     "polite_s4": 400
+    }
+   },
+   {
+    "dataset": "beamdesk14",
+    "requests": 25960,
+    "new": 25960,
+    "est_usd": 0.9819,
+    "new_by_cond": {
+     "bare": 2000,
+     "knn100": 2000,
+     "ids": 2000,
+     "nc30": 2000,
+     "names_defs": 2000,
+     "shares_true": 2000,
+     "x3_clean": 1992,
+     "x3_dist2": 1992,
+     "x3_dist3": 1992,
+     "x3_same2": 1992,
+     "x3_same3": 1992,
+     "persona_s0": 400,
+     "persona_s1": 400,
+     "persona_s2": 400,
+     "persona_s3": 400,
+     "persona_s4": 400,
+     "polite_s0": 400,
+     "polite_s1": 400,
+     "polite_s2": 400,
+     "polite_s3": 400,
+     "polite_s4": 400
+    }
+   }
+  ],
+  "total_new": 124982,
+  "est_usd": 3.8589901980000265,
+  "ledger_usd": 69.880399874
+ },
+ "frozen_at": "2026-11-11T06:11:15Z"
+}

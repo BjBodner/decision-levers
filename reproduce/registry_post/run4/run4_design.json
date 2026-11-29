@@ -1,0 +1,14 @@
+{
+ "_meta": {
+  "purpose": "Run 4 design constants that are not code. Frozen by scripts/freeze_manifest_run4.py.",
+  "tempered_rule": "One frozen exponent set for the tempered product at 100 labels per class: score(c) = alpha * log(p_bare(c) + 0.001) + beta * log(vote(c) + 0.001) + gamma * log(LR100(c) + 0.001), argmax per paraphrase. Each exponent is the MEDIAN, taken separately per exponent, of the 60 cross-fitted fits of round 13 A2 (12 dataset rows x 5 cluster folds; each fit by gold log-loss on 4 of 5 folds, experiments/analysis_r13.cmd_a2). The fold fits were recomputed with the same data, folds and fitter, without writing anything; every row's full-data exponents and fold ranges match experiments/results/r13_a2_tempered_combination.csv. Values rounded to 4 decimals. It enters ONLY as the pre-specified secondary estimate X1b_tempered (tempered product - kNN-20 prompt at 100 per class, X1 items). The confirmatory X1a / X1b products are unchanged. No exponent set at 5 per class ('p5': null), so no tempered estimate at 5 per class.",
+  "cross_check": "Median of the 12 full-data exponent sets (not used): 0.3419 / 0.1424 / 0.6285.",
+  "superICL": "The SuperICL sentence is stages/run4.SICL_TEMPLATE, appended to the instruction with r8_retrieval.with_sentence."
+ },
+ "tempered": {
+  "p100": [0.3579, 0.1310, 0.6201],
+  "p5": null,
+  "order": "alpha (bare), beta (vote), gamma (tuned LR100)",
+  "source": "round 13 A2 (reports/audit_notes/round13/free_analyses.md, experiments/results/r13_a2_tempered_combination.csv): median of the 60 cross-fitted exponent fits over all 12 dataset rows"
+ }
+}

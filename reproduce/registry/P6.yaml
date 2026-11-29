@@ -1,0 +1,11 @@
+id: P6
+family: few_shot
+injection_point: instructions_vs_descriptions_vs_state
+question_type: choice
+control: k=3 examples in option descriptions
+treatment: same 3 examples in instructions / in state
+transform: jev_prompt_lab.transforms.embed_examples   # where= "descriptions" | "instructions" | "state"
+hypothesis: "descriptions best; state worst"
+dataset: banking77-20
+paraphrases: 4
+status: draft

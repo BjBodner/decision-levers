@@ -1,0 +1,22 @@
+analysis,dataset,items,contrast,n,n_clusters,estimate_pts,ci90_lo_pts,ci90_hi_pts,p_tost_2pts,acc_bare,acc_tfidf_prompt,acc_dense_prompt,acc_tfidf_vote,acc_dense_vote
+"EXPLORATORY (post hoc, round 10)",b77full,T1 items (first 600),A TF-IDF prompt - TF-IDF vote (requested),600,77,14.42,11.75,17.16,1.0,82.17,93.42,93.58,79.0,92.5
+"EXPLORATORY (post hoc, round 10)",b77full,T1 items (first 600),B TF-IDF prompt - dense vote,600,77,0.92,-0.93,2.87,0.168992,82.17,93.42,93.58,79.0,92.5
+"EXPLORATORY (post hoc, round 10)",b77full,T1 items (first 600),C dense prompt - dense vote (T2 contrast on these items),600,77,1.08,-0.79,3.0,0.20814,82.17,93.42,93.58,79.0,92.5
+"EXPLORATORY (post hoc, round 10)",b77full,T1 items (first 600),D dense prompt - TF-IDF vote,600,77,14.58,11.84,17.43,1.0,82.17,93.42,93.58,79.0,92.5
+"EXPLORATORY (post hoc, round 10)",b77full,T1 items (first 600),E dense prompt - TF-IDF prompt,600,77,0.17,-0.78,1.12,0.0011,82.17,93.42,93.58,79.0,92.5
+"EXPLORATORY (post hoc, round 10)",b77full,T1 items (first 600),F dense vote - TF-IDF vote,600,77,13.5,11.06,16.07,1.0,82.17,93.42,93.58,79.0,92.5
+"EXPLORATORY (post hoc, round 10)",b77full,all dense-arm items (2975),T2 dense prompt - dense vote,2975,77,1.19,0.42,1.98,0.046948,79.46,,93.66,,92.47
+"EXPLORATORY (post hoc, round 10)",clinc,T1 items (first 1400),A TF-IDF prompt - TF-IDF vote (requested),1400,150,17.71,15.45,20.01,1.0,91.29,97.14,97.86,79.43,92.64
+"EXPLORATORY (post hoc, round 10)",clinc,T1 items (first 1400),B TF-IDF prompt - dense vote,1400,150,4.5,2.85,6.19,0.9947,91.29,97.14,97.86,79.43,92.64
+"EXPLORATORY (post hoc, round 10)",clinc,T1 items (first 1400),C dense prompt - dense vote (T2 contrast on these items),1400,150,5.21,3.57,6.93,0.9997,91.29,97.14,97.86,79.43,92.64
+"EXPLORATORY (post hoc, round 10)",clinc,T1 items (first 1400),D dense prompt - TF-IDF vote,1400,150,18.43,16.1,20.8,1.0,91.29,97.14,97.86,79.43,92.64
+"EXPLORATORY (post hoc, round 10)",clinc,T1 items (first 1400),E dense prompt - TF-IDF prompt,1400,150,0.71,0.19,1.24,0.00025,91.29,97.14,97.86,79.43,92.64
+"EXPLORATORY (post hoc, round 10)",clinc,T1 items (first 1400),F dense vote - TF-IDF vote,1400,150,13.21,10.68,15.78,1.0,91.29,97.14,97.86,79.43,92.64
+"EXPLORATORY (post hoc, round 10)",clinc,all dense-arm items (4443),T2 dense prompt - dense vote,4443,150,4.88,3.76,6.1,1.0,91.86,,98.0,,93.11
+"EXPLORATORY (post hoc, round 10)",pooled (equal weight),as above,A TF-IDF prompt - TF-IDF vote (requested),,,16.07,14.31,17.86,1.0,,,,,
+"EXPLORATORY (post hoc, round 10)",pooled (equal weight),as above,B TF-IDF prompt - dense vote,,,2.71,1.46,3.99,0.815509,,,,,
+"EXPLORATORY (post hoc, round 10)",pooled (equal weight),as above,C dense prompt - dense vote (T2 contrast on these items),,,3.15,1.89,4.42,0.933603,,,,,
+"EXPLORATORY (post hoc, round 10)",pooled (equal weight),as above,D dense prompt - TF-IDF vote,,,16.5,14.68,18.38,1.0,,,,,
+"EXPLORATORY (post hoc, round 10)",pooled (equal weight),as above,E dense prompt - TF-IDF prompt,,,0.44,-0.09,0.99,5e-05,,,,,
+"EXPLORATORY (post hoc, round 10)",pooled (equal weight),as above,F dense vote - TF-IDF vote,,,13.36,11.61,15.18,1.0,,,,,
+"EXPLORATORY (post hoc, round 10)",pooled (equal weight),as above,T2_all,,,3.04,2.35,3.76,0.99495,,,,,

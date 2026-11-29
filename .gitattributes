@@ -2,3 +2,5 @@
 examples/real_payloads/*.json -text
 # The paper PDF is binary: no line-ending conversion
 *.pdf binary
+# The reproducibility package is hashed by its freeze manifests: keep every file byte for byte
+reproduce/** -text

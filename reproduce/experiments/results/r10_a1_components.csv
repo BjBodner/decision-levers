@@ -1,0 +1,73 @@
+analysis,method,test,arm,ref,part,n_items,n_clusters,estimate_pts,ci90_lo_pts,ci90_hi_pts,ci_bonf_lo_pts,ci_bonf_hi_pts,p_component
+"EXPLORATORY (post hoc, round 10)","M0 pre-registered: pairs bootstrap, near-dup groups, paraphrase-averaged",T6,tweetfin_persona,control,avg,1500,1479,-0.13,-0.7,0.4,-1.06,0.74,5e-05
+"EXPLORATORY (post hoc, round 10)","M0 pre-registered: pairs bootstrap, near-dup groups, paraphrase-averaged",T6,tweetfin_caps,control,avg,1500,1479,0.0,-0.5,0.5,-0.8,0.83,5e-05
+"EXPLORATORY (post hoc, round 10)","M0 pre-registered: pairs bootstrap, near-dup groups, paraphrase-averaged",T6,tweetfin_polite,control,avg,1500,1479,-0.8,-1.3,-0.3,-1.63,0.0,5e-05
+"EXPLORATORY (post hoc, round 10)","M0 pre-registered: pairs bootstrap, near-dup groups, paraphrase-averaged",T6,cfpb_persona,control,avg,1500,1453,-0.13,-0.47,0.2,-0.72,0.44,5e-05
+"EXPLORATORY (post hoc, round 10)","M0 pre-registered: pairs bootstrap, near-dup groups, paraphrase-averaged",T6,cfpb_caps,control,avg,1500,1453,-0.1,-0.41,0.2,-0.63,0.43,5e-05
+"EXPLORATORY (post hoc, round 10)","M0 pre-registered: pairs bootstrap, near-dup groups, paraphrase-averaged",T6,cfpb_polite,control,avg,1500,1453,-0.37,-0.7,-0.03,-0.91,0.2,5e-05
+"EXPLORATORY (post hoc, round 10)","M0 pre-registered: pairs bootstrap, near-dup groups, paraphrase-averaged",T7b,metatool_c_defs,metatool_defs,avg,1000,1000,-0.55,-1.5,0.4,-2.1,0.95,0.00585
+"EXPLORATORY (post hoc, round 10)","M0 pre-registered: pairs bootstrap, near-dup groups, paraphrase-averaged",T8,tweetfin_fan_k8,control,avg,600,596,-0.75,-1.59,0.08,-2.17,0.58,0.00945
+"EXPLORATORY (post hoc, round 10)","M0 pre-registered: pairs bootstrap, near-dup groups, paraphrase-averaged",T8,tweetfin_fan_k8_last,control,avg,600,596,-0.25,-0.92,0.42,-1.42,0.84,0.00015
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T6,tweetfin_persona,control,para0,1500,1479,-0.13,-0.87,0.6,-1.33,1.07,5e-05
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T6,tweetfin_persona,control,para1,1500,1479,-0.13,-0.87,0.66,-1.4,1.13,0.0001
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T6,tweetfin_caps,control,para0,1500,1479,0.07,-0.66,0.8,-1.07,1.21,0.0001
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T6,tweetfin_caps,control,para1,1500,1479,-0.07,-0.73,0.6,-1.2,1.07,5e-05
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T6,tweetfin_polite,control,para0,1500,1479,-0.33,-1.0,0.33,-1.46,0.74,0.0001
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T6,tweetfin_polite,control,para1,1500,1479,-1.27,-1.99,-0.6,-2.46,-0.13,0.045248
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T6,cfpb_persona,control,para0,1500,1453,0.07,-0.4,0.54,-0.73,0.86,5e-05
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T6,cfpb_persona,control,para1,1500,1453,-0.33,-0.85,0.13,-1.19,0.47,5e-05
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T6,cfpb_caps,control,para0,1500,1453,-0.07,-0.47,0.33,-0.73,0.6,5e-05
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T6,cfpb_caps,control,para1,1500,1453,-0.13,-0.61,0.34,-0.94,0.72,5e-05
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T6,cfpb_polite,control,para0,1500,1453,-0.27,-0.74,0.2,-1.09,0.53,5e-05
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T6,cfpb_polite,control,para1,1500,1453,-0.47,-0.99,0.07,-1.32,0.34,5e-05
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T7b,metatool_c_defs,metatool_defs,para0,1000,1000,-0.5,-1.6,0.5,-2.2,1.2,0.012749
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T7b,metatool_c_defs,metatool_defs,para1,1000,1000,-0.6,-1.6,0.4,-2.3,1.0,0.013999
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T8,tweetfin_fan_k8,control,para0,600,596,-1.0,-2.16,0.17,-2.85,0.83,0.072746
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T8,tweetfin_fan_k8,control,para1,600,596,-0.5,-1.67,0.66,-2.35,1.34,0.018799
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T8,tweetfin_fan_k8_last,control,para0,600,596,-0.33,-1.49,0.67,-2.17,1.5,0.008
+"EXPLORATORY (post hoc, round 10)","M1 pairs bootstrap, near-dup groups, per-paraphrase IUT",T8,tweetfin_fan_k8_last,control,para1,600,596,-0.17,-1.0,0.67,-1.51,1.17,0.00045
+"EXPLORATORY (post hoc, round 10)","M2 wild class-cluster (Webb), paraphrase-averaged",T6,tweetfin_persona,control,avg,1500,20,-0.13,-0.8,0.52,-1.17,0.9,0.0022
+"EXPLORATORY (post hoc, round 10)","M2 wild class-cluster (Webb), paraphrase-averaged",T6,tweetfin_caps,control,avg,1500,20,0.0,-0.42,0.42,-0.67,0.66,0.0002
+"EXPLORATORY (post hoc, round 10)","M2 wild class-cluster (Webb), paraphrase-averaged",T6,tweetfin_polite,control,avg,1500,20,-0.8,-1.8,0.17,-2.54,0.94,0.043
+"EXPLORATORY (post hoc, round 10)","M2 wild class-cluster (Webb), paraphrase-averaged",T6,cfpb_persona,control,avg,1500,8,-0.13,-0.62,0.34,-0.88,0.6,0.0031
+"EXPLORATORY (post hoc, round 10)","M2 wild class-cluster (Webb), paraphrase-averaged",T6,cfpb_caps,control,avg,1500,8,-0.1,-0.35,0.15,-0.5,0.3,0.0006
+"EXPLORATORY (post hoc, round 10)","M2 wild class-cluster (Webb), paraphrase-averaged",T6,cfpb_polite,control,avg,1500,8,-0.37,-1.13,0.38,-1.7,0.9,0.0032
+"EXPLORATORY (post hoc, round 10)","M2 wild class-cluster (Webb), paraphrase-averaged",T7b,metatool_c_defs,metatool_defs,avg,1000,20,-0.55,-1.63,0.55,-2.38,1.24,0.024
+"EXPLORATORY (post hoc, round 10)","M2 wild class-cluster (Webb), paraphrase-averaged",T8,tweetfin_fan_k8,control,avg,600,20,-0.75,-1.51,0.0,-2.1,0.63,0.003
+"EXPLORATORY (post hoc, round 10)","M2 wild class-cluster (Webb), paraphrase-averaged",T8,tweetfin_fan_k8_last,control,avg,600,20,-0.25,-0.84,0.32,-1.19,0.73,0.0018
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T6,tweetfin_persona,control,para0,1500,20,-0.13,-1.0,0.74,-1.78,1.51,0.002
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T6,tweetfin_persona,control,para1,1500,20,-0.13,-1.01,0.72,-1.72,1.35,0.006
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T6,tweetfin_caps,control,para0,1500,20,0.07,-0.5,0.63,-0.82,0.93,0.0004
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T6,tweetfin_caps,control,para1,1500,20,-0.07,-0.81,0.67,-1.37,1.28,0.0018
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T6,tweetfin_polite,control,para0,1500,20,-0.33,-0.94,0.27,-1.23,0.55,0.0003
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T6,tweetfin_polite,control,para1,1500,20,-1.27,-2.78,0.26,-4.13,1.5,0.1935
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T6,cfpb_persona,control,para0,1500,8,0.07,-0.53,0.67,-0.82,0.95,0.0041
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T6,cfpb_persona,control,para1,1500,8,-0.33,-0.77,0.1,-1.02,0.36,0.0013
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T6,cfpb_caps,control,para0,1500,8,-0.07,-0.26,0.13,-0.33,0.19,0.0005
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T6,cfpb_caps,control,para1,1500,8,-0.13,-0.55,0.29,-0.73,0.46,0.0009
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T6,cfpb_polite,control,para0,1500,8,-0.27,-1.74,1.21,-2.25,1.72,0.0071
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T6,cfpb_polite,control,para1,1500,8,-0.47,-0.89,-0.05,-1.27,0.35,0.001
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T7b,metatool_c_defs,metatool_defs,para0,1000,20,-0.5,-1.54,0.55,-2.43,1.47,0.011
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T7b,metatool_c_defs,metatool_defs,para1,1000,20,-0.6,-1.95,0.76,-3.04,1.92,0.0562
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T8,tweetfin_fan_k8,control,para0,600,20,-1.0,-1.79,-0.21,-2.28,0.27,0.0224
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T8,tweetfin_fan_k8,control,para1,600,20,-0.5,-1.52,0.53,-2.21,1.22,0.0031
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T8,tweetfin_fan_k8_last,control,para0,600,20,-0.33,-1.14,0.47,-1.67,0.94,0.0064
+"EXPLORATORY (post hoc, round 10)","M3 wild class-cluster (Webb), per-paraphrase IUT (requested)",T8,tweetfin_fan_k8_last,control,para1,600,20,-0.17,-0.94,0.6,-1.44,1.11,0.0016
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T6,tweetfin_persona,control,para0,1500,20,-0.13,-0.92,0.64,-1.5,1.15,0.0007
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T6,tweetfin_persona,control,para1,1500,20,-0.13,-1.11,0.56,-1.88,0.95,0.0021
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T6,tweetfin_caps,control,para0,1500,20,0.07,-0.49,0.69,-0.91,1.23,5e-05
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T6,tweetfin_caps,control,para1,1500,20,-0.07,-0.81,0.48,-1.38,0.79,0.00015
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T6,tweetfin_polite,control,para0,1500,20,-0.33,-0.91,0.27,-1.32,0.75,5e-05
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T6,tweetfin_polite,control,para1,1500,20,-1.27,-2.69,-0.11,-3.68,0.41,0.179541
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T6,cfpb_persona,control,para0,1500,8,0.07,-0.37,0.48,-0.64,0.77,5e-05
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T6,cfpb_persona,control,para1,1500,8,-0.33,-0.72,0.08,-0.99,0.4,5e-05
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T6,cfpb_caps,control,para0,1500,8,-0.07,-0.25,0.15,-0.46,0.37,5e-05
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T6,cfpb_caps,control,para1,1500,8,-0.13,-0.56,0.27,-0.92,0.56,5e-05
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T6,cfpb_polite,control,para0,1500,8,-0.27,-0.95,0.71,-1.3,1.02,5e-05
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T6,cfpb_polite,control,para1,1500,8,-0.47,-0.87,-0.22,-1.21,-0.09,5e-05
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T7b,metatool_c_defs,metatool_defs,para0,1000,20,-0.5,-1.5,0.5,-2.11,1.13,0.006
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T7b,metatool_c_defs,metatool_defs,para1,1000,20,-0.6,-1.95,0.51,-2.98,1.11,0.044998
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T8,tweetfin_fan_k8,control,para0,600,20,-1.0,-1.83,-0.17,-2.55,0.48,0.028149
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T8,tweetfin_fan_k8,control,para1,600,20,-0.5,-1.28,0.56,-1.81,1.35,0.0012
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T8,tweetfin_fan_k8_last,control,para0,600,20,-0.33,-1.28,0.44,-2.19,0.94,0.00525
+"EXPLORATORY (post hoc, round 10)","M4 pairs bootstrap, gold-class clusters, per-paraphrase IUT",T8,tweetfin_fan_k8_last,control,para1,600,20,-0.17,-1.03,0.35,-1.76,0.59,0.00125

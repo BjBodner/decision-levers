@@ -1,0 +1,71 @@
+analysis,dataset,n,n_clusters,baseline,acc_prompt,acc_baseline,prompt_minus_baseline_pts,ci90_lo_pts,ci90_hi_pts,p_baseline_ge_prompt
+"EXPLORATORY (post hoc, round 10)",b77full,2975,77,bare,93.66,79.46,14.2,10.72,17.96,5e-05
+"EXPLORATORY (post hoc, round 10)",b77full,2975,77,dense vote (frozen),93.66,92.47,1.19,0.42,1.98,0.00545
+"EXPLORATORY (post hoc, round 10)",b77full,2975,77,(a) dense LR C=10 (pre-registered E4),93.66,92.54,1.13,0.35,1.91,0.0089
+"EXPLORATORY (post hoc, round 10)",b77full,2975,77,"tuned dense LR, no prior correction",93.66,92.84,0.82,0.02,1.63,0.046948
+"EXPLORATORY (post hoc, round 10)",b77full,2975,77,"(b) tuned dense LR (CV C on pool, temp., prior-corrected)",93.66,92.87,0.79,-0.02,1.6,0.054497
+"EXPLORATORY (post hoc, round 10)",b77full,2975,77,TF-IDF LR C=10,93.66,88.24,5.43,4.25,6.61,5e-05
+"EXPLORATORY (post hoc, round 10)",b77full,2975,77,"(c) bare x vote, per paraphrase",93.66,90.72,2.94,1.73,4.3,5e-05
+"EXPLORATORY (post hoc, round 10)",b77full,2975,77,"(c') bare x vote, E2 form (paraphrase-averaged bare)",93.66,90.69,2.97,1.78,4.31,5e-05
+"EXPLORATORY (post hoc, round 10)",b77full,2975,77,"bare x tuned LR, per paraphrase",93.66,90.52,3.14,1.67,4.77,5e-05
+"EXPLORATORY (post hoc, round 10)",b77full,2975,77,"(d) bare x vote x tuned LR, per paraphrase",93.66,92.91,0.76,0.0,1.56,0.050097
+"EXPLORATORY (post hoc, round 10)",b77full,2975,77,vote x tuned LR (zero-token),93.66,93.58,0.08,-0.52,0.68,0.40913
+"EXPLORATORY (post hoc, round 10) E4 check",b77full,2975,,"dense LR C=10, all items",,92.54,,,,
+"EXPLORATORY (post hoc, round 10) E4 check",b77full,2975,,"TF-IDF LR C=10, all items",,88.24,,,,
+"EXPLORATORY (post hoc, round 10) tuned LR info",b77full,,,"{'C': 100.0, 'T': 0.877743589890635, 'folds': 3}",,,,,,
+"EXPLORATORY (post hoc, round 10)",clinc,4443,150,bare,98.0,91.86,6.13,4.49,7.95,5e-05
+"EXPLORATORY (post hoc, round 10)",clinc,4443,150,dense vote (frozen),98.0,93.11,4.88,3.73,6.11,5e-05
+"EXPLORATORY (post hoc, round 10)",clinc,4443,150,(a) dense LR C=10 (pre-registered E4),98.0,96.2,1.8,1.25,2.39,5e-05
+"EXPLORATORY (post hoc, round 10)",clinc,4443,150,"tuned dense LR, no prior correction",98.0,96.06,1.94,1.37,2.54,5e-05
+"EXPLORATORY (post hoc, round 10)",clinc,4443,150,"(b) tuned dense LR (CV C on pool, temp., prior-corrected)",98.0,96.04,1.96,1.4,2.57,5e-05
+"EXPLORATORY (post hoc, round 10)",clinc,4443,150,TF-IDF LR C=10,98.0,90.39,7.61,6.52,8.77,5e-05
+"EXPLORATORY (post hoc, round 10)",clinc,4443,150,"(c) bare x vote, per paraphrase",98.0,96.17,1.82,1.08,2.68,5e-05
+"EXPLORATORY (post hoc, round 10)",clinc,4443,150,"(c') bare x vote, E2 form (paraphrase-averaged bare)",98.0,96.29,1.71,0.97,2.56,5e-05
+"EXPLORATORY (post hoc, round 10)",clinc,4443,150,"bare x tuned LR, per paraphrase",98.0,96.57,1.43,0.62,2.49,0.00015
+"EXPLORATORY (post hoc, round 10)",clinc,4443,150,"(d) bare x vote x tuned LR, per paraphrase",98.0,97.16,0.83,0.36,1.34,0.00085
+"EXPLORATORY (post hoc, round 10)",clinc,4443,150,vote x tuned LR (zero-token),98.0,96.11,1.89,1.3,2.52,5e-05
+"EXPLORATORY (post hoc, round 10) E4 check",clinc,4443,,"dense LR C=10, all items",,96.2,,,,
+"EXPLORATORY (post hoc, round 10) E4 check",clinc,4443,,"TF-IDF LR C=10, all items",,90.39,,,,
+"EXPLORATORY (post hoc, round 10) tuned LR info",clinc,,,"{'C': 100.0, 'T': 0.6762433378062415, 'folds': 3}",,,,,,
+"EXPLORATORY (post hoc, round 10)",tweetfin,1300,1282,bare,78.42,68.31,10.12,8.36,11.89,5e-05
+"EXPLORATORY (post hoc, round 10)",tweetfin,1300,1282,dense vote (frozen),78.42,61.46,16.96,14.52,19.41,5e-05
+"EXPLORATORY (post hoc, round 10)",tweetfin,1300,1282,(a) dense LR C=10 (pre-registered E4),78.42,70.69,7.73,5.52,9.94,5e-05
+"EXPLORATORY (post hoc, round 10)",tweetfin,1300,1282,"tuned dense LR, no prior correction",78.42,69.69,8.73,6.49,10.94,5e-05
+"EXPLORATORY (post hoc, round 10)",tweetfin,1300,1282,"(b) tuned dense LR (CV C on pool, temp., prior-corrected)",78.42,72.92,5.5,3.25,7.73,0.0001
+"EXPLORATORY (post hoc, round 10)",tweetfin,1300,1282,TF-IDF LR C=10,78.42,65.69,12.73,10.42,15.04,5e-05
+"EXPLORATORY (post hoc, round 10)",tweetfin,1300,1282,"(c) bare x vote, per paraphrase",78.42,74.65,3.77,2.0,5.53,0.00025
+"EXPLORATORY (post hoc, round 10)",tweetfin,1300,1282,"(c') bare x vote, E2 form (paraphrase-averaged bare)",78.42,74.54,3.88,2.07,5.7,0.00025
+"EXPLORATORY (post hoc, round 10)",tweetfin,1300,1282,"bare x tuned LR, per paraphrase",78.42,76.65,1.77,-0.04,3.56,0.056997
+"EXPLORATORY (post hoc, round 10)",tweetfin,1300,1282,"(d) bare x vote x tuned LR, per paraphrase",78.42,78.73,-0.31,-2.02,1.39,0.622469
+"EXPLORATORY (post hoc, round 10)",tweetfin,1300,1282,vote x tuned LR (zero-token),78.42,71.92,6.5,4.29,8.7,5e-05
+"EXPLORATORY (post hoc, round 10) E4 check",tweetfin,3922,,"dense LR C=10, all items",,70.91,,,,
+"EXPLORATORY (post hoc, round 10) E4 check",tweetfin,3922,,"TF-IDF LR C=10, all items",,65.02,,,,
+"EXPLORATORY (post hoc, round 10) tuned LR info",tweetfin,,,"{'C': 100.0, 'T': 1.0673728867897658, 'folds': 5}",,,,,,
+"EXPLORATORY (post hoc, round 10)",cfpb,1600,1547,bare,80.31,75.41,4.91,3.48,6.46,5e-05
+"EXPLORATORY (post hoc, round 10)",cfpb,1600,1547,dense vote (frozen),80.31,71.12,9.19,7.17,11.21,5e-05
+"EXPLORATORY (post hoc, round 10)",cfpb,1600,1547,(a) dense LR C=10 (pre-registered E4),80.31,73.62,6.69,4.95,8.43,5e-05
+"EXPLORATORY (post hoc, round 10)",cfpb,1600,1547,"tuned dense LR, no prior correction",80.31,70.88,9.44,7.57,11.34,5e-05
+"EXPLORATORY (post hoc, round 10)",cfpb,1600,1547,"(b) tuned dense LR (CV C on pool, temp., prior-corrected)",80.31,74.56,5.75,3.84,7.65,5e-05
+"EXPLORATORY (post hoc, round 10)",cfpb,1600,1547,TF-IDF LR C=10,80.31,67.81,12.5,10.55,14.46,5e-05
+"EXPLORATORY (post hoc, round 10)",cfpb,1600,1547,"(c) bare x vote, per paraphrase",80.31,79.31,1.0,-0.06,2.09,0.065047
+"EXPLORATORY (post hoc, round 10)",cfpb,1600,1547,"(c') bare x vote, E2 form (paraphrase-averaged bare)",80.31,79.81,0.5,-0.58,1.59,0.225989
+"EXPLORATORY (post hoc, round 10)",cfpb,1600,1547,"bare x tuned LR, per paraphrase",80.31,81.19,-0.88,-1.92,0.16,0.920554
+"EXPLORATORY (post hoc, round 10)",cfpb,1600,1547,"(d) bare x vote x tuned LR, per paraphrase",80.31,81.12,-0.81,-1.96,0.31,0.883406
+"EXPLORATORY (post hoc, round 10)",cfpb,1600,1547,vote x tuned LR (zero-token),80.31,76.56,3.75,1.95,5.54,0.0005
+"EXPLORATORY (post hoc, round 10) E4 check",cfpb,3067,,"dense LR C=10, all items",,72.32,,,,
+"EXPLORATORY (post hoc, round 10) E4 check",cfpb,3067,,"TF-IDF LR C=10, all items",,66.51,,,,
+"EXPLORATORY (post hoc, round 10) tuned LR info",cfpb,,,"{'C': 100.0, 'T': 1.1392848794539177, 'folds': 5}",,,,,,
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,2540,bare,97.06,95.44,1.62,1.12,2.12,5e-05
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,2540,dense vote (frozen),97.06,91.27,5.79,4.82,6.78,5e-05
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,2540,(a) dense LR C=10 (pre-registered E4),97.06,87.54,9.52,8.37,10.7,5e-05
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,2540,"tuned dense LR, no prior correction",97.06,86.77,10.29,9.13,11.49,5e-05
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,2540,"(b) tuned dense LR (CV C on pool, temp., prior-corrected)",97.06,94.5,2.56,1.79,3.36,5e-05
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,2540,TF-IDF LR C=10,97.06,72.65,24.4,22.85,25.97,5e-05
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,2540,"(c) bare x vote, per paraphrase",97.06,95.38,1.67,0.98,2.39,5e-05
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,2540,"(c') bare x vote, E2 form (paraphrase-averaged bare)",97.06,95.35,1.71,1.01,2.43,5e-05
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,2540,"bare x tuned LR, per paraphrase",97.06,96.02,1.04,0.54,1.56,0.00035
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,2540,"(d) bare x vote x tuned LR, per paraphrase",97.06,95.52,1.54,0.83,2.26,0.0003
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,2540,vote x tuned LR (zero-token),97.06,91.54,5.52,4.57,6.5,5e-05
+"EXPLORATORY (post hoc, round 10) E4 check",toxicchat,4932,,"dense LR C=10, all items",,87.41,,,,
+"EXPLORATORY (post hoc, round 10) E4 check",toxicchat,4932,,"TF-IDF LR C=10, all items",,72.34,,,,
+"EXPLORATORY (post hoc, round 10) tuned LR info",toxicchat,,,"{'C': 100.0, 'T': 1.0673728867897658, 'folds': 5}",,,,,,

@@ -1,0 +1,54 @@
+{
+  "id": "round14_open_clones_pilot",
+  "backlog": ["M07", "M08"],
+  "written_utc": "2026-11-09T20:38Z (written before any clone weights were downloaded or any clone output existed)",
+  "status": "pre-registered pilot; exploratory n=120, no multiplicity correction",
+  "models": {
+    "kev-0.8b": "jaredpalmer/kev-0.8b (LoRA r16 + pointer head on Qwen/Qwen3.5-0.8B-Base), fp32 compute, shipped temperature from head.pt",
+    "laya": "convaiinnovations/laya root (English base) checkpoint, ModernBERT-large + [MASK] decision head; shipped per-cardinality temperature; shipped 512/192 token budget (primary). An extended-budget variant (max_len 2048, option budget 1792, 256 tokens per option) is EXPLORATORY only.",
+    "openjev-1.7b": "alanhuangya/OpenJev-1.7B, only if CPU time and RAM allow (same encoding as Kev)"
+  },
+  "datasets": ["b77_20", "tweetfin"],
+  "items": "first 120 items of experiments/llm_replication/export/<ds>.json (paraphrase 0), identical for every arm and model",
+  "arms": {
+    "knn20_P100": "bare names -> + kNN-20 retrieved examples (P=100)",
+    "top3_wrong": "clean kNN-20 -> top-3 shown example labels corrupted",
+    "phr_persona": "bare -> persona preface (Jev cached on tweetfin only)",
+    "role_expert": "bare -> 'You are an expert classifier.' preface (Jev cached on both)",
+    "prior_true_all_vs_shuffled": "shuffled class shares -> true class shares",
+    "N101_abs_bare_vs_names_bare": "names -> abstract ids option_NN (cryptic ids)",
+    "N101_abs_gk_vs_abs_bare": "abstract ids -> abstract ids + kNN-20 examples",
+    "def_what": "bare names -> names + one-line definitions",
+    "abs_def_vs_abs_bare": "DERIVED, clone-only (no Jev cache): abstract ids -> abstract ids + the def_what definitions, built by renaming def_what's treatment request with the N101 id map of the same item"
+  },
+  "primary_metric": "d_acc = accuracy(treatment) - accuracy(control), paired over items; 90% item-bootstrap interval, 4,000 draws, seed 0 (as experiments/llm_replication/analyse.py)",
+  "secondary_metrics": ["d_logp (gold log-prob clipped at 0.005) at the shipped temperature and raw (T=1)", "flip rate", "CPU seconds per request"],
+  "references": {
+    "jev": "cached Jev 1.13 vectors on the SAME items and requests (export jev map); no API call",
+    "qwen": "Qwen2.5-0.5B/1.5B-Instruct summed option log-prob scores (experiments/llm_replication/scores), same items, where scored"
+  },
+  "transfer_rule": {
+    "jev_effect_nonnull": "Jev's 90% CI excludes 0. TRANSFERS if the clone's CI excludes 0 with the same sign; OPPOSITE if the clone's CI excludes 0 with the other sign; otherwise INCONCLUSIVE (same-sign point estimate noted).",
+    "jev_effect_null": "Jev's 90% CI includes 0. TRANSFERS (null) if the clone's CI lies inside [-0.05, +0.05]; DOES NOT TRANSFER if the clone's CI excludes 0; otherwise INCONCLUSIVE.",
+    "no_jev": "abs_def_vs_abs_bare and b77 phr_persona: judged against the directional prediction below only."
+  },
+  "predictions": {
+    "kev-0.8b": {
+      "phr_persona / role_expert": "inert: |d_acc| <= 0.03, CI inside [-0.05, 0.05] (M07: same sign as Jev on phrasing; falsifier: phrasing moves Kev)",
+      "knn20_P100": "b77_20: d_acc > 0 with CI excluding 0; tweetfin: smaller than on b77_20",
+      "top3_wrong": "two registered alternatives: (a) Jev-like harm, CI upper < 0; (b) M07 alternative: near-zero slope (|d_acc| <= 0.03) if the head never saw in-state examples. Reported as whichever the CI supports.",
+      "prior_true_all_vs_shuffled": "d_acc >= 0 (small)",
+      "N101_abs_bare_vs_names_bare": "d_acc < 0, CI upper < 0",
+      "N101_abs_gk_vs_abs_bare": "d_acc > 0, CI lower > 0",
+      "abs_def_vs_abs_bare": "d_acc >= +0.10 (definitions rescue cryptic ids)",
+      "def_what": "d_acc >= 0"
+    },
+    "laya": {
+      "as_shipped": "On 20-option requests the shipped 192-token option budget cuts every option to 8 tokens ([MASK] + 7), so criteria-borne arms (knn20, top3_wrong, def_what, abs_gk, abs_def) are predicted INERT BY CONSTRUCTION (identical token sequences, d = 0 exactly). The instruction is cut to 16 tokens, so a persona preface displaces the question text: phr_persona predicted to MOVE Laya (|d_acc| > 0.03). Share sentences are cut, so prior arms near-inert. Cryptic ids: d_acc < 0.",
+      "extended_budget (exploratory)": "definitions rescue cryptic ids (abs_def d_acc > 0, M08); wrapper inert"
+    },
+    "openjev-1.7b": "same as kev-0.8b"
+  },
+  "stop_rules": "Kev-0.8B first, then Laya, then OpenJev-1.7B only if the first two finish and free RAM allows a 3.4 GB bf16-stored backbone without disturbing the running Qwen queue. Threads <= 4. No arm text is changed after this file is written.",
+  "contamination_note_known_before_running": "Kev-0.8B's model card lists legacy-datasets/banking77 among its training sources (1,000 records), so b77_20 absolute accuracy may be inflated for Kev; relative lever effects are still interpretable. OpenJev-1.7B's training data list includes Kev's v7 data, typed-decisions and a Jev-distill corpus, so it is NOT independent of Kev or Jev."
+}

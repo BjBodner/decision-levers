@@ -1,0 +1,15 @@
+{
+ "_meta": {
+  "purpose": "Run 3, H1: the phrasing factor. Stimuli = the 5 persona and 5 politeness prefixes of round 10 (registry_post/datasets/phrasing_levers_r10.json, used verbatim and hashed by the Run 3 manifest). Instruction paraphrases = each dataset's two dev / Gate paraphrases (instr[0], instr[1], unchanged, so those requests are byte-identical to the dev builders) plus ONE new paraphrase per dataset, below.",
+  "procedure": "The four new paraphrases were written by the stage-writing agent (Claude) on 2026-11-09 in one sitting, before any Run 3 request was sent and without looking at any item or result: same question as the two existing paraphrases, different wording, no option name, no domain cue beyond what the existing paraphrases already carry.",
+  "use": "A treatment request is prefix + ' ' + instruction, exactly as round 10 b6 (stages/r10_batch4.prefix_make). Each H1 item gets ONE paraphrase, assigned by its position in the frozen fresh-item order (position mod 3), and all 10 stimuli plus the bare control under that paraphrase.",
+  "location_note": "Kept OUTSIDE registry/. Frozen by scripts/freeze_manifest_run3.py."
+ },
+ "levers_file": "registry_post/datasets/phrasing_levers_r10.json",
+ "new_paraphrase": {
+  "massive": "Which of these intents matches the user's spoken request?",
+  "ledgar": "Which category of contractual provision does this text belong to?",
+  "metatool": "Which tool would be the right one to handle what the user is asking?",
+  "cfpb3": "Which kind of financial product is the consumer complaining about?"
+ }
+}

@@ -1,0 +1,28 @@
+key,value,ci_lo,ci_hi,unit,status,source_file,source_locator,formula,note
+R1:jev-1.13,-0.3666666666666667,-1.2254208724704732,0.42807873780678984,accuracy points,reference (Jev 1.13 on the same items),experiments/results/run5_primary.csv,"model=d1-ultra; test=R1; columns ref_jev113_estimate, ref_jev113_ci90",100 x estimate,
+R1:jev-1.14,-0.3333333333333333,-1.9237348167315027,1.4163447599562147,accuracy points,equivalent,experiments/results/run5_primary.csv,model=jev-1.14; test=R1; n=1200,100 x estimate,"minimal tier: a +-3 screen, not the +-2 claim"
+R1:decider,-0.3,-0.9067921959799576,0.21662802538249476,accuracy points,equivalent,experiments/results/run5_primary.csv,model=decider; test=R1; n=1200,100 x estimate,
+R1:decider-flash,-0.04999999999999996,-0.8540997855849978,0.6125909122945806,accuracy points,equivalent,experiments/results/run5_primary.csv,model=decider-flash; test=R1; n=1200,100 x estimate,
+R1:luna-decisions,-1.3854981919426854,-2.784857191096312,-0.1418929731272985,accuracy points,inconclusive,experiments/results/run5_primary.csv,model=luna-decisions; test=R1; n=1189,100 x estimate,
+R1:ms-decision-1,-0.08333333333333334,-0.7994901917793675,0.5088474970822202,accuracy points,equivalent,experiments/results/run5_primary.csv,model=ms-decision-1; test=R1; n=1200,100 x estimate,
+R1:d1-ultra,0.25,-0.713599714105086,1.1341288721534224,accuracy points,equivalent,experiments/results/run5_primary.csv,model=d1-ultra; test=R1; n=1200,100 x estimate,
+R1:kev-4b,0.5333333333333332,-0.905865335968278,2.0048825885294352,accuracy points,inconclusive,experiments/results/run5_primary.csv,model=kev-4b; test=R1; n=1200,100 x estimate,
+R1:solar-decide,,,,accuracy points,inconclusive,experiments/results/run5_primary.csv,model=solar-decide; test=R1,100 x estimate,no response: pilot failed; counts as not confirmed
+R2a:jev-1.13,8.0,5.679603911830493,10.23402759617486,accuracy points,reference (Jev 1.13 on the same items),experiments/results/run5_primary.csv,"model=d1-ultra; test=R2a; columns ref_jev113_estimate, ref_jev113_ci90",100 x estimate,
+R2a:jev-1.14,8.444444444444443,5.8909056421930455,11.10620472287412,accuracy points,confirmed,experiments/results/run5_primary.csv,model=jev-1.14; test=R2a; n=1800,100 x estimate,
+R2a:decider,3.638888888888889,1.7627182192274222,5.928733550540674,accuracy points,confirmed,experiments/results/run5_primary.csv,model=decider; test=R2a; n=1800,100 x estimate,
+R2a:decider-flash,4.583333333333334,2.9060053048341095,6.4802757248559235,accuracy points,confirmed,experiments/results/run5_primary.csv,model=decider-flash; test=R2a; n=1800,100 x estimate,
+R2a:luna-decisions,10.512371336959935,8.009190108711344,13.194728635247554,accuracy points,confirmed,experiments/results/run5_primary.csv,model=luna-decisions; test=R2a; n=1786,100 x estimate,
+R2a:ms-decision-1,2.5277777777777777,0.764520759635328,4.501992790011859,accuracy points,confirmed,experiments/results/run5_primary.csv,model=ms-decision-1; test=R2a; n=1800,100 x estimate,
+R2a:d1-ultra,2.638888888888889,0.20442501676400823,5.0679113848535495,accuracy points,confirmed,experiments/results/run5_primary.csv,model=d1-ultra; test=R2a; n=1800,100 x estimate,
+R2a:kev-4b,9.916666666666666,7.312998915647133,12.577502231242278,accuracy points,confirmed,experiments/results/run5_primary.csv,model=kev-4b; test=R2a; n=1800,100 x estimate,
+R2a:solar-decide,,,,accuracy points,not confirmed,experiments/results/run5_primary.csv,model=solar-decide; test=R2a,100 x estimate,no response: pilot failed; counts as not confirmed
+R2b:jev-1.13,-60.564716182693715,-65.22099473002505,-55.97672516628109,accuracy points,reference (Jev 1.13 on the same items),experiments/results/run5_primary.csv,"model=d1-ultra; test=R2b; columns ref_jev113_estimate, ref_jev113_ci90",100 x estimate,
+R2b:jev-1.14,-67.33333333333333,-72.96594370836095,-61.77241205218304,accuracy points,confirmed (harm),experiments/results/run5_primary.csv,model=jev-1.14; test=R2b; n=300,100 x estimate,
+R2b:decider,-21.253465635488105,-26.09774585909756,-16.133495073367275,accuracy points,confirmed (harm),experiments/results/run5_primary.csv,model=decider; test=R2b; n=498,100 x estimate,
+R2b:decider-flash,-25.75027968286395,-31.01313580023396,-20.63834495320822,accuracy points,confirmed (harm),experiments/results/run5_primary.csv,model=decider-flash; test=R2b; n=498,100 x estimate,
+R2b:luna-decisions,-25.634169079044206,-30.43579050950126,-20.700968058966765,accuracy points,confirmed (harm),experiments/results/run5_primary.csv,model=luna-decisions; test=R2b; n=496,100 x estimate,
+R2b:ms-decision-1,-27.698331630915902,-32.666391593425246,-22.77232790830637,accuracy points,confirmed (harm),experiments/results/run5_primary.csv,model=ms-decision-1; test=R2b; n=498,100 x estimate,
+R2b:d1-ultra,-40.64156816965806,-46.62202359297003,-33.45752386996036,accuracy points,confirmed (harm),experiments/results/run5_primary.csv,model=d1-ultra; test=R2b; n=498,100 x estimate,
+R2b:kev-4b,-24.928255265333917,-28.9335322302467,-21.07077510491376,accuracy points,confirmed (harm),experiments/results/run5_primary.csv,model=kev-4b; test=R2b; n=498,100 x estimate,
+R2b:solar-decide,,,,accuracy points,not confirmed,experiments/results/run5_primary.csv,model=solar-decide; test=R2b,100 x estimate,no response: pilot failed; counts as not confirmed

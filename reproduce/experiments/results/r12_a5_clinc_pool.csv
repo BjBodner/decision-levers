@@ -1,0 +1,7 @@
+analysis,check,n_classes,pool_total,per_class_min,per_class_max,classes_below_80,classes_above_80,value,pool_per_class_label,abs_diff_to_E4,classes_with_100
+"EXPLORATORY (post hoc, round 12)","Run 1 CLINC150 pool as seen by the Gate namespace (ns.pool(P=100)), r10 extract",150,11767,68,80,67,0,,,,
+"EXPLORATORY (post hoc, round 12)",gate_run_meta.json datasets.clinc.pool_size,,,,,,,11767,,,
+"EXPLORATORY (post hoc, round 12)","E4 accuracy, gate_exploratory.csv (row labelled pool_per_class=100)",,,,,,,0.961963,100,,
+"EXPLORATORY (post hoc, round 12)","dense LR C=10 refit on the 80/class pool (r10_lr.pkl 'c10'), all 4,443 items",,,,,,,0.961963,,0.0,
+"EXPLORATORY (post hoc, round 12)",public.clinc_pool(per_class=100): train rows per class available outside the dev zone,,12000,68,88,,,,,,0
+"EXPLORATORY (post hoc, round 12)",public.clinc_pool(per_class=80) texts == Run 1 Gate pool texts (order included),,,,,,,True,,,

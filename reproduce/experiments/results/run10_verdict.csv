@@ -1,0 +1,9 @@
+technique,desc,models,closed_mean_pts,open_mean_pts,joint_rejections_open_gt_closed,joint_rejections_closed_gt_open,leakage_sensitive,holds_closed_models,sign_flips
+D1,Retrieved kNN-20 examples vs bare,7,1.678479,1.927731,0,0,False,4,0
+D2,Cryptic ids vs readable names,7,-82.192422,-83.40219,0,0,False,7,0
+D3,Three wrong labels vs three correct (display),7,-28.027318,-24.974869,0,1,False,7,0
+D4,"One rival vs distinct rivals (k = 2, 3)",7,-4.923558,-7.573962,0,3,True,6,1
+D5,30% confusable pool noise vs clean pool,7,-13.333573,-11.826695,1,0,False,7,0
+N1,Descriptions on readable names vs names,7,7.565403,1.115183,0,2,True,,0
+N2,True class shares stated vs none,7,0.06965,0.497043,0,0,False,,0
+N3,Persona and politeness wrappers vs bare,7,-0.632408,0.063089,0,0,False,,0

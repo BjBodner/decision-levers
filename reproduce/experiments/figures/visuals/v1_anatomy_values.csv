@@ -1,0 +1,4 @@
+key,value,ci_lo,ci_hi,unit,status,source_file,source_locator,formula
+we_flag_n_options,77.0,,,count,descriptive,paper/worked_examples/flagship_banking77.json,len(requests.1_bare.wire_request.questions.q.criteria),
+we_flag_2_retrieved_examples:p:apple_pay_or_google_pay,0.99,,,probability,descriptive,paper/worked_examples/flagship_banking77.json,requests.2_retrieved_examples.probabilities['apple_pay_or_google_pay'],
+we_flag_2_retrieved_examples:p:top_up_failed,0.01,,,probability,descriptive,paper/worked_examples/flagship_banking77.json,requests.2_retrieved_examples.probabilities['top_up_failed'],

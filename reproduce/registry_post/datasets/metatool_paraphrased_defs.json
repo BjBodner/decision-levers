@@ -1,0 +1,31 @@
+{
+ "_meta": {
+  "purpose": "Round 10 batch 4, b3a (reviewer R2-2): MetaTool tool definitions written AWAY from the original big_tool_des.json wording, to test whether the Gate T7 definition gain depends on text copied from the source that also generated the queries.",
+  "author": "Claude (coordinator's stage-writing agent), 2026-11-08, one sitting, before any b3 request was sent",
+  "procedure": "Hand-written from the 20 original tool descriptions ONLY (printed by datasets.prod_ext._raw_metatool, queries discarded unread). Rules: (1) say what the tool is for in plain words; (2) do not reuse any content word of the original description or of the tool name, nor its obvious inflections (e.g. rent/renting, register/registration, question/questions); (3) one sentence, at most about 25 words; (4) no other tool's name. Stop words and very generic verbs (for, a, the, and, user) are allowed. Token overlap with the original is computed and printed by stages/r10_batch4.py b3 --dry (content-token Jaccard after a light stemmer).",
+  "location_note": "Kept OUTSIDE registry/ on purpose: scripts/freeze_manifest.py --verify fails when any file is ADDED under registry/, which would make stages/gate.py refuse --analyze.",
+  "keys": "readable MetaTool tool names (prod_ext.metatool opts); the cryptic variant maps them through dev['rename']"
+ },
+ "definitions": {
+  "ChartTool": "Turns numbers or relationships supplied in the conversation into a plotted figure such as bars, lines, pies or a network picture.",
+  "CourseTool": "Recommends classes and study programmes from online education companies, including language practice and timetables of open lectures at colleges.",
+  "FinanceTool": "Reports market prices and money matters as they happen: share quotes, crypto coin values and investment commentary.",
+  "HousePurchasingTool": "Helps someone who wants to buy a home: mortgages, properties listed for sale, asking prices and the steps to become an owner.",
+  "HouseRentingTool": "Helps someone who wants a home to lease rather than own: flats to let, monthly lease costs, tenancy terms and landlord matters.",
+  "JobTool": "Supports an employment search: open vacancies, preparing for hiring conversations and improving a CV.",
+  "MusicTool": "Finds songs and artists, assembles listening queues and tells which tracks are popular right now.",
+  "NewsTool": "Supplies current headlines and reporting on what is happening in politics, business and society worldwide.",
+  "PDF&URLTool": "Reads an uploaded document or an online address the user points to and answers about its text, citing where each answer was found.",
+  "ProductSearch": "Shopping assistant that suggests items to buy matching a stated budget, brand or feature wish list.",
+  "RepoTool": "Locates open-source software repositories on hosting sites, explains how a codebase is organised and offers short programming fixes.",
+  "ResearchFinder": "Looks up scholarly articles and publications on a given scientific subject.",
+  "ResearchHelper": "Goes past locating scholarly literature: builds concept diagrams, replies to follow-up queries about a study and saves output in a chosen layout.",
+  "SEOTool": "Measures how well a web site ranks in search engines and suggests keyword and visibility improvements.",
+  "TripAdviceTool": "Suggests things to see and do at a destination, sightseeing ideas and places to stay, to make a holiday more interesting.",
+  "TripTool": "Reserves lodging at reduced prices and arranges getting from place to place, such as flights and rooms for a journey.",
+  "URLTool": "Looks up who owns a web address, checks whether a site name is still free and helps claim a new one.",
+  "VideoSummarizeTool": "Condenses a clip from a streaming site into its key points and replies to queries about what was said or shown in it.",
+  "WeatherTool": "Gives forecasts and current conditions such as temperature, rain and wind for a location.",
+  "WebsiteTool": "Builds and launches a web presence and puts new pages or posts online."
+ }
+}

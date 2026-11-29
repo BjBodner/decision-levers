@@ -1,0 +1,9 @@
+dataset,side,technique,desc,effect_pts,lo_pts,hi_pts,p_two_wcr,n_items,classes,treat_acc,ctrl_acc
+metatool,open,E1,One-word vs two-word names,-10.651629,-17.671903,-3.896046,0.0104,399,20,63.909774,74.561404
+metatool,open,E2,Two-word + description vs two-word,10.651629,4.048991,17.226497,0.0044,399,20,85.213033,74.561404
+metatool,open,E3,Two-word vs original names,-1.503759,-4.284329,1.209234,0.4402,399,20,74.561404,76.065163
+metatool,open,E4,Ids + description vs names + description,-0.75188,-2.636764,1.100938,0.5116,399,20,83.709273,84.461153
+opsdeck24,closed,E1,One-word (function word) vs two-word names,0.4,-3.350008,4.178184,0.8604,1000,24,69.8,69.4
+opsdeck24,closed,E2,Two-word + description vs two-word,25.0,14.163838,35.759363,0.0002,1000,24,94.4,69.4
+opsdeck24,closed,E5,One-word (brand word) vs two-word names,-63.65,-74.548297,-52.871903,0.0002,1000,24,5.75,69.4
+opsdeck24,closed,E4,Ids + description vs names + description,0.0,-0.387102,0.393676,1.0,1000,24,94.4,94.4

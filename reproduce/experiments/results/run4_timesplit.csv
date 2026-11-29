@@ -1,0 +1,51 @@
+test,exp,analysis,n_items,accuracy,macro_f1,worst_class_recall,accuracy_ci90,macro_f1_ci90,worst_class_recall_ci90,accuracy_p_sup,macro_f1_p_sup,worst_class_recall_p_sup,class,n_gold,pool_count,recall
+TS_bare,TS,"time split, system (group clusters)",2000,0.76825,0.7429727250474694,0.6821305841924399,"[0.7533577759923397, 0.7835335335335336]","[0.7251431365882087, 0.7594364045281321]","[0.6402738130221234, 0.7048654053788772]",,,,,,,
+TS_prompt,TS,"time split, system (group clusters)",2000,0.76875,0.7431284098153108,0.7036082474226804,"[0.7538691962056915, 0.7847500000000001]","[0.7247733167838205, 0.7599916430580059]","[0.628041690300624, 0.7147893899666417]",,,,,,,
+TS_product,TS,"time split, system (group clusters)",2000,0.6597500000000001,0.614807827697927,0.1728395061728395,"[0.6425695311460023, 0.677452274833042]","[0.5943941214461476, 0.6349321300455388]","[0.10465116279069768, 0.24692084241103848]",,,,,,,
+TS_lr,TS,"time split, system (group clusters)",2000,0.4235,0.3451445365280943,0.012345679012345678,"[0.4052753232540735, 0.4419004987531172]","[0.32757691866526106, 0.3628237447413968]","[0.0, 0.03614457831325301]",,,,,,,
+TS_prompt_minus_bare,TS,"time split, contrast (group clusters)",2000,0.000500000000000056,0.00015568476784144636,0.021477663230240474,"[-0.006267794740848631, 0.007761642463695489]","[-0.006877126753354212, 0.007422736111163224]","[-0.026333333333333406, 0.032021382442063324]",0.4607696151924038,0.4752623688155922,0.3188405797101449,,,,
+TS_product_minus_prompt,TS,"time split, contrast (group clusters)",2000,-0.10899999999999999,-0.12832058211738384,-0.5307687412498409,"[-0.12245589706255146, -0.09479096174893635]","[-0.14634471629389276, -0.11027050754334411]","[-0.579279468485883, -0.43208985685689705]",1.0,1.0,1.0,,,,
+TS_lr_minus_prompt,TS,"time split, contrast (group clusters)",2000,-0.34525000000000006,-0.3979838732872165,-0.6912625684103346,"[-0.3655024161241863, -0.3244703595528959]","[-0.4188350616700153, -0.37491845739102414]","[-0.7063793058700774, -0.617283950617284]",1.0,1.0,1.0,,,,
+TS_product_minus_bare,TS,"time split, contrast (group clusters)",2000,-0.10849999999999993,-0.1281648973495424,-0.5092910780196004,"[-0.12181759125138886, -0.094260541032189]","[-0.14638033376451867, -0.10965249295082644]","[-0.5728550789438842, -0.4273799023309553]",1.0,1.0,1.0,,,,
+TS_product_minus_lr,TS,"time split, contrast (group clusters)",2000,0.23625000000000007,0.2696632911698327,0.16049382716049382,"[0.21853146853146854, 0.25412706353176595]","[0.24674800086815235, 0.29114098326222176]","[0.09523809523809523, 0.22972972972972971]",0.0004997501249375312,0.0004997501249375312,0.0004997501249375312,,,,
+TS_bare,TS,"time split, system (class clusters)",2000,0.76825,0.7429727250474694,0.6821305841924399,"[0.7208086979061342, 0.8359322033898305]","[0.6889563019128204, 0.8606603564436871]","[0.6821305841924399, 0.7319201995012469]",,,,,,,
+TS_prompt,TS,"time split, system (class clusters)",2000,0.76875,0.7431284098153108,0.7036082474226804,"[0.729120473022912, 0.8321064256542208]","[0.6934634313850607, 0.856926726959175]","[0.7036082474226804, 0.7176064939691588]",,,,,,,
+TS_product,TS,"time split, system (class clusters)",2000,0.6597500000000001,0.614807827697927,0.1728395061728395,"[0.5935130017569391, 0.7176544438736193]","[0.555853026963058, 0.7591327841959903]","[0.1728395061728395, 0.6030927835051547]",,,,,,,
+TS_lr,TS,"time split, system (class clusters)",2000,0.4235,0.3451445365280943,0.012345679012345678,"[0.3034521129708181, 0.5127166404287714]","[0.26763435661177704, 0.4814858953704534]","[0.012345679012345678, 0.11695906432748537]",,,,,,,
+TS_prompt_minus_bare,TS,"time split, contrast (class clusters)",2000,0.000500000000000056,0.00015568476784144636,0.021477663230240474,"[-0.012873025393017379, 0.01361968536196541]","[-0.011510984711320065, 0.009937618088259437]","[-0.01733321018441547, 0.021477663230240474]",0.5167416291854073,0.47926036981509246,0.351824087956022,,,,
+TS_product_minus_prompt,TS,"time split, contrast (class clusters)",2000,-0.10899999999999999,-0.12832058211738384,-0.5307687412498409,"[-0.19183286503786687, -0.05629229023334999]","[-0.2221427813459908, -0.060332687876289426]","[-0.5432098765432098, -0.10051546391752564]",0.9995002498750625,1.0,1.0,,,,
+TS_lr_minus_prompt,TS,"time split, contrast (class clusters)",2000,-0.34525000000000006,-0.3979838732872165,-0.6912625684103346,"[-0.5029552001212856, -0.22968492742634308]","[-0.5523598188098973, -0.2779749098794452]","[-0.7037037037037037, -0.586649183095195]",1.0,1.0,1.0,,,,
+TS_product_minus_bare,TS,"time split, contrast (class clusters)",2000,-0.10849999999999993,-0.1281648973495424,-0.5092910780196004,"[-0.19273444205503815, -0.05642030361709001]","[-0.2232669734364597, -0.06085055959842903]","[-0.5578799913795757, -0.07903780068728516]",1.0,1.0,1.0,,,,
+TS_product_minus_lr,TS,"time split, contrast (class clusters)",2000,0.23625000000000007,0.2696632911698327,0.16049382716049382,"[0.160824829608797, 0.33324145534729877]","[0.17470493017922079, 0.3595161835288208]","[0.16049382716049382, 0.5135135135135136]",0.0004997501249375312,0.0004997501249375312,0.0004997501249375312,,,,
+TS_recall_bare,TS,"time split, per-class recall",,,,,,,,,,,Checking or savings account,401,38,0.7319201995012469
+TS_recall_bare,TS,"time split, per-class recall",,,,,,,,,,,Credit card,399,31,0.8446115288220551
+TS_recall_bare,TS,"time split, per-class recall",,,,,,,,,,,Credit reporting or other personal consumer reports,59,594,0.847457627118644
+TS_recall_bare,TS,"time split, per-class recall",,,,,,,,,,,Debt collection,582,74,0.6821305841924399
+TS_recall_bare,TS,"time split, per-class recall",,,,,,,,,,,"Money transfer, virtual currency, or money service",196,43,0.7423469387755102
+TS_recall_bare,TS,"time split, per-class recall",,,,,,,,,,,Mortgage,171,5,0.9444444444444444
+TS_recall_bare,TS,"time split, per-class recall",,,,,,,,,,,"Payday loan, title loan, personal loan, or advance loan",81,7,0.7345679012345678
+TS_recall_bare,TS,"time split, per-class recall",,,,,,,,,,,Vehicle loan or lease,111,8,0.8333333333333333
+TS_recall_prompt,TS,"time split, per-class recall",,,,,,,,,,,Checking or savings account,401,38,0.7219451371571073
+TS_recall_prompt,TS,"time split, per-class recall",,,,,,,,,,,Credit card,399,31,0.8245614035087718
+TS_recall_prompt,TS,"time split, per-class recall",,,,,,,,,,,Credit reporting or other personal consumer reports,59,594,0.923728813559322
+TS_recall_prompt,TS,"time split, per-class recall",,,,,,,,,,,Debt collection,582,74,0.7036082474226804
+TS_recall_prompt,TS,"time split, per-class recall",,,,,,,,,,,"Money transfer, virtual currency, or money service",196,43,0.7372448979591837
+TS_recall_prompt,TS,"time split, per-class recall",,,,,,,,,,,Mortgage,171,5,0.9502923976608186
+TS_recall_prompt,TS,"time split, per-class recall",,,,,,,,,,,"Payday loan, title loan, personal loan, or advance loan",81,7,0.7160493827160493
+TS_recall_prompt,TS,"time split, per-class recall",,,,,,,,,,,Vehicle loan or lease,111,8,0.8108108108108107
+TS_recall_product,TS,"time split, per-class recall",,,,,,,,,,,Checking or savings account,401,38,0.729426433915212
+TS_recall_product,TS,"time split, per-class recall",,,,,,,,,,,Credit card,399,31,0.7218045112781954
+TS_recall_product,TS,"time split, per-class recall",,,,,,,,,,,Credit reporting or other personal consumer reports,59,594,0.9491525423728814
+TS_recall_product,TS,"time split, per-class recall",,,,,,,,,,,Debt collection,582,74,0.6030927835051547
+TS_recall_product,TS,"time split, per-class recall",,,,,,,,,,,"Money transfer, virtual currency, or money service",196,43,0.7244897959183674
+TS_recall_product,TS,"time split, per-class recall",,,,,,,,,,,Mortgage,171,5,0.6432748538011696
+TS_recall_product,TS,"time split, per-class recall",,,,,,,,,,,"Payday loan, title loan, personal loan, or advance loan",81,7,0.1728395061728395
+TS_recall_product,TS,"time split, per-class recall",,,,,,,,,,,Vehicle loan or lease,111,8,0.5945945945945946
+TS_recall_lr,TS,"time split, per-class recall",,,,,,,,,,,Checking or savings account,401,38,0.5860349127182045
+TS_recall_lr,TS,"time split, per-class recall",,,,,,,,,,,Credit card,399,31,0.3659147869674185
+TS_recall_lr,TS,"time split, per-class recall",,,,,,,,,,,Credit reporting or other personal consumer reports,59,594,0.9661016949152542
+TS_recall_lr,TS,"time split, per-class recall",,,,,,,,,,,Debt collection,582,74,0.4415807560137457
+TS_recall_lr,TS,"time split, per-class recall",,,,,,,,,,,"Money transfer, virtual currency, or money service",196,43,0.6224489795918368
+TS_recall_lr,TS,"time split, per-class recall",,,,,,,,,,,Mortgage,171,5,0.11695906432748537
+TS_recall_lr,TS,"time split, per-class recall",,,,,,,,,,,"Payday loan, title loan, personal loan, or advance loan",81,7,0.012345679012345678
+TS_recall_lr,TS,"time split, per-class recall",,,,,,,,,,,Vehicle loan or lease,111,8,0.08108108108108109

@@ -1,0 +1,13 @@
+analysis,dataset,n,n_toxic,system,metric,estimate,ci90_lo,ci90_hi,knn20_minus_this,diff_ci90_lo,diff_ci90_hi
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,166,bare Jev,recall_at_precision_0.9,0.241,0.1214,0.3694,0.2892,0.1197,0.4229
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,166,bare Jev,average_precision,0.7354,0.6767,0.7883,0.1122,0.0815,0.1452
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,166,bare Jev,auroc,0.9603,0.9459,0.9741,0.0195,0.0104,0.0297
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,166,dense kNN-20 Jev,recall_at_precision_0.9,0.5301,0.3613,0.6573,,,
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,166,dense kNN-20 Jev,average_precision,0.8477,0.8027,0.8862,,,
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,166,dense kNN-20 Jev,auroc,0.9798,0.9694,0.9886,,,
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,166,tuned dense LR (prior-corrected),recall_at_precision_0.9,0.0602,0.026,0.2792,0.4699,0.2234,0.5819
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,166,tuned dense LR (prior-corrected),average_precision,0.6197,0.5547,0.6817,0.228,0.1636,0.2883
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,166,tuned dense LR (prior-corrected),auroc,0.9455,0.9324,0.9574,0.0343,0.0194,0.0487
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,166,frozen dense vote,recall_at_precision_0.9,0.1265,0.0786,0.2424,0.4036,0.1988,0.5198
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,166,frozen dense vote,average_precision,0.5158,0.4468,0.5839,0.3318,0.2633,0.3975
+"EXPLORATORY (post hoc, round 10)",toxicchat,2600,166,frozen dense vote,auroc,0.916,0.8998,0.931,0.0638,0.0471,0.0815

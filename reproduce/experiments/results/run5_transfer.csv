@@ -1,0 +1,5 @@
+test,N_models,threshold,confirmed_on,opposite_on,point_estimate_on_jev_side,verdict
+R1,7,5,"[""d1-ultra"", ""decider"", ""decider-flash"", ""ms-decision-1""]",[],"[""d1-ultra"", ""decider"", ""decider-flash"", ""kev-4b"", ""luna-decisions"", ""ms-decision-1""]",partially transfers
+R2a,7,5,"[""d1-ultra"", ""decider"", ""decider-flash"", ""kev-4b"", ""luna-decisions"", ""ms-decision-1""]",[],"[""d1-ultra"", ""decider"", ""decider-flash"", ""kev-4b"", ""luna-decisions"", ""ms-decision-1""]",transfers
+R2b,7,5,"[""d1-ultra"", ""decider"", ""decider-flash"", ""kev-4b"", ""luna-decisions"", ""ms-decision-1""]",[],"[""d1-ultra"", ""decider"", ""decider-flash"", ""kev-4b"", ""luna-decisions"", ""ms-decision-1""]",transfers
+R2c,7,5,"[""d1-ultra"", ""decider"", ""decider-flash"", ""kev-4b"", ""luna-decisions"", ""ms-decision-1""]",[],"[""d1-ultra"", ""decider"", ""decider-flash"", ""kev-4b"", ""luna-decisions"", ""ms-decision-1""]",transfers

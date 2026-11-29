@@ -1,0 +1,45 @@
+element,model,value_pts,ci90_lo_pts,ci90_hi_pts,status,source_file,source_line,source_columns,formula
+bar + big number: Define cryptic option names,6 other APIs (random effects),78.65,71.92,85.37,exploratory summary (round 17) of per-model confirmed tests,experiments/results/r17_run5_mixed.csv,10,"pooled_effect_pts, ci90_random_effects_pts (t, M-1 df)",printed as +79
+dot: Define cryptic option names,Jev 1.13,81.0,75.81,85.7,reference,experiments/results/run5_primary.csv,5,"ref_jev113_estimate, ref_jev113_ci90",
+dot: Define cryptic option names,Jev 1.14,81.5,74.92,87.63,confirmed,experiments/results/run5_primary.csv,17,"estimate, ci90_lo, ci90_hi, decision",
+dot: Define cryptic option names,Perplexity Decider v1.2,82.0,77.0,87.03,confirmed,experiments/results/run5_primary.csv,9,"estimate, ci90_lo, ci90_hi, decision",
+dot: Define cryptic option names,Perplexity Decider Flash,80.88,74.89,86.19,confirmed,experiments/results/run5_primary.csv,13,"estimate, ci90_lo, ci90_hi, decision",
+dot: Define cryptic option names,OpenAI Decisions,75.0,68.89,81.22,confirmed,experiments/results/run5_primary.csv,25,"estimate, ci90_lo, ci90_hi, decision",
+dot: Define cryptic option names,Microsoft-Decision-1,81.75,76.3,86.76,confirmed,experiments/results/run5_primary.csv,29,"estimate, ci90_lo, ci90_hi, decision",
+dot: Define cryptic option names,Liquid d1-ultra,81.0,75.25,85.95,confirmed,experiments/results/run5_primary.csv,5,"estimate, ci90_lo, ci90_hi, decision",
+dot: Define cryptic option names,Kev-4B,71.25,65.51,76.91,confirmed,experiments/results/run5_primary.csv,21,"estimate, ci90_lo, ci90_hi, decision",
+count: Define cryptic option names,7 other APIs,6,,,transfers,experiments/results/run5_transfer.csv,5,"confirmed_on (count), verdict",Solar Decide (failed pilot) counts as not confirmed
+bar + big number: Add retrieved examples,6 other APIs (random effects),5.64,2.02,9.26,exploratory summary (round 17) of per-model confirmed tests,experiments/results/r17_run5_mixed.csv,6,"pooled_effect_pts, ci90_random_effects_pts (t, M-1 df)",printed as +6
+dot: Add retrieved examples,Jev 1.13,8.0,5.68,10.23,reference,experiments/results/run5_primary.csv,3,"ref_jev113_estimate, ref_jev113_ci90",
+dot: Add retrieved examples,Jev 1.14,8.44,5.89,11.11,confirmed,experiments/results/run5_primary.csv,15,"estimate, ci90_lo, ci90_hi, decision",
+dot: Add retrieved examples,Perplexity Decider v1.2,3.64,1.76,5.93,confirmed,experiments/results/run5_primary.csv,7,"estimate, ci90_lo, ci90_hi, decision",
+dot: Add retrieved examples,Perplexity Decider Flash,4.58,2.91,6.48,confirmed,experiments/results/run5_primary.csv,11,"estimate, ci90_lo, ci90_hi, decision",
+dot: Add retrieved examples,OpenAI Decisions,10.51,8.01,13.19,confirmed,experiments/results/run5_primary.csv,23,"estimate, ci90_lo, ci90_hi, decision",
+dot: Add retrieved examples,Microsoft-Decision-1,2.53,0.76,4.5,confirmed,experiments/results/run5_primary.csv,27,"estimate, ci90_lo, ci90_hi, decision",
+dot: Add retrieved examples,Liquid d1-ultra,2.64,0.2,5.07,confirmed,experiments/results/run5_primary.csv,3,"estimate, ci90_lo, ci90_hi, decision",
+dot: Add retrieved examples,Kev-4B,9.92,7.31,12.58,confirmed,experiments/results/run5_primary.csv,19,"estimate, ci90_lo, ci90_hi, decision",
+count: Add retrieved examples,7 other APIs,6,,,transfers,experiments/results/run5_transfer.csv,3,"confirmed_on (count), verdict",Solar Decide (failed pilot) counts as not confirmed
+bar + big number: Relabel 3 examples wrongly,6 other APIs (random effects),-27.65,-34.57,-20.73,exploratory summary (round 17) of per-model confirmed tests,experiments/results/r17_run5_mixed.csv,8,"pooled_effect_pts, ci90_random_effects_pts (t, M-1 df)",printed as −28
+dot: Relabel 3 examples wrongly,Jev 1.13,-60.56,-65.22,-55.98,reference,experiments/results/run5_primary.csv,4,"ref_jev113_estimate, ref_jev113_ci90",
+dot: Relabel 3 examples wrongly,Jev 1.14,-67.33,-72.97,-61.77,confirmed (harm),experiments/results/run5_primary.csv,16,"estimate, ci90_lo, ci90_hi, decision",
+dot: Relabel 3 examples wrongly,Perplexity Decider v1.2,-21.25,-26.1,-16.13,confirmed (harm),experiments/results/run5_primary.csv,8,"estimate, ci90_lo, ci90_hi, decision",
+dot: Relabel 3 examples wrongly,Perplexity Decider Flash,-25.75,-31.01,-20.64,confirmed (harm),experiments/results/run5_primary.csv,12,"estimate, ci90_lo, ci90_hi, decision",
+dot: Relabel 3 examples wrongly,OpenAI Decisions,-25.63,-30.44,-20.7,confirmed (harm),experiments/results/run5_primary.csv,24,"estimate, ci90_lo, ci90_hi, decision",
+dot: Relabel 3 examples wrongly,Microsoft-Decision-1,-27.7,-32.67,-22.77,confirmed (harm),experiments/results/run5_primary.csv,28,"estimate, ci90_lo, ci90_hi, decision",
+dot: Relabel 3 examples wrongly,Liquid d1-ultra,-40.64,-46.62,-33.46,confirmed (harm),experiments/results/run5_primary.csv,4,"estimate, ci90_lo, ci90_hi, decision",
+dot: Relabel 3 examples wrongly,Kev-4B,-24.93,-28.93,-21.07,confirmed (harm),experiments/results/run5_primary.csv,20,"estimate, ci90_lo, ci90_hi, decision",
+count: Relabel 3 examples wrongly,7 other APIs,6,,,transfers,experiments/results/run5_transfer.csv,4,"confirmed_on (count), verdict",Solar Decide (failed pilot) counts as not confirmed
+bar: wrong examples in a separate block (one-rival penalty),Jev 1.13,-6.77,-7.87,-5.73,confirmed,experiments/results/run6_primary.csv,3,"estimate, ci90_lo, ci90_hi, decision",
+bar: wrong examples inside the option descriptions (one-rival penalty),Jev 1.13,-13.2,-14.74,-11.72,secondary (cached Run 4 arm A); the A - B difference is P3,experiments/results/run6_secondary.csv,19,"estimate, ci90_lo, ci90_hi (scheme = class)",
+big number: x2 inside a description,Jev 1.13,1.95,,,derived ratio,derived,experiments/results/run6_secondary.csv:19 / experiments/results/run6_primary.csv:3,estimate / estimate,-13.20 / -6.77
+"support: excess inside descriptions (P3, confirmed)",Jev 1.13,6.42,4.95,7.88,interaction shown: the one-rival penalty,experiments/results/run6_primary.csv,4,"estimate, ci90_lo, ci90_hi, decision",not printed; licenses the filled marker
+caption: Run 7 E6a (excess from the rival's own description),Jev 1.13,7.4,5.52,9.33,confirmed,experiments/results/run7_primary.csv,4,"estimate, ci90_lo, ci90_hi, decision",caption only
+bar + big number: stale class shares,Jev 1.13,-11.53,-20.37,-1.35,observed (item-level only),experiments/results/run7_primary.csv,6,"estimate, ci90_lo, ci90_hi, decision",printed as −12
+aside: wording dot (and range ends),Jev 1.13,-0.37,,,reference,experiments/results/run5_primary.csv,2,"ref_jev113_estimate, ref_jev113_ci90",
+aside: wording dot (and range ends),Jev 1.14,-0.33,,,equivalent,experiments/results/run5_primary.csv,14,"estimate, ci90_lo, ci90_hi, decision",
+aside: wording dot (and range ends),Perplexity Decider v1.2,-0.3,,,equivalent,experiments/results/run5_primary.csv,6,"estimate, ci90_lo, ci90_hi, decision",
+aside: wording dot (and range ends),Perplexity Decider Flash,-0.05,,,equivalent,experiments/results/run5_primary.csv,10,"estimate, ci90_lo, ci90_hi, decision",
+aside: wording dot (and range ends),OpenAI Decisions,-1.39,,,inconclusive,experiments/results/run5_primary.csv,22,"estimate, ci90_lo, ci90_hi, decision","range end, printed as −1.4"
+aside: wording dot (and range ends),Microsoft-Decision-1,-0.08,,,equivalent,experiments/results/run5_primary.csv,26,"estimate, ci90_lo, ci90_hi, decision",
+aside: wording dot (and range ends),Liquid d1-ultra,0.25,,,equivalent,experiments/results/run5_primary.csv,2,"estimate, ci90_lo, ci90_hi, decision",
+aside: wording dot (and range ends),Kev-4B,0.53,,,inconclusive,experiments/results/run5_primary.csv,18,"estimate, ci90_lo, ci90_hi, decision","range end, printed as +0.5"

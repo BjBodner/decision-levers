@@ -1,0 +1,94 @@
+set,target,predictor,n_datasets,spearman,lo90,hi90,p_perm,loo_mae_rank_fit,loo_mae_intercept_only,loo_mae_ratio
+primary (20 units),share_errors_removed_Pmax,log2_K,20,0.608,0.273,0.834,0.003,0.1944,0.2282,0.852
+primary (20 units),share_errors_removed_Pmax,bare_acc,20,0.423,0.072,0.674,0.062,0.2115,0.2282,0.927
+primary (20 units),share_errors_removed_Pmax,median_words,20,-0.618,-0.856,-0.264,0.0035,0.1868,0.2282,0.819
+primary (20 units),share_errors_removed_Pmax,cryptic,20,0.672,0.38,0.819,0.0,0.1407,0.2282,0.616
+primary (20 units),share_errors_removed_Pmax,majority_share,20,-0.575,-0.818,-0.189,0.0115,0.1893,0.2282,0.83
+primary (20 units),share_errors_removed_Pmax,neardup_share,20,0.338,-0.07,0.729,0.149,0.2165,0.2282,0.949
+primary (20 units),share_errors_removed_Pmax,top1_sim_mean,20,0.49,0.06,0.815,0.0355,0.1828,0.2282,0.801
+primary (20 units),share_errors_removed_Pmax,agree20_mean,20,0.242,-0.131,0.568,0.316,0.2187,0.2282,0.958
+primary (20 units),share_errors_removed_P5,log2_K,16,0.18,-0.265,0.543,0.4985,0.1236,0.1185,1.043
+primary (20 units),share_errors_removed_P5,bare_acc,16,0.082,-0.382,0.554,0.7805,0.1274,0.1185,1.076
+primary (20 units),share_errors_removed_P5,median_words,16,-0.374,-0.658,0.04,0.161,0.1158,0.1185,0.977
+primary (20 units),share_errors_removed_P5,cryptic,16,0.42,0.421,0.683,0.1315,0.1089,0.1185,0.919
+primary (20 units),share_errors_removed_P5,majority_share,16,-0.188,-0.627,0.278,0.4875,0.1259,0.1185,1.063
+primary (20 units),share_errors_removed_P5,neardup_share,16,0.101,-0.312,0.496,0.701,0.1246,0.1185,1.052
+primary (20 units),share_errors_removed_P5,top1_sim_mean,16,0.05,-0.43,0.507,0.8475,0.1289,0.1185,1.088
+primary (20 units),share_errors_removed_P5,agree20_mean,16,0.268,-0.177,0.628,0.3135,0.131,0.1185,1.106
+primary (20 units),gain_Pmax_pts,log2_K,20,0.746,0.565,0.85,0.0,3.6765,4.8997,0.75
+primary (20 units),gain_Pmax_pts,bare_acc,20,-0.138,-0.455,0.224,0.554,5.1775,4.8997,1.057
+primary (20 units),gain_Pmax_pts,median_words,20,-0.566,-0.75,-0.239,0.0115,4.1827,4.8997,0.854
+primary (20 units),gain_Pmax_pts,cryptic,20,0.585,0.34,0.764,0.003,4.0594,4.8997,0.829
+primary (20 units),gain_Pmax_pts,majority_share,20,-0.673,-0.824,-0.416,0.002,3.8639,4.8997,0.789
+primary (20 units),gain_Pmax_pts,neardup_share,20,0.318,-0.104,0.671,0.16,4.8395,4.8997,0.988
+primary (20 units),gain_Pmax_pts,top1_sim_mean,20,0.547,0.164,0.81,0.013,3.8201,4.8997,0.78
+primary (20 units),gain_Pmax_pts,agree20_mean,20,-0.183,-0.494,0.168,0.4295,5.0249,4.8997,1.026
+de-duplicated splits where available,share_errors_removed_Pmax,log2_K,20,0.57,0.216,0.813,0.011,0.2068,0.2275,0.909
+de-duplicated splits where available,share_errors_removed_Pmax,bare_acc,20,0.377,0.029,0.636,0.098,0.2225,0.2275,0.978
+de-duplicated splits where available,share_errors_removed_Pmax,median_words,20,-0.647,-0.86,-0.322,0.0025,0.1713,0.2275,0.753
+de-duplicated splits where available,share_errors_removed_Pmax,cryptic,20,0.672,0.38,0.813,0.0,0.135,0.2275,0.594
+de-duplicated splits where available,share_errors_removed_Pmax,majority_share,20,-0.533,-0.784,-0.155,0.0205,0.2003,0.2275,0.881
+de-duplicated splits where available,share_errors_removed_Pmax,neardup_share,20,0.422,-0.077,0.836,0.0635,0.1866,0.2275,0.821
+de-duplicated splits where available,share_errors_removed_Pmax,top1_sim_mean,20,0.469,0.027,0.786,0.0435,0.1962,0.2275,0.862
+de-duplicated splits where available,share_errors_removed_Pmax,agree20_mean,20,0.259,-0.131,0.576,0.27,0.2267,0.2275,0.996
+de-duplicated splits where available,share_errors_removed_P5,log2_K,16,0.012,-0.497,0.524,0.9725,0.1432,0.1326,1.08
+de-duplicated splits where available,share_errors_removed_P5,bare_acc,16,-0.141,-0.601,0.346,0.6055,0.1461,0.1326,1.102
+de-duplicated splits where available,share_errors_removed_P5,median_words,16,-0.482,-0.742,-0.108,0.0635,0.1101,0.1326,0.831
+de-duplicated splits where available,share_errors_removed_P5,cryptic,16,0.42,0.421,0.683,0.13,0.1237,0.1326,0.933
+de-duplicated splits where available,share_errors_removed_P5,majority_share,16,-0.068,-0.573,0.425,0.793,0.146,0.1326,1.101
+de-duplicated splits where available,share_errors_removed_P5,neardup_share,16,0.282,-0.215,0.717,0.2915,0.1448,0.1326,1.092
+de-duplicated splits where available,share_errors_removed_P5,top1_sim_mean,16,-0.135,-0.608,0.361,0.6145,0.1454,0.1326,1.096
+de-duplicated splits where available,share_errors_removed_P5,agree20_mean,16,0.041,-0.453,0.535,0.897,0.1421,0.1326,1.071
+de-duplicated splits where available,gain_Pmax_pts,log2_K,20,0.65,0.401,0.804,0.002,3.7953,5.1551,0.736
+de-duplicated splits where available,gain_Pmax_pts,bare_acc,20,-0.177,-0.512,0.165,0.4395,5.2744,5.1551,1.023
+de-duplicated splits where available,gain_Pmax_pts,median_words,20,-0.669,-0.818,-0.425,0.0015,4.0703,5.1551,0.79
+de-duplicated splits where available,gain_Pmax_pts,cryptic,20,0.585,0.34,0.758,0.0055,4.3144,5.1551,0.837
+de-duplicated splits where available,gain_Pmax_pts,majority_share,20,-0.533,-0.739,-0.228,0.018,4.043,5.1551,0.784
+de-duplicated splits where available,gain_Pmax_pts,neardup_share,20,0.302,-0.171,0.684,0.187,4.6366,5.1551,0.899
+de-duplicated splits where available,gain_Pmax_pts,top1_sim_mean,20,0.478,0.109,0.75,0.037,4.0527,5.1551,0.786
+de-duplicated splits where available,gain_Pmax_pts,agree20_mean,20,-0.168,-0.496,0.195,0.4445,5.2038,5.1551,1.009
+primary + metatool_c + b77_20s1 (selected),share_errors_removed_Pmax,log2_K,22,0.66,0.404,0.824,0.0005,0.2093,0.2608,0.802
+primary + metatool_c + b77_20s1 (selected),share_errors_removed_Pmax,bare_acc,22,0.127,-0.275,0.484,0.581,0.27,0.2608,1.035
+primary + metatool_c + b77_20s1 (selected),share_errors_removed_Pmax,median_words,22,-0.667,-0.829,-0.376,0.0005,0.192,0.2608,0.736
+primary + metatool_c + b77_20s1 (selected),share_errors_removed_Pmax,cryptic,22,0.756,0.534,0.856,0.0,0.1331,0.2608,0.511
+primary + metatool_c + b77_20s1 (selected),share_errors_removed_Pmax,majority_share,22,-0.646,-0.813,-0.355,0.002,0.1975,0.2608,0.757
+primary + metatool_c + b77_20s1 (selected),share_errors_removed_Pmax,neardup_share,22,0.241,-0.174,0.648,0.3045,0.2604,0.2608,0.999
+primary + metatool_c + b77_20s1 (selected),share_errors_removed_Pmax,top1_sim_mean,22,0.558,0.199,0.804,0.005,0.196,0.2608,0.752
+primary + metatool_c + b77_20s1 (selected),share_errors_removed_Pmax,agree20_mean,22,0.159,-0.217,0.505,0.465,0.2615,0.2608,1.003
+primary + metatool_c + b77_20s1 (selected),share_errors_removed_P5,log2_K,17,0.283,-0.128,0.636,0.2725,0.1692,0.1571,1.077
+primary + metatool_c + b77_20s1 (selected),share_errors_removed_P5,bare_acc,17,-0.098,-0.544,0.416,0.7155,0.173,0.1571,1.101
+primary + metatool_c + b77_20s1 (selected),share_errors_removed_P5,median_words,17,-0.434,-0.676,-0.076,0.0795,0.1612,0.1571,1.026
+primary + metatool_c + b77_20s1 (selected),share_errors_removed_P5,cryptic,17,0.559,0.41,0.743,0.0155,0.12,0.1571,0.764
+primary + metatool_c + b77_20s1 (selected),share_errors_removed_P5,majority_share,17,-0.294,-0.658,0.179,0.2425,0.171,0.1571,1.089
+primary + metatool_c + b77_20s1 (selected),share_errors_removed_P5,neardup_share,17,-0.006,-0.405,0.408,0.977,0.1645,0.1571,1.047
+primary + metatool_c + b77_20s1 (selected),share_errors_removed_P5,top1_sim_mean,17,0.147,-0.32,0.57,0.584,0.1648,0.1571,1.049
+primary + metatool_c + b77_20s1 (selected),share_errors_removed_P5,agree20_mean,17,0.15,-0.318,0.542,0.5415,0.1678,0.1571,1.068
+primary + metatool_c + b77_20s1 (selected),gain_Pmax_pts,log2_K,22,0.746,0.56,0.846,0.0,10.091,10.8835,0.927
+primary + metatool_c + b77_20s1 (selected),gain_Pmax_pts,bare_acc,22,-0.341,-0.636,0.015,0.1155,11.3491,10.8835,1.043
+primary + metatool_c + b77_20s1 (selected),gain_Pmax_pts,median_words,22,-0.608,-0.755,-0.356,0.004,9.9248,10.8835,0.912
+primary + metatool_c + b77_20s1 (selected),gain_Pmax_pts,cryptic,22,0.692,0.466,0.825,0.0005,9.1417,10.8835,0.84
+primary + metatool_c + b77_20s1 (selected),gain_Pmax_pts,majority_share,22,-0.701,-0.814,-0.505,0.0,9.9726,10.8835,0.916
+primary + metatool_c + b77_20s1 (selected),gain_Pmax_pts,neardup_share,22,0.223,-0.177,0.586,0.318,11.5706,10.8835,1.063
+primary + metatool_c + b77_20s1 (selected),gain_Pmax_pts,top1_sim_mean,22,0.589,0.258,0.804,0.0045,9.5899,10.8835,0.881
+primary + metatool_c + b77_20s1 (selected),gain_Pmax_pts,agree20_mean,22,-0.206,-0.496,0.147,0.3655,11.3295,10.8835,1.041
+without Banking77/CLINC (12 units),share_errors_removed_Pmax,log2_K,16,0.3,-0.196,0.741,0.248,0.1583,0.1473,1.074
+without Banking77/CLINC (12 units),share_errors_removed_Pmax,bare_acc,16,0.403,-0.054,0.719,0.118,0.1212,0.1473,0.822
+without Banking77/CLINC (12 units),share_errors_removed_Pmax,median_words,16,-0.265,-0.658,0.212,0.327,0.155,0.1473,1.052
+without Banking77/CLINC (12 units),share_errors_removed_Pmax,majority_share,16,-0.194,-0.642,0.271,0.448,0.158,0.1473,1.073
+without Banking77/CLINC (12 units),share_errors_removed_Pmax,neardup_share,16,0.175,-0.287,0.624,0.5195,0.15,0.1473,1.018
+without Banking77/CLINC (12 units),share_errors_removed_Pmax,top1_sim_mean,16,0.076,-0.458,0.604,0.77,0.1609,0.1473,1.092
+without Banking77/CLINC (12 units),share_errors_removed_Pmax,agree20_mean,16,0.144,-0.324,0.608,0.612,0.1484,0.1473,1.007
+without Banking77/CLINC (12 units),share_errors_removed_P5,log2_K,15,0.046,-0.403,0.475,0.8735,0.1025,0.0959,1.068
+without Banking77/CLINC (12 units),share_errors_removed_P5,bare_acc,15,0.175,-0.341,0.663,0.53,0.1041,0.0959,1.085
+without Banking77/CLINC (12 units),share_errors_removed_P5,median_words,15,-0.239,-0.53,0.134,0.4005,0.0966,0.0959,1.007
+without Banking77/CLINC (12 units),share_errors_removed_P5,majority_share,15,-0.014,-0.488,0.413,0.9725,0.1031,0.0959,1.075
+without Banking77/CLINC (12 units),share_errors_removed_P5,neardup_share,15,0.041,-0.4,0.496,0.8835,0.1029,0.0959,1.073
+without Banking77/CLINC (12 units),share_errors_removed_P5,top1_sim_mean,15,-0.111,-0.55,0.343,0.715,0.1059,0.0959,1.104
+without Banking77/CLINC (12 units),share_errors_removed_P5,agree20_mean,15,0.214,-0.266,0.609,0.446,0.1067,0.0959,1.112
+without Banking77/CLINC (12 units),gain_Pmax_pts,log2_K,16,0.679,0.419,0.816,0.004,3.0567,3.5007,0.873
+without Banking77/CLINC (12 units),gain_Pmax_pts,bare_acc,16,-0.259,-0.586,0.158,0.3425,3.6991,3.5007,1.057
+without Banking77/CLINC (12 units),gain_Pmax_pts,median_words,16,-0.288,-0.616,0.131,0.2735,3.6148,3.5007,1.033
+without Banking77/CLINC (12 units),gain_Pmax_pts,majority_share,16,-0.494,-0.709,-0.121,0.0545,3.1556,3.5007,0.901
+without Banking77/CLINC (12 units),gain_Pmax_pts,neardup_share,16,0.233,-0.266,0.666,0.371,3.5137,3.5007,1.004
+without Banking77/CLINC (12 units),gain_Pmax_pts,top1_sim_mean,16,0.279,-0.22,0.74,0.2815,3.4712,3.5007,0.992
+without Banking77/CLINC (12 units),gain_Pmax_pts,agree20_mean,16,-0.362,-0.653,0.069,0.1675,3.4682,3.5007,0.991

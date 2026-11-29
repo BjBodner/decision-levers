@@ -103,9 +103,9 @@ stating them by 1.3 and 2.0 points on development data (observed).
 ## 6. Names that say nothing (Do 2)
 
 - On MetaTool, one-word tool names cost 10.7 points against two-word names. On an invented catalogue (OpsDeck-24),
-  the function word alone (*Queue*) wasn't clearly worse than the full name (−1.5 [−7.0, +3.9]), but the brand
-  word alone (*Mossgate*) fell to 5.0% accuracy, close to the 2.1% of cryptic ids. **Secondary** (Run 9).
-- With vague or invented names, a one-line description added 10.7 points on MetaTool and 23.8 on the invented
+  the function word alone (*Queue*) wasn't clearly worse than the full name (+0.4 [−3.4, +4.2]), but the brand
+  word alone (*Mossgate*) fell to 5.8% accuracy, close to the 2.8% of cryptic ids. **Secondary** (Run 9).
+- With vague or invented names, a one-line description added 10.7 points on MetaTool and 25.0 on the invented
   catalogue (16.8 to 39.8 on six other models). On clear names it did little: −1.0 and −0.4 on CLINC150 and
   LEDGAR, so about 0. One more caveat: MetaTool's queries were generated from its own descriptions.
 - With a description on every option, ids came within a point of names (−0.8 and 0.0). But in a planned test on

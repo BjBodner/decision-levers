@@ -1,0 +1,22 @@
+analysis,run,test,kind,p_raw,p_holm_own_family,reject_own_family,decision_own_family,rank_joint,threshold_joint,p_holm_joint21,reject_joint21,p_bonferroni21,decision_changes
+"EXPLORATORY (post hoc, round 12)",Run 1,T1a,sup,5e-05,0.00075,True,confirmed,1,0.002381,0.00105,True,0.00105,False
+"EXPLORATORY (post hoc, round 12)",Run 1,T1b,sup,5e-05,0.00075,True,confirmed,2,0.0025,0.00105,True,0.00105,False
+"EXPLORATORY (post hoc, round 12)",Run 1,T1c,sup,5e-05,0.00075,True,confirmed,3,0.002632,0.00105,True,0.00105,False
+"EXPLORATORY (post hoc, round 12)",Run 1,T3a,sup,5e-05,0.00075,True,confirmed,4,0.002778,0.00105,True,0.00105,False
+"EXPLORATORY (post hoc, round 12)",Run 1,T3b,sup,5e-05,0.00075,True,confirmed,5,0.002941,0.00105,True,0.00105,False
+"EXPLORATORY (post hoc, round 12)",Run 1,T3c,sup,5e-05,0.00075,True,confirmed,6,0.003125,0.00105,True,0.00105,False
+"EXPLORATORY (post hoc, round 12)",Run 1,T4a,harm,5e-05,0.00075,True,confirmed (harm),7,0.003333,0.00105,True,0.00105,False
+"EXPLORATORY (post hoc, round 12)",Run 1,T4b,harm,5e-05,0.00075,True,confirmed (harm),8,0.003571,0.00105,True,0.00105,False
+"EXPLORATORY (post hoc, round 12)",Run 1,T5a,sup,5e-05,0.00075,True,confirmed,9,0.003846,0.00105,True,0.00105,False
+"EXPLORATORY (post hoc, round 12)",Run 1,T5b,sup,5e-05,0.00075,True,confirmed,10,0.004167,0.00105,True,0.00105,False
+"EXPLORATORY (post hoc, round 12)",Run 1,T7a,sup,5e-05,0.00075,True,confirmed,11,0.004545,0.00105,True,0.00105,False
+"EXPLORATORY (post hoc, round 12)",Run 2,G1c,noninf,5e-05,0.0003,True,non-inferior,12,0.005,0.00105,True,0.00105,False
+"EXPLORATORY (post hoc, round 12)",Run 2,G4a,sup,5e-05,0.0003,True,confirmed,13,0.005556,0.00105,True,0.00105,False
+"EXPLORATORY (post hoc, round 12)",Run 2,G5,noninf,5e-05,0.0003,True,non-inferior,14,0.00625,0.00105,True,0.00105,False
+"EXPLORATORY (post hoc, round 12)",Run 1,T6,tost,0.0001,0.00075,True,equivalent,15,0.007143,0.00105,True,0.0021,False
+"EXPLORATORY (post hoc, round 12)",Run 2,G2,sup,0.00015,0.00045,True,confirmed,16,0.008333,0.00105,True,0.00315,False
+"EXPLORATORY (post hoc, round 12)",Run 2,G4b,sup,0.0005,0.001,True,confirmed,17,0.01,0.0025,True,0.010499,False
+"EXPLORATORY (post hoc, round 12)",Run 1,T7b,noninf,0.0064,0.019199,True,non-inferior,18,0.0125,0.025599,True,0.134393,False
+"EXPLORATORY (post hoc, round 12)",Run 1,T8,tost,0.0087,0.019199,True,equivalent,19,0.016667,0.026099,True,0.182691,False
+"EXPLORATORY (post hoc, round 12)",Run 2,G3,sup,0.115044,0.115044,False,not confirmed,20,0.025,0.230088,False,1.0,False
+"EXPLORATORY (post hoc, round 12)",Run 1,T2,tost,0.9949,0.9949,False,not equivalent,21,0.05,0.9949,False,1.0,False

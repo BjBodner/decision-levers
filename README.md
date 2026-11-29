@@ -9,7 +9,18 @@ do's and don'ts, and the evaluation steps that tell a real effect from noise.
 
 **Rules of Thumb for Decision Models: What Makes Performance Better (or Worse)**, Benjamin Jacob Bodner
 (unaffiliated independent researcher). PDF: [paper/Rules_of_Thumb_for_Decision_Models.pdf](paper/Rules_of_Thumb_for_Decision_Models.pdf)
-(v28). An arXiv link will follow.
+(v29). An arXiv link will follow.
+
+## Reproduce the paper
+
+[`reproduce/`](reproduce/README.md) holds the research code behind every run (the `jev_prompt_lab` package, launch
+and freeze scripts), every analysis plan and SHA-256 freeze manifest, the analysis and figure scripts, the aggregate
+result tables (no per-item rows, no item text) and the exact version of every model used. Free checks need no key:
+`python reproduce/check_paper_numbers.py` compares 300 of the paper's numbers with those tables, and the package's
+tests run on a mock backend. Re-running the study needs your own API keys (the original spend was $95.26) and may
+give different numbers if a model has changed. Raw model outputs and caches are not released, and the four private
+synthetic datasets of Runs 9 and 10 stay private (hashes only); the code that generated them is included, so you can
+build fresh ones.
 
 ## What it found
 
@@ -20,7 +31,7 @@ model and four private synthetic datasets that no model can have seen (12 datase
 
 In short: benign wording wrappers (persona, politeness, capitals) stayed within 2 points. Information helped:
 retrieved labelled examples (6 to 11 points on Jev with balanced pools, less with realistic ones), and option names
-that say what the option does, plus a one-line description, when names are vague or invented (+10.7 to +23.8
+that say what the option does, plus a one-line description, when names are vague or invented (+10.7 to +25.0
 points on two tool catalogues, little on clear names). Wrong information hurt, most when the wrong labels all point
 at one rival. With 5 labels per class, put retrieved examples in the prompt. With 100, the prompt is still the
 default: combining one bare call with local models trailed it by 0.7 points in two tests, so we can't call it a
@@ -59,7 +70,7 @@ What each addition did to accuracy against the *bare call* (the same request wit
 paper's Figure 1b. On Jev 1.13, on Run 8's fresh CLINC150 and LEDGAR items at 100 labels per class: the same
 example for every text +1.7 (one fixed example per option, measured directly: +4.6 on CLINC150, −1.3 on LEDGAR),
 random pool examples +3.1, nearest pool examples +4.7 (long LEDGAR clauses gain less; over all three fresh
-datasets, MetaTool included, the planned test gave +7.7). A one-line description per option: +11 to +24 on two
+datasets, MetaTool included, the planned test gave +7.7). A one-line description per option: +11 to +25 on two
 tool catalogues with vague or invented names, about 0 on clear names (CLINC150, LEDGAR). Persona or polite wording:
 ≈ 0, within 2 points on Jev. A pool with 30% wrong labels cost about −13 against a clean pool, the mean of six
 other APIs (Jev 1.13 −7.0). Each row is the bare call plus one change, and the rows don't stack.
@@ -87,7 +98,7 @@ What the status words mean:
 | Rule | Evidence | Status | In this package |
 |---|---|---|---|
 | **Do 1.** Give it information it lacks, and test the gain on your model. | Retrieved examples on Jev: +5.9 to +11.2 with balanced pools, +7.7 on fresh items; in realistic pools +1.9 (natural shares, not shown) and +0.05 and +2.6 (time splits). 4 of 6 others on fresh items (pooled +1.1; Decider Flash −14.5), 3 of 6 on private data; two models failed on long texts | confirmed on Jev; partially transfers | `add_examples`; `examples/02` |
-| **Do 2.** Name options by what they do, and add a one-line description, above all for unfamiliar, invented or brand-like names. | On Jev: one-word names −10.7 and a description +10.7 (MetaTool); on invented names, brand-only names 5.0% and a description +23.8 (+16.8 to +39.8 on 6 others); on clear names about 0 (CLINC150 −1.0, LEDGAR −0.4). Ids with descriptions: within a point of names on Jev, not shown to be no more than 2 worse on fresh items (−2.3; shown on 1 of 6 others) | secondary; names vs ids not shown | `add_definitions`, `rename_to_ids`, `map_back`; `examples/03` |
+| **Do 2.** Name options by what they do, and add a one-line description, above all for unfamiliar, invented or brand-like names. | On Jev: one-word names −10.7 and a description +10.7 (MetaTool); on invented names, brand-only names 5.8% and a description +25.0 (+16.8 to +39.8 on 6 others); on clear names about 0 (CLINC150 −1.0, LEDGAR −0.4). Ids with descriptions: within a point of names on Jev, not shown to be no more than 2 worse on fresh items (−2.3; shown on 1 of 6 others) | secondary; names vs ids not shown | `add_definitions`, `rename_to_ids`, `map_back`; `examples/03` |
 | **Do 3.** Audit your pool's labels. | 30% confusable wrong labels: −7.0 on Jev, harm on 6 of 6 others (4 fell below their bare call); at 10%, Jev's examples still beat the bare call by 8.1; auditing 10% won back about 1 on Jev | confirmed harm; audit secondary | guidance only (`LabelledPool.with_wrong_labels` simulates uniform noise; `examples/10`) |
 | **Do 4.** At 5 per class, use the prompt. | +3.1 over the bare call, pools redrawn; a local shortcut was not shown to come within 1.5 (−1.2) | confirmed | `add_examples`, `LabelledPool.cap(5)`; `examples/02` |
 | **Do 5.** At 100 per class, use the prompt by default; go local for privacy. | Not from a passed test: a local combination of simple models was neither shown worse nor shown to match (−0.7 [−1.6, +0.1], two fresh-item tests). It had lower worst-class recall (29.7% vs 42.8%) and fell 10.9 behind after a class-mix shift (one dataset); it sends no pool text | secondary and observed; match not shown | `combine`, `tempered_combine`; `examples/05`, `examples/11` |
@@ -325,6 +336,10 @@ by its terms, not by this package.
   Microsoft-Decision-1, Liquid d1-ultra, Kev-4B (an open Jev clone) and Upstage Solar Decide (failed its Run 5
   pilot), plus OpenAI's gpt-6-luna chat model. They are not independent: Decider and Decider Flash are one family,
   and Microsoft-Decision-1 and Kev-4B share the Qwen3.5 generation.
+
+The exact identifier, returned snapshot and dates of every model the paper used (decision models, the chat model,
+the generators and validator of the private sets, local and open-weight models) are in
+[reproduce/README.md#model-versions](reproduce/README.md#model-versions).
 
 This package ships a backend for Jev only. To test another model, implement the `Backend` protocol (`decide`,
 `decide_many`, `decide_packed`) for its API and run the same examples.

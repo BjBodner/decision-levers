@@ -1,0 +1,14 @@
+model,scoring,dataset,arm,n,copy_c,copy_t,copy_excess
+q0.5b,sum,b77_20,top3_wrong,120,0.0667,0.125,0.0583
+jev-1.13,-,b77_20,top3_wrong,120,0.0583,0.4,0.3417
+q0.5b,sum,b77_20,rand3_wrong,120,0.1167,0.1,-0.0167
+jev-1.13,-,b77_20,rand3_wrong,120,0.1167,0.1917,0.075
+q0.5b,mean,b77_20,top3_wrong,120,0.075,0.1667,0.0917
+q0.5b,mean,b77_20,rand3_wrong,120,0.125,0.15,0.025
+q1.5b,sum,b77_20,top3_wrong,120,0.125,0.1917,0.0667
+q1.5b,mean,b77_20,top3_wrong,120,0.1167,0.2083,0.0917
+q0.5b,sum,cfpb,top3_wrong,60,0.2833,0.2333,-0.05
+jev-1.13,-,cfpb,top3_wrong,60,0.25,0.3,0.05
+q0.5b,mean,cfpb,top3_wrong,60,0.2667,0.25,-0.0167
+q1.5b,sum,cfpb,top3_wrong,60,0.2167,0.3,0.0833
+q1.5b,mean,cfpb,top3_wrong,60,0.2,0.2833,0.0833

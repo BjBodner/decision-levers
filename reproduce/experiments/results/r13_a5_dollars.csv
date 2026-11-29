@@ -1,0 +1,13 @@
+analysis,run,dataset,n_items,tokens_bare_per_call,tokens_knn20_per_call,usd_per_1k_bare,usd_per_1k_knn20_prompt,usd_per_1k_local_combination (one bare call),cascade share to Jev (within 0.5 pt),usd_per_1k_cascade (within 0.5 pt),cascade minus full kNN-20 pts (within 0.5 pt),cascade share to Jev (max accuracy),usd_per_1k_cascade (max accuracy),cascade minus full kNN-20 pts (max accuracy),usd_per_1k_shortlist (dense-5 labels),shortlist calls per decision,shortlist minus kNN-20 pts,cascade share to Jev (frozen threshold),usd_per_1k_cascade (frozen threshold),cascade minus full kNN-20 pts (frozen threshold),usd_per_1k_knn20_prompt_5_per_class
+"EXPLORATORY (post hoc, round 13)",Run 1 (test items),Banking77,2975,1021.6,1117.2,0.04291,0.04692,0.04291,0.0173,0.00081,-0.5,0.1559,0.00732,0.65,0.00259,0.196,-2.2,,,,
+"EXPLORATORY (post hoc, round 13)",Run 1 (test items),CLINC150,4443,1412.1,1487.1,0.05931,0.06246,0.05931,0.0512,0.0032,-0.52,0.2298,0.01435,0.05,0.0029,0.227,-2.4,,,,
+"EXPLORATORY (post hoc, round 13)",Run 1 (test items),Tweets,1300,466.6,906.3,0.0196,0.03806,0.0196,0.3159,0.01202,-0.75,0.5163,0.01965,1.55,,,,,,,
+"EXPLORATORY (post hoc, round 13)",Run 1 (test items),CFPB,1600,514.4,2145.6,0.02161,0.09012,0.02161,0.2254,0.02031,-0.65,0.4375,0.03943,0.74,,,,,,,
+"EXPLORATORY (post hoc, round 13)",Run 1 (test items),ToxicChat,2600,320.5,1282.6,0.01346,0.05387,0.01346,0.0901,0.00485,-0.55,0.3557,0.01916,-0.14,,,,,,,
+"EXPLORATORY (post hoc, round 13)",Run 2 (fresh items),Tweets,1170,466.7,902.9,0.0196,0.03792,0.0196,,,,,,,,,,0.3444,0.01306,1.2,0.04938
+"EXPLORATORY (post hoc, round 13)",Run 2 (fresh items),CFPB,1406,516.8,2183.1,0.0217,0.09169,0.0217,,,,,,,,,,0.2347,0.02152,-1.07,0.12896
+"EXPLORATORY (post hoc, round 13)",Run 2 (fresh items),ToxicChat,2244,321.4,1275.1,0.0135,0.05355,0.0135,,,,,,,,,,0.0824,0.00442,-0.22,
+"EXPLORATORY (post hoc, round 13)",Run 3 (fresh items),MASSIVE,600,782.9,882.0,0.03288,0.03704,0.03288,,,,,,,,,,,,,0.04275
+"EXPLORATORY (post hoc, round 13)",Run 3 (fresh items),LEDGAR,1000,572.0,1271.8,0.02402,0.05342,0.02402,,,,,,,,,,,,,0.114
+"EXPLORATORY (post hoc, round 13)",Run 3 (fresh items),MetaTool,600,474.9,686.7,0.01994,0.02884,0.01994,,,,,,,,,,,,,0.04222
+"EXPLORATORY (post hoc, round 13)",Run 3 (fresh items),CFPB (Run 3),1000,517.3,2155.3,0.02172,0.09052,0.02172,,,,,,,,,,,,,0.12919

@@ -1,0 +1,13 @@
+id: P5
+family: few_shot
+injection_point: embedded_examples
+question_type: choice
+control: k=0 examples
+treatment: k in {1, 3, 9} examples per option, placed in option descriptions
+transform: jev_prompt_lab.transforms.embed_examples
+hypothesis: "gains up to k=3, then flat"
+dataset: banking77-20
+split: {dev: train, test: test, example_pool: train-only, disjoint from dev}
+paraphrases: 4
+controls: [token_length_matched, shuffled_labels_P7]
+status: draft
