@@ -10,10 +10,12 @@ model works inside.
 A decision model answers from what it already knows about the options (its *prior*) and from what the request
 tells it (the *evidence*). A wrapper such as a persona or a politeness line changes neither, so it stays within ±2
 points. A retrieved example under its label is evidence for that label. A one-line description tells the model
-what an option means; it matters most when the name says little, which is why it added 23.8 points on an invented
-catalogue and less on MetaTool's readable names (10.7). A wrong label does two things at once: it removes correct
-evidence and adds evidence for a rival. That is why deleting examples cost 13.1 points less than relabelling them,
-and why wrong labels that all point at one rival cost 13.2 more than spread ones (Run 4).
+what an option means; it matters when the name is vague or invented, which is why it added 10.7 points on
+MetaTool's two-word tool names and 23.8 on an invented catalogue, but about 0 on clear names (CLINC150, LEDGAR). A
+wrong label does two things at once: it removes correct evidence and adds evidence for a rival. That is why
+deleting examples (lost evidence alone) cost 13.1 points less than relabelling them, and why wrong labels that all
+point at one rival cost 13.2 more than spread ones (Run 4). That second effect, the one-rival penalty, is a form of
+the known majority-label bias, measured on a typed API.
 
 ## The model
 
@@ -54,22 +56,27 @@ Fitted to 40,340 responses from Runs 1 and 2 (Banking77, CLINC150, tweets, CFPB)
 
 ## Beyond Jev
 
-- **Other decision models.** The harms carry over best: confusable pool noise and the one-rival penalty hurt on all
-  six other models tested on fresh items, and on a chat model (the one-rival penalty on 5 of 6 on private data).
-  That suggests, but does not show, that they are properties of evidence in the prompt rather than of typed decision
-  APIs. The model above was fitted on Jev only, and the sizes differ by model: the one-rival penalty was smaller on
-  every other model than on Jev, though scaled by each model's clean gain, Jev's loss can't be told apart from the
-  two Perplexity models'.
+- **Other decision models.** The harms tested carried over more often than the retrieval gain: confusable pool
+  noise and the one-rival penalty hurt on all six other models tested on fresh items (6 of 6, against retrieval's
+  4 of 6) and on a chat model, and the one-rival penalty held on 5 of 6 on private data. That holds for these
+  contrasts, not as a rule: any model that follows its examples should show these two harms, stale shares didn't
+  carry over, and descriptions on invented names helped all six. The chat-model result suggests, but does not
+  show, that the harms are properties of evidence in the prompt rather than of typed decision APIs. The model above
+  was fitted on Jev only, and the sizes differ by model: the one-rival penalty was smaller on every other model than
+  on Jev, though scaled by each model's clean gain, Jev's loss can't be told apart from the two Perplexity models'.
 - **Models that do not read examples as evidence.** On long private texts, Decider Flash steered away from the
   option its examples supported, and d1-ultra piled its answers onto one option. Neither fits a prior-plus-evidence
   account. Test examples on your model before you rely on them.
-- **Leakage.** On four private synthetic datasets, eight models ranked eight techniques much as on public data (rank
-  correlations 0.76 to 1.00; 0.49 to 0.94 on the six other models without the two largest effects), so leakage
-  doesn't seem to drive the results. The paper's planned distortion test still flagged two techniques. Descriptions
-  helped more on private data (+7.6 against +1.0 on the six others), which leakage would predict, but the names
-  experiment points to a simpler cause: on OpsDeck half of each tool name was an invented brand word, so the
-  description carried the meaning. Leakage isn't ruled out. The one-rival penalty was smaller on private data on
-  three models, the opposite of what leakage would predict.
+- **Leakage.** On four private synthetic datasets, the paper's planned distortion test flagged nothing on Jev 1.13,
+  and flagged two techniques on the six other models: descriptions and the one-rival penalty. So leakage isn't
+  ruled out for those two. The softer reading is that the harms held: cryptic ids, three wrong labels and pool
+  noise hurt on private data on every model, and the techniques ranked much as on public data (rank correlations
+  0.76 to 1.00; 0.49 to 0.94 on the six others without the two largest effects), though over eight techniques
+  that's a weak check. Descriptions helped more on private data (+7.6 against +1.0 on the six others), which
+  leakage would predict, but the names experiment points to a simpler cause: on OpsDeck half of each tool name was
+  an invented brand word, so the description carried the meaning. The one-rival penalty was smaller on private data
+  on three models; the test was two-sided, so only after the fact can we say that direction doesn't fit simple
+  leakage.
 
 ## What it does not license
 

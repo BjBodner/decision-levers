@@ -13,7 +13,7 @@ from .request import PackedRequest, Request
 from .retrieval import DenseRetriever, LabelledPool, TfidfRetriever
 from .shortlist import decide_with_shortlist, shortlist
 
-__version__ = "0.3.0"
+__version__ = "0.3.1"
 __all__ = [
     "PAPER_MODEL", "Backend", "BackendError", "JevBackend", "MockBackend", "ReplayBackend",
     "ClassifierFirstCascade", "load_csv", "add_definitions", "add_examples", "correct_shares", "map_back",

@@ -5,20 +5,27 @@ do's and don'ts, and the evaluation steps that tell a real effect from noise.
 
 > Independent project. Not affiliated with, funded by, or endorsed by TypeSafe. 'Jev' and 'TypeSafe' are used only to name the API this code calls.
 
-Paper: arXiv link added on publication.
+## Paper
+
+**Rules of Thumb for Decision Models: What Makes Performance Better (or Worse)**, Benjamin Jacob Bodner
+(unaffiliated independent researcher). PDF: [paper/Rules_of_Thumb_for_Decision_Models.pdf](paper/Rules_of_Thumb_for_Decision_Models.pdf)
+(v28). An arXiv link will follow.
+
+## What it found
 
 A typed decision model takes a text and a closed list of options and returns a probability for each option. The
 paper asked which changes to a request make such a model more or less accurate. It screened about 60 techniques on
-TypeSafe's Jev 1.13, then re-tested the key claims in ten planned runs: eight on public benchmarks, some with seven
-other decision models and a chat model, and two on four private synthetic datasets that no model can have seen.
+TypeSafe's Jev 1.13, then re-tested the key ones in ten planned runs, with seven other decision models, a chat
+model and four private synthetic datasets that no model can have seen (12 datasets in all: 8 public, 4 private).
 
-In short: wording wrappers (persona, politeness, capitals) didn't help. Information did: retrieved labelled
-examples, and option names that say what the option does, plus a one-line description (+10.7 to +23.8 points on
-two tool catalogues). Wrong information hurt, most when the wrong labels all point at one rival. With 5 labels per
-class, put retrieved examples in the prompt. With 100, the prompt is still the default: combining one bare call
-with local models trailed it by 0.7 points in two tests, so we can't call it a match, but it's the route when pool
-texts mustn't leave your machine. Sizes differ between models, so confirm on yours. This package implements each
-approach and the checks.
+In short: benign wording wrappers (persona, politeness, capitals) stayed within 2 points. Information helped:
+retrieved labelled examples (6 to 11 points on Jev with balanced pools, less with realistic ones), and option names
+that say what the option does, plus a one-line description, when names are vague or invented (+10.7 to +23.8
+points on two tool catalogues, little on clear names). Wrong information hurt, most when the wrong labels all point
+at one rival. With 5 labels per class, put retrieved examples in the prompt. With 100, the prompt is still the
+default: combining one bare call with local models trailed it by 0.7 points in two tests, so we can't call it a
+match, but it's the route when pool texts mustn't leave your machine. Sizes differ between models, so confirm on
+yours. This package implements each approach and the checks.
 
 ## How a call works
 
@@ -49,11 +56,13 @@ labels. The answer is one probability per option.
 ```
 
 What each addition did to accuracy against the *bare call* (the same request with nothing added), from the
-paper's Figure 2b. On Jev 1.13, on Run 8's fresh CLINC150 and LEDGAR items at 100 labels per class: one fixed
-example per option +1.5 (derived), random pool examples +3.1, nearest pool examples +4.7 (over three fresh
-datasets the planned test gave +7.7). A one-line definition per option: +11 (MetaTool) to +24 (invented names).
-Persona or polite wording: ≈ 0. A pool with 30% wrong labels cost −13 against a clean pool, the mean of six other
-APIs. The rows come from different runs or item sets, so they don't add or subtract exactly.
+paper's Figure 1b. On Jev 1.13, on Run 8's fresh CLINC150 and LEDGAR items at 100 labels per class: the same
+example for every text +1.7 (one fixed example per option, measured directly: +4.6 on CLINC150, −1.3 on LEDGAR),
+random pool examples +3.1, nearest pool examples +4.7 (long LEDGAR clauses gain less; over all three fresh
+datasets, MetaTool included, the planned test gave +7.7). A one-line description per option: +11 to +24 on two
+tool catalogues with vague or invented names, about 0 on clear names (CLINC150, LEDGAR). Persona or polite wording:
+≈ 0, within 2 points on Jev. A pool with 30% wrong labels cost about −13 against a clean pool, the mean of six
+other APIs (Jev 1.13 −7.0). Each row is the bare call plus one change, and the rows don't stack.
 
 In code: `Request(state, question, options)` is the request (`state` is the text to classify), `add_examples`
 fills the examples rows from a `LabelledPool`, `add_definitions` fills the descriptions, and
@@ -67,7 +76,8 @@ study had never sent to any model before that run.
 
 What the status words mean:
 
-- *Confirmed*: a test planned before the run passed, under the stricter statistics (whole gold classes resampled).
+- *Confirmed*: a test planned before the run passed, under the stricter statistics (whole gold classes resampled),
+  after Holm's correction within its run. So it passed within one run, not across the whole study.
 - *Observed*: found after the fact, or passed only under looser statistics (items resampled).
 - *Secondary*: planned as an estimate, with no pass or fail rule.
 - *Not shown*: a planned test didn't pass. That never means "no effect".
@@ -76,18 +86,18 @@ What the status words mean:
 
 | Rule | Evidence | Status | In this package |
 |---|---|---|---|
-| **Do 1.** Give it information it lacks. | Retrieved examples: +5.9 to +11.2 on Jev with balanced pools, +7.7 on fresh items, +1.9 with natural shares; 4 of 6 others on fresh items (Decider Flash −14.5), 3 of 6 on private data; two models failed on long texts | confirmed; partially transfers | `add_examples`; `examples/02` |
-| **Do 2.** Name options by what they do, and add a one-line description, above all for unfamiliar, invented or brand-like names. | On Jev: one-word names −10.7 and a description +10.7 (MetaTool); on invented names, brand-only names 5.0% and a description +23.8 (+16.8 to +39.8 on 6 others). Ids with descriptions: within a point of names on Jev, not within 2 on fresh items (−2.3; 1 of 6 others) | secondary; names vs ids not shown | `add_definitions`, `rename_to_ids`, `map_back`; `examples/03` |
-| **Do 3.** Audit your pool's labels. | 30% confusable wrong labels: −7.0 on Jev, harm on 6 of 6 others (4 fell below their bare call); auditing 10% won back about 1 on Jev | confirmed harm; audit secondary | guidance only (`LabelledPool.with_wrong_labels` simulates uniform noise; `examples/10`) |
-| **Do 4.** At 5 per class, use the prompt. | +3.1 over the bare call, pools redrawn; a local shortcut trailed by 1.2 and was not shown within 1.5 | confirmed | `add_examples`, `LabelledPool.cap(5)`; `examples/02` |
-| **Do 5.** At 100 per class, prefer the prompt unless privacy rules it out. | A local combination of simple models trailed by 0.7 in both fresh-item tests, had lower small-class recall and fell 10.9 behind after a class-mix shift; it sends no pool text | local match not shown | `combine`, `tempered_combine`; `examples/05`, `examples/11` |
-| **Do 6.** Confirm on your model and version. | Gains vary by model (SD 3.5); Jev 1.14 lost 3.7 more to wrong labels than Jev 1.13 on the same items; 100 to 200 items rank near-ties right only 56 to 64% | observed | `evaluate` (`holdout_split`, `null_controls`, `compare`, `freeze`, `holm`); `examples/09`, `examples/11` |
+| **Do 1.** Give it information it lacks, and test the gain on your model. | Retrieved examples on Jev: +5.9 to +11.2 with balanced pools, +7.7 on fresh items; in realistic pools +1.9 (natural shares, not shown) and +0.05 and +2.6 (time splits). 4 of 6 others on fresh items (pooled +1.1; Decider Flash −14.5), 3 of 6 on private data; two models failed on long texts | confirmed on Jev; partially transfers | `add_examples`; `examples/02` |
+| **Do 2.** Name options by what they do, and add a one-line description, above all for unfamiliar, invented or brand-like names. | On Jev: one-word names −10.7 and a description +10.7 (MetaTool); on invented names, brand-only names 5.0% and a description +23.8 (+16.8 to +39.8 on 6 others); on clear names about 0 (CLINC150 −1.0, LEDGAR −0.4). Ids with descriptions: within a point of names on Jev, not shown to be no more than 2 worse on fresh items (−2.3; shown on 1 of 6 others) | secondary; names vs ids not shown | `add_definitions`, `rename_to_ids`, `map_back`; `examples/03` |
+| **Do 3.** Audit your pool's labels. | 30% confusable wrong labels: −7.0 on Jev, harm on 6 of 6 others (4 fell below their bare call); at 10%, Jev's examples still beat the bare call by 8.1; auditing 10% won back about 1 on Jev | confirmed harm; audit secondary | guidance only (`LabelledPool.with_wrong_labels` simulates uniform noise; `examples/10`) |
+| **Do 4.** At 5 per class, use the prompt. | +3.1 over the bare call, pools redrawn; a local shortcut was not shown to come within 1.5 (−1.2) | confirmed | `add_examples`, `LabelledPool.cap(5)`; `examples/02` |
+| **Do 5.** At 100 per class, use the prompt by default; go local for privacy. | Not from a passed test: a local combination of simple models was neither shown worse nor shown to match (−0.7 [−1.6, +0.1], two fresh-item tests). It had lower worst-class recall (29.7% vs 42.8%) and fell 10.9 behind after a class-mix shift (one dataset); it sends no pool text | secondary and observed; match not shown | `combine`, `tempered_combine`; `examples/05`, `examples/11` |
+| **Do 6.** Confirm on your model and version. | Gains vary by model (SD 3.5 on re-used items, 7.9 on fresh items); Jev 1.14 lost 3.7 more to wrong labels than Jev 1.13 on the same items; 100 to 200 items rank near-ties right only 56 to 64% | observed | `evaluate` (`holdout_split`, `null_controls`, `compare`, `freeze`, `holm`); `examples/09`, `examples/11` |
 | **Don't 1.** Expect benign wrappers to help. | Persona, politeness, capitals, unrelated questions within ±2 on Jev; persona and politeness on 4 of 7 others; a gain of about 1 is not ruled out | confirmed | `add_persona`, `add_emphasis`, `add_politeness` (to reproduce the null); `examples/10` |
-| **Don't 2.** State unmeasured shares. | On Jev: shuffled shares −1.1 vs none and −6.2 to −6.8 vs true shares; last year's shares −11.5 vs true, lower on 6 of 6 others on the central estimate; true shares not shown to help | observed | `state_shares`, `correct_shares`; `examples/04` |
+| **Don't 2.** State unmeasured shares. | On Jev: shuffled shares −1.1 vs none and −6.2 to −6.8 vs true shares; last year's shares −11.5 vs true, lower on 6 of 6 others on the central estimate; true shares helped in Run 2 (+1.9) but not in Run 8 | observed | `state_shares`, `correct_shares`; `examples/04` |
 | **Don't 3.** Let wrong labels pile on a rival. | One rival vs spread: −13.8 on Jev, −2.8 to −10.1 on 6 of 6 others on fresh items; 5 of 6 on private data (Kev-4B reversed) | confirmed | guidance only (`relabel_top` in `examples/10` spreads wrong labels over rivals) |
-| **Don't 4.** Assume placement is neutral. | Penalty larger inside descriptions on Jev and on 3 of 6 others; smaller on 2 | confirmed | guidance only (`add_examples` puts examples in the option descriptions; no separate block is implemented) |
+| **Don't 4.** Assume placement is neutral. | Penalty larger inside descriptions on Jev (not clearly on MetaTool) and on 3 of 6 others; smaller on 2 | confirmed on Jev | guidance only (`add_examples` puts examples in the option descriptions; no separate block is implemented) |
 | **Don't 5.** Judge rare classes by accuracy. | A cascade within 1.5 points on accuracy lost 7.3 points of toxic-class precision | observed | `evaluate.class_metrics`; `ClassifierFirstCascade(min_recall=, min_precision=)`; `examples/06`, `examples/11` |
-| **Don't 6.** Treat wording as security. | A guard sentence, spotlighting and a claim field all fell to an attack search that never saw the model's scores | observed | guidance only |
+| **Don't 6.** Treat wording as security. | A guard sentence, spotlighting and a claim field all fell to an attack search that never saw the model's scores (300 author-written tickets) | observed | guidance only |
 
 Don't 1 covers benign wrappers only. The paper didn't vary format, option order, the option set, question polarity
 or rule wording, and those can move a model a lot: rewording a ticket-priority rule moved Jev by 24 points (cited
@@ -102,17 +112,21 @@ with one bare call on your machine.
   brands or invented (`examples/01`, `examples/03`). Don't state class shares you haven't measured. Shares
   estimated from 100 labelled recent items came within about a point of the true shares (`examples/04`).
 - **About 5 labels per class: use the prompt** (`add_examples`, `examples/02`). On fresh items, with the pool
-  redrawn, it beat the bare call by 3.1 points [+1.8, +4.6] (confirmed). Two cheaper local shortcuts built on one
-  bare call trailed it: × a nearest-centroid classifier −1.2, × a tuned classifier −0.6. Neither was shown to be
-  within 1.5 points. Local classifiers used alone scored up to 18 points below the bare call.
-- **About 20 to 100 labels per class: prefer the prompt unless privacy rules it out.** On fresh CLINC150 and LEDGAR
-  items the prompt kept gaining (+3.6 at 20, +4.7 at 100 per class; secondary). The local combination (one bare
-  call × a nearest-neighbour vote × a tuned classifier, `combine(bare, vote, lr)`, `examples/05`) trailed the
+  redrawn, it beat the bare call by 3.1 points [+1.8, +4.6] (confirmed). The gain comes early: on fresh CLINC150
+  items nearest examples were already 5.5 points above the bare call at 5 per class (6.4 at 100); on long LEDGAR
+  clauses the gain grew from 0.7 to 2.9 (secondary). A classifier trained on the same pool, with no API call,
+  trailed the prompt by 7.5 to 7.9 points at 5 per class and by 2.5 to 2.6 at 100. Two cheaper local shortcuts
+  built on one bare call also trailed it: × a nearest-centroid classifier −1.2, × a tuned classifier −1.0 on the
+  same items (−0.6 in Run 4). Neither planned test showed the shortcut within 1.5 points of the prompt.
+- **About 20 to 100 labels per class: use the prompt by default; go local for privacy.** Over fresh CLINC150 and
+  LEDGAR items the prompt kept gaining (+3.6 at 20, +4.7 at 100 per class; secondary). The local combination (one
+  bare call × a nearest-neighbour vote × a tuned classifier, `combine(bare, vote, lr)`, `examples/05`) trailed the
   prompt by 0.7 points [−1.6, +0.1] in both fresh-item tests. So it may be up to about 1.6 points worse, and
   neither test showed it close enough to count as a match. Its mean worst-class recall was 29.7% against 42.8% for
-  the prompt (secondary). Go local for privacy or cost, not accuracy: only the item goes to the vendor, and it cost
-  half or less of what the examples prompt did in vendor fees. If you go local, compare both on your own held-out
-  data, per-class recall included (`examples/11`).
+  the prompt (secondary). Go local for privacy, not accuracy or cost: only the item goes to the vendor. It cost
+  about half or less of what the examples prompt did in vendor fees, but that saves at most about $0.07 per 1,000
+  decisions, and labelling and upkeep may cost more. If you go local, compare both on your own held-out data,
+  per-class recall included (`examples/11`).
 - **You must cut vendor calls.** A classifier-first cascade (`ClassifierFirstCascade`, `examples/06`) answers the
   items the local classifier is sure of and sends the rest to the prompt, with their nearest labelled examples. On
   ToxicChat it sent 8.2% of items and was no more than 1.5 points worse on accuracy (confirmed for these two
@@ -141,14 +155,18 @@ with one bare call on your machine.
 
 **Other decision models.** Run 5 sent seven other decision models the exact requests Jev 1.13 had answered, so its
 verdicts aren't independent replications. Run 8 sent the key tests to six of them and a chat model, on fresh
-items. Directions mostly agree, sizes differ, and the harms carry over better than the gains.
+items. Directions mostly agree, sizes differ, and the harms tested carried over more often than the retrieval
+gain.
 
-- **What hurts carries over best.** Confusable pool noise and the one-rival penalty hurt on all six models on fresh
+- **What hurts carried over.** Confusable pool noise and the one-rival penalty hurt on all six models on fresh
   items. Pooled over the six (observed), 30% confusable noise changed accuracy by −12.6 points [−20.9, −4.3] and
   the one-rival penalty by −6.3 [−8.4, −4.2]. With 30% confusable noise, four models fell well below their own
   bare call, by 7.5 to 27.9 points: for them a noisy pool is worse than no pool. The one-rival penalty was smaller
   on every other model than on Jev (−13.8), though scaled by each model's clean gain, Jev's loss can't be told
-  apart from the two Perplexity models'. Counting each vendor family once, both harms hold on all 5 families.
+  apart from the two Perplexity models'. Counting each vendor family once, both harms hold on all 5 families. That
+  doesn't make "harms beat gains" a rule: it holds for these contrasts (6 of 6 against retrieval's 4 of 6). Any
+  model that follows its examples should show these two harms, stale shares didn't carry over, and descriptions on
+  invented names helped all six.
 - **Retrieved examples** helped the average model by +5.6 [+2.0, +9.3] on Run 5's re-used items (6 of 7). On fresh
   items they were confirmed on 4 of 6, the fourth only just, and Decider Flash was opposite (−14.5): it collapsed
   on LEDGAR when shown correctly labelled examples. Pooled: +1.1 [−5.8, +8.0], or +4.2 [+0.9, +7.5] without
@@ -163,28 +181,33 @@ items. Directions mostly agree, sizes differ, and the harms carry over better th
 
 **Leakage check.** Every public benchmark may be in a vendor's training data, and leakage could inflate, shrink or
 even create the effects above. So Runs 9 and 10 sent eight techniques to eight models on four private synthetic
-datasets (KitchenOps-80, OpsDeck-24, ScotLease-25, BeamDesk-14) and on Run 8's fresh public items. Short answer:
-leakage doesn't seem to drive the results, though the paper's planned distortion test flagged two techniques.
+datasets (KitchenOps-80, OpsDeck-24, ScotLease-25, BeamDesk-14) and on Run 8's fresh public items.
 
-- The techniques ranked much the same on both sides (rank correlations 0.76 to 1.00). Two huge effects, cryptic ids
-  and the three-example test, drive part of that; without them the six other models range from 0.49 to 0.94.
-- Of the six other models' 48 effects, one changed sign: Kev-4B's one-rival penalty (−2.8 public, +6.7 private).
-  Cryptic ids, three wrong labels and pool noise hurt on private data on every model, and wrappers stayed within
-  1.3 points of zero.
-- The distortion test flagged descriptions and the one-rival penalty. Descriptions helped more on private data
-  (+7.6 against +1.0 on the six others). Leakage would predict that, but invented names are a simpler cause, so
-  leakage isn't ruled out. The one-rival penalty was smaller on private data on three models, which is the
-  opposite of what leakage would predict.
+- **What the planned test found.** On Jev 1.13 the paper's planned distortion test flagged nothing: no
+  public-minus-private difference passed the correction. On the six other models, 7 of the 48 differences passed,
+  and the test flags two techniques: descriptions and the one-rival penalty. So leakage isn't ruled out for those
+  two.
+- **The softer reading: the harms held.** On the private sets' mean, cryptic ids, three wrong labels and pool noise
+  hurt on every model, and wrappers stayed within about 1.3 points of zero. Averaged over models, no technique with
+  a clear effect changed sign; over the six other models' 48 cells, one did: Kev-4B's one-rival penalty (−2.8
+  public, +6.7 private). The techniques also ranked much the same on both sides (rank correlations 0.76 to 1.00),
+  but over eight techniques that's a weak check, partly driven by two huge effects (0.49 to 0.94 on the six others
+  without them).
+- **Descriptions** helped more on private data (+7.6 against +1.0 on the six others). Leakage would predict that,
+  but invented names are a simpler cause; leakage isn't ruled out. **The one-rival penalty** was smaller on private
+  data on three models. The test was two-sided, so only after the fact can we say that direction doesn't fit simple
+  leakage.
 - Retrieved examples are the finding that weakens: +1.1 on public and +0.3 on private data on the six others, held
   on 3 of 6. Without ScotLease, which sits at the ceiling, the private mean is +5.7.
 
 **Caveat: examples misled two models on long texts.** On ScotLease (long lease clauses), Decider Flash fell from
-98.9% to 28.1% with three correctly labelled examples, yet scored 96.9% when the same examples carried wrong
-labels: it steers away from the option the examples support. It fell on BeamDesk too (94.7% to 52.7%), and on
+98.9% to 28.0% with three correctly labelled examples, yet scored 96.9% when the same examples carried wrong
+labels: it steers away from the option the examples support. It fell on BeamDesk too (94.8% to 52.8%), and on
 public LEDGAR (39 to 45% against 93% bare). d1-ultra fell on BeamDesk from 90.6% to 53.2% with nearest examples,
 and its examples didn't help on public LEDGAR either, so this is unlikely to be leakage. **Test examples on your
 model, on your longest texts, before you rely on them.** The private items were written by language models and may
-be cleaner than real ones.
+be cleaner than real ones, and items without a language-model majority label were dropped, which may make the rest
+easier. So public-versus-private differences mix leakage with style and difficulty.
 
 ## What didn't work
 
@@ -267,13 +290,14 @@ construction, so its numbers are not evidence. Every mock run says so.
 
 **Cost is rarely the deciding factor.** At Jev's billed rate ($0.042 per million input tokens), every design in the
 paper's label-budget comparison cost $0.013 to $0.092 per 1,000 decisions in vendor fees. Using kNN-20 instead of a
-bare call adds about $0.07 per 1,000 decisions on CFPB and $0.003 to $0.009 on the intent and tool sets, and the
-local combination cost half or less of what the examples prompt did. The other models' list prices were $0.01 to
-$0.10 per million input tokens. Labelling, engineering and monitoring aren't counted and will usually cost more.
-Latency didn't separate the designs (median 0.094 s bare, 0.104 s with kNN-20, sequential calls in one session).
-Choose on data exposure and small-class recall.
+bare call adds about $0.07 per 1,000 decisions on CFPB and $0.003 to $0.009 on the intent and tool sets. The local
+combination cost about half or less of what the examples prompt did, but that saves at most about $0.07 per 1,000
+decisions. The other models' list prices were $0.01 to $0.10 per million input tokens. Labelling, engineering and
+monitoring aren't counted and may cost more. Latency didn't separate the designs (median 0.094 s bare, 0.104 s with
+kNN-20, sequential calls in one session). So go local for privacy, not cost: choose on data exposure and
+small-class recall.
 
-US dollars per 1,000 decisions, tweets | complaints on Run 2's items (the paper's Figure 4):
+US dollars per 1,000 decisions, tweets | complaints on Run 2's items (the paper's Figure F.1, in Appendix F):
 
 | Approach | Vendor cost | Sent to the vendor per decision |
 |---|---|---|

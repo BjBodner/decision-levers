@@ -1,6 +1,6 @@
 # Real payloads
 
-`flagship_banking77.json` is the paper's flagship worked example (Figure 3; Appendix M), copied unchanged from the
+`flagship_banking77.json` is the paper's flagship worked example (Figure 2; Appendix M), copied unchanged from the
 research project's `paper/worked_examples/` (SHA-256 `98168df1…b107303e`). It holds one Banking77 test question
 (`b77full-test-2966`, *"Top up on my Google Pay isn't working."*, gold `apple_pay_or_google_pay`) sent to Jev 1.13
 three ways in the paper's Run 1:
@@ -24,7 +24,7 @@ python examples/12_replay_flagship.py --jev    # also re-sends the three bodies 
 ```
 
 Re-sending costs about 3,200 input tokens, roughly $0.0001 at $0.042 per million. Jev is not bit-for-bit
-deterministic (identical resends kept the argmax for 97.3 to 99.6% of requests), so compare the argmax and the rough
+deterministic (identical resends kept the argmax for 96.8 to 100% of requests), so compare the argmax and the rough
 size of the gold probability, not the second decimal. The model id is pinned (`jev-1.13.0`): if TypeSafe retires it,
 the request fails instead of silently using another version.
 

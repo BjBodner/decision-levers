@@ -3,8 +3,9 @@
 ``combine(bare, vote, lr)`` multiplies the bare model's answer (its prior knowledge) by local evidence from the
 labelled pool. In the paper, at 100 labels per class, this plain product trailed the retrieval prompt by 0.7 points
 in both fresh-item tests (Runs 4 and 8), so it can't be called a match; its mean worst-class recall was
-29.7% against 42.8% for the prompt (secondary). Prefer the prompt unless privacy rules it out: the product sends
-only the item to the vendor, no pool text. Check per-class recall on your own data.
+29.7% against 42.8% for the prompt (secondary). Use the prompt by default and go local for privacy, not cost: the
+product sends only the item to the vendor, no pool text, and saves at most about $0.07 per 1,000 decisions in
+fees. Check per-class recall on your own data.
 
 ``tempered_combine`` / ``combine(..., weights=...)`` raise each input to an exponent; ``fit_exponents`` fits them by
 cross-validation on your own held-out labelled items.

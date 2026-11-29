@@ -5,10 +5,10 @@
                                                     # about 3,200 input tokens, roughly $0.0001 at list price)
 
 The file ``real_payloads/flagship_banking77.json`` holds the exact wire bodies the paper sent and the answers Jev
-returned (Figure 3 of the paper): bare, with three retrieved correctly labelled examples, and with the same three
+returned (Figure 2 of the paper): bare, with three retrieved correctly labelled examples, and with the same three
 texts under wrong labels. Offline, the script prints what changed between the requests, the recorded answers, and
 checks that this package's ``Request`` rebuilds each body byte for byte. ``--jev`` re-sends them through a pinned
-``JevBackend``; expect small differences, since identical resends kept the argmax for 97.3 to 99.6% of requests.
+``JevBackend``; expect small differences, since identical resends kept the same top option for 96.8 to 100% of requests.
 
 Banking77: Casanueva et al. 2020 (PolyAI), CC BY 4.0. See real_payloads/README.md.
 """
@@ -103,4 +103,4 @@ if args.jev:
             agree += max(now, key=now.get) == s["argmax"]
             print(f"  [{name}] {top(now)}")
         print(f"argmax agreement with the recorded answers: {agree} of {len(reqs)} "
-              f"(identical resends agreed on 97.3-99.6% of requests in the paper)")
+              f"(identical resends agreed on 96.8-100% of requests in the paper)")

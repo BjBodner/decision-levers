@@ -1,5 +1,59 @@
 # Changelog
 
+## 0.3.1 — synced with paper v28
+
+Synced with paper v28 (v27 and v28 revised the text after mock reviews; no new experiments). Every number added is
+quoted from v28. Code behaviour is unchanged: only docs, docstrings, comments and one printed message were edited.
+
+**Paper**
+
+- The paper's PDF (v28) is now in the repo at `paper/Rules_of_Thumb_for_Decision_Models.pdf`, and the README has a
+  short "Paper" section near the top linking to it. An arXiv link will follow. The independence statement is
+  unchanged. `.gitattributes` marks `*.pdf` as binary.
+
+**Wording changes (README, `docs/`, docstrings)**
+
+- **Go local for privacy, not cost.** Do 5 now reads "At 100 per class, use the prompt by default; go local for
+  privacy" (status "secondary and observed; match not shown"). "Privacy or cost" is gone everywhere: the local
+  combination costs about half or less of the examples prompt in fees, but that saves at most about $0.07 per
+  1,000 decisions, and labelling and upkeep may cost more (README, `local.py`, `examples/02`, `examples/05`).
+- **Leakage leads with the planned test.** On Jev 1.13 the planned distortion test flagged nothing; on the six
+  other models it flagged descriptions and the one-rival penalty (7 of 48 differences passed), so leakage isn't
+  ruled out for those two. The softer reading follows: the harms held on private data and no clear effect changed
+  sign on average; rank correlations (0.76 to 1.00) are called a weak check. "Leakage doesn't seem to drive the
+  results" is gone. The one-rival penalty's direction argument is now marked as after the fact (the test was
+  two-sided). Caveats add the language-model majority filter on the private items (README,
+  `docs/what_not_to_do.md`, `docs/why_it_works.md`).
+- **"Harms carried over better than gains" is scoped.** It holds for these contrasts only (6 of 6 against
+  retrieval's 4 of 6), not as a rule: any model that follows its examples should show these two harms, stale
+  shares didn't carry over, and descriptions on invented names helped all six. "What hurts carries over best"
+  became "What hurts carried over".
+- **Descriptions scoped by name clarity.** They help with vague or invented option names (+10.7 to +23.8 on two
+  tool catalogues) and do about 0 on clear names (CLINC150 −1.0, LEDGAR −0.4) (README, Do 2, `docs/`,
+  `examples/03`).
+- **Pool-noise doses.** 10% confusable wrong labels cost −1.8 against a clean pool, and Jev's examples prompt still
+  beat the bare call by 8.1; the 10% and 50% doses ran on CLINC150 and MetaTool only. 30% wrong labels cost about
+  −13, the mean of six other APIs (Jev 1.13 −7.0).
+- **One-rival penalty** is "a form of" the known majority-label bias, measured on a typed API. Delete vs relabel:
+  deleting (lost evidence alone) cost 13.1 less than relabelling; 13.1 and 13.2 are means over the number of
+  examples changed (27.6 and 20.2 with all three changed).
+- **Table 2 rows matched to v28.** Do 1 "Give it information it lacks, and test the gain on your model" (realistic
+  pools +1.9, +0.05, +2.6; pooled +1.1 on others; "confirmed on Jev"); Do 4 "not shown to come within 1.5 (−1.2)";
+  Do 6 SD 3.5 on re-used items and 7.9 on fresh items; Don't 2 "true shares helped in Run 2 (+1.9) but not in Run
+  8"; Don't 4 "not clearly on MetaTool", status "confirmed on Jev"; Don't 6 notes the 300 author-written tickets.
+  "Confirmed" is defined as passing within one run's correction, not across the study.
+- **Figures renumbered.** "How a call works" is now the paper's Figure 1b (the "same example" row is +1.7, measured
+  directly, not +1.5 derived; rows don't stack); the worked example is Figure 2 (`examples/12`,
+  `examples/real_payloads/README.md`); the cost table is Figure F.1 in Appendix F.
+- **Label budget.** The gain from examples comes early (CLINC150 +5.5 at 5 per class, +6.4 at 100; LEDGAR +0.7 to
+  +2.9); a classifier alone trailed the prompt by 7.5 to 7.9 points at 5 per class and 2.5 to 2.6 at 100 (replaces
+  "up to 18 points below the bare call"); × a tuned classifier was −1.0 on Run 8's items and −0.6 in Run 4.
+- **Smaller fixes.** Decider Flash's long-text numbers are 28.0% and 94.8% → 52.8%; identical resends kept the same
+  top option for 96.8 to 100% of requests (`examples/12`, `examples/real_payloads/README.md`); the function word
+  alone "wasn't clearly worse" than the full name (−1.5 [−7.0, +3.9]); "content, not wording" now reads "benign
+  wording didn't move accuracy, and wording-only defences didn't stop text that claimed a wrong answer".
+- Version 0.3.1 in `pyproject.toml` and `decision_levers.__version__`.
+
 ## 0.3.0 (unreleased): synced with paper v26
 
 Synced with paper v26, "Rules of Thumb for Decision Models: What Makes Performance Better (or Worse)". Every number
