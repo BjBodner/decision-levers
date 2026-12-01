@@ -9,7 +9,19 @@ do's and don'ts, and the evaluation steps that tell a real effect from noise.
 
 **Rules of Thumb for Decision Models: What Makes Performance Better (or Worse)**, Benjamin Jacob Bodner
 (unaffiliated independent researcher). PDF: [paper/Rules_of_Thumb_for_Decision_Models.pdf](paper/Rules_of_Thumb_for_Decision_Models.pdf)
-(v29). An arXiv link will follow.
+(v29). arXiv: [arXiv:2611.39712](https://arxiv.org/abs/2611.39712).
+
+```bibtex
+@misc{bodner2026rulesofthumb,
+  title         = {Rules of Thumb for Decision Models: What Makes Performance Better (or Worse)},
+  author        = {Bodner, Benjamin Jacob},
+  year          = {2026},
+  eprint        = {2611.39712},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2611.39712}
+}
+```
 
 ## Reproduce the paper
 
